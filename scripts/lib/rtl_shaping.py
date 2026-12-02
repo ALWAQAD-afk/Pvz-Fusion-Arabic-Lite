@@ -4,8 +4,9 @@ Unity's standard UI Text and TextMeshPro components in PvZ Fusion do not perform
 HarfBuzz/Arabic contextual shaping or RTL BiDi reordering at runtime. Calling
 ``shape_rtl_for_unity(text)`` at build time converts logical Arabic/Persian strings
 into joined Presentation Form glyphs ordered visually left-to-right while keeping
-Unity rich-text tags (``<color>``, ``<b>``, ``<size>``, etc.) and ``{0}`` format
-placeholders intact and balanced.
+Unity rich-text tags (``<color>``, ``<b>``, ``<size>``, etc.), format placeholders
+(``{0}``, ``%s``, ``%d``), numbers/percentages, combining marks, and multi-line
+paragraph order intact and balanced.
 """
 
 from __future__ import annotations
@@ -16,12 +17,22 @@ RTL_CHAR_RE = re.compile(
     r"[\u0590-\u05FF\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]"
 )
 _TAG_OR_PLACEHOLDER_RE = re.compile(
-    r"(</?(?:color|b|i|u|size|align|alpha|sprite)(?:=[^>]*)?>|\{\d+(?:,[^}:]+)?(?::[^}]+)?\})",
+    r"("
+    r"</?(?:color|b|i|u|s|sup|sub|size|align|alpha|sprite|cspace|line-height|"
+    r"voffset|mark|nobr|style|pos|indent|margin|width|page|link|font|gradient|"
+    r"allcaps|smallcaps|lowercase|uppercase)(?:=[^>]*)?>"
+    r"|\{\d+(?:,[^}:]+)?(?::[^}]+)?\}"
+    r"|\{[a-zA-Z_][a-zA-Z0-9_]*(?::[^}]+)?\}"
+    r"|%(?:\d+\$)?[+\-#0 ]*(?:\d+)?(?:\.\d+)?[sdfuxX]"
+    r")",
     re.IGNORECASE,
 )
-_LTR_RUN_RE = re.compile(r"[A-Za-z0-9]+(?:[./,:+\-%'_][A-Za-z0-9]+)*")
-_OPEN_TAG_RE = re.compile(r"^<([a-z]+)(?:=[^>]*)?>$", re.IGNORECASE)
-_CLOSE_TAG_RE = re.compile(r"^</([a-z]+)>$", re.IGNORECASE)
+_ANY_TAG_RE = re.compile(r"<[^>]+>")
+_LTR_RUN_RE = re.compile(
+    r"[+\-]?(?=[A-Za-z0-9])[A-Za-z0-9]+(?:[./,:+\-%'_~×][A-Za-z0-9]+)*%?"
+)
+_OPEN_TAG_RE = re.compile(r"^<([a-z][a-z0-9-]*)(?:=[^>]*)?>$", re.IGNORECASE)
+_CLOSE_TAG_RE = re.compile(r"^</([a-z][a-z0-9-]*)>$", re.IGNORECASE)
 
 # (isolated, initial, medial, final)
 _ARABIC_FORMS: dict[str, tuple[str, str | None, str | None, str | None]] = {
@@ -189,6 +200,15 @@ def reshape_arabic_text(text: str) -> str:
     return "".join(out)
 
 
+def _append_rtl_char(tokens: list[tuple[str, str]], ch: str) -> None:
+    """Append an RTL char, keeping combining marks attached after their base glyph."""
+    if _is_transparent(ch) and tokens and tokens[-1][0] == "rtl_char":
+        prev_kind, prev_val = tokens[-1]
+        tokens[-1] = (prev_kind, prev_val + ch)
+    else:
+        tokens.append(("rtl_char", _MIRROR_PAIRS.get(ch, ch)))
+
+
 def _reorder_rtl_line(line: str) -> str:
     """Reshape and visually reorder a single RTL line for LTR Unity rendering."""
     if not line or not RTL_CHAR_RE.search(line):
@@ -211,18 +231,19 @@ def _reorder_rtl_line(line: str) -> str:
         for m in _LTR_RUN_RE.finditer(shaped):
             if m.start() > pos:
                 for ch in shaped[pos : m.start()]:
-                    tokens.append(("rtl_char", _MIRROR_PAIRS.get(ch, ch)))
+                    _append_rtl_char(tokens, ch)
             tokens.append(("ltr", m.group(0)))
             pos = m.end()
         if pos < len(shaped):
             for ch in shaped[pos:]:
-                tokens.append(("rtl_char", _MIRROR_PAIRS.get(ch, ch)))
+                _append_rtl_char(tokens, ch)
 
     # Reverse token stream to convert logical RTL -> visual LTR
     reversed_tokens = list(reversed(tokens))
 
     # Pair-swap matching <tag> and </tag> so rich-text tags stay <open>...</close>
     tag_stack: dict[str, list[int]] = {}
+    is_matched = [False] * len(reversed_tokens)
     for idx, (kind, val) in enumerate(reversed_tokens):
         if kind != "tag":
             continue
@@ -241,11 +262,88 @@ def _reorder_rtl_line(line: str) -> str:
                     reversed_tokens[idx],
                     reversed_tokens[close_idx],
                 )
+                is_matched[close_idx] = True
+                is_matched[idx] = True
 
-    return "".join(val for _kind, val in reversed_tokens)
+    # Keep leading unclosed opening tags (e.g. <size=20>, <align=left>) at the start
+    # and trailing unmatched closing tags (e.g. </size>) at the end across line splits.
+    leading_open_tags: list[tuple[str, str]] = []
+    while reversed_tokens and not is_matched[-1]:
+        kind, val = reversed_tokens[-1]
+        if kind == "tag" and _OPEN_TAG_RE.match(val):
+            leading_open_tags.append(reversed_tokens.pop())
+            is_matched.pop()
+        else:
+            break
+
+    trailing_close_tags: list[tuple[str, str]] = []
+    while reversed_tokens and not is_matched[0]:
+        kind, val = reversed_tokens[0]
+        if kind == "tag" and _CLOSE_TAG_RE.match(val):
+            trailing_close_tags.append(reversed_tokens.pop(0))
+            is_matched.pop(0)
+        else:
+            break
+
+    final_tokens = leading_open_tags + reversed_tokens + list(reversed(trailing_close_tags))
+    return "".join(val for _kind, val in final_tokens)
 
 
-def shape_rtl_for_unity(text: str) -> str:
+def _visible_len(text: str) -> int:
+    """Measure visible character count excluding Unity rich-text tags."""
+    return len(_ANY_TAG_RE.sub("", text))
+
+
+def _wrap_logical_line(line: str, wrap_width: int) -> list[str]:
+    """Wrap a single logical line at spaces without splitting tags or placeholders."""
+    if wrap_width <= 0 or _visible_len(line) <= wrap_width:
+        return [line]
+
+    # Tokenize into protected tags/placeholders vs plain text, then split plain text on spaces
+    parts: list[str] = []
+    for seg in _TAG_OR_PLACEHOLDER_RE.split(line):
+        if not seg:
+            continue
+        if _TAG_OR_PLACEHOLDER_RE.fullmatch(seg):
+            parts.append(seg)
+        else:
+            parts.extend(re.split(r"(\s+)", seg))
+
+    # Group adjacent non-whitespace parts into indivisible "words" (so <color=...>word</color> stays together)
+    words: list[str] = []
+    cur_word: list[str] = []
+    for part in parts:
+        if not part:
+            continue
+        if part.isspace():
+            if cur_word:
+                words.append("".join(cur_word))
+                cur_word = []
+        else:
+            cur_word.append(part)
+    if cur_word:
+        words.append("".join(cur_word))
+
+    if not words:
+        return [line]
+
+    wrapped: list[str] = []
+    current_line = words[0]
+    current_vis = _visible_len(current_line)
+    for w in words[1:]:
+        w_vis = _visible_len(w)
+        if current_vis + 1 + w_vis <= wrap_width:
+            current_line += " " + w
+            current_vis += 1 + w_vis
+        else:
+            wrapped.append(current_line)
+            current_line = w
+            current_vis = w_vis
+    wrapped.append(current_line)
+    return wrapped
+
+
+def shape_rtl_for_unity(text: str, wrap_width: int | None = None) -> str:
     """Shape and visually reorder Arabic/Persian text for Unity LTR rendering."""
     if not text or not RTL_CHAR_RE.search(text):
         return text
@@ -253,7 +351,13 @@ def shape_rtl_for_unity(text: str) -> str:
     # Preserve literal escaped \n if present alongside real newlines
     has_escaped_nl = "\\n" in text and "\n" not in text
     working = text.replace("\\n", "\n") if has_escaped_nl else text
-    lines = working.split("\n")
+    raw_lines = working.split("\n")
+    if wrap_width is not None and wrap_width > 0:
+        lines: list[str] = []
+        for raw_line in raw_lines:
+            lines.extend(_wrap_logical_line(raw_line, wrap_width))
+    else:
+        lines = raw_lines
     shaped_lines = [_reorder_rtl_line(line) for line in lines]
     result = "\n".join(shaped_lines)
     return result.replace("\n", "\\n") if has_escaped_nl else result

@@ -352,6 +352,28 @@ class TestMetadataRoundTripAndRules(unittest.TestCase):
         self.assertIn("{0}", tagged)
         self.assertLess(tagged.index("<color=#F87171>"), tagged.index("</color>"))
 
+        # Leading unclosed TMP tags (<size=20>, <align=left>) stay at the start
+        unclosed = shape_rtl_for_unity("<size=20><color=#00C853>0: الوضع السهل</color>")
+        self.assertTrue(unclosed.startswith("<size=20><color=#00C853>"))
+        self.assertTrue(unclosed.endswith("</color>"))
+
+        # Percentages, signs, and ranges stay LTR intact
+        nums = shape_rtl_for_unity("الضرر +25% والوقت 4~7s")
+        self.assertIn("+25%", nums)
+        self.assertIn("4~7s", nums)
+
+        # Combining marks (tanween/harakat) stay attached after their base glyph
+        self.assertIn("\uFEFB\u064B", shape_rtl_for_unity("أولاً"))
+        self.assertIn("\uFE8D\u064B", shape_rtl_for_unity("شكراً"))
+        self.assertIn("\uFE8E\u064B", shape_rtl_for_unity("كتاباً"))
+
+        # Multi-line wrapping puts first logical words on the top line
+        para = shape_rtl_for_unity("الكلمةالأولى هنا والكلمةالأخيرة هناك", wrap_width=18)
+        lines = para.split("\n")
+        self.assertGreaterEqual(len(lines), 2)
+        self.assertIn(shape_rtl_for_unity("الكلمةالأولى"), lines[0])
+        self.assertIn(shape_rtl_for_unity("هناك"), lines[-1])
+
 
 class TestAllScriptsCompile(unittest.TestCase):
     def test_all_python_files_compile_cleanly(self) -> None:

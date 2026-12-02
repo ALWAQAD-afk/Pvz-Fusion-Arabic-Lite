@@ -298,11 +298,14 @@ def patch_text_assets(
                 if orig_title in detail_trans:
                     text_val = detail_trans[orig_title]
                     if isinstance(text_val, str):
-                        text_val = clean_size_tags(text_val)
+                        text_val = shape_rtl_for_unity(clean_size_tags(text_val), wrap_width=44)
                     detail["text"] = text_val
-                detail["type"] = almanac_type_map.get(detail.get("type"), detail.get("type"))
+                mapped_type = almanac_type_map.get(detail.get("type"), detail.get("type"))
+                if isinstance(mapped_type, str):
+                    mapped_type = shape_rtl_for_unity(mapped_type)
+                detail["type"] = mapped_type
                 if orig_title in exact_strings:
-                    detail["title"] = exact_strings[orig_title]
+                    detail["title"] = shape_rtl_for_unity(exact_strings[orig_title])
                 updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -316,7 +319,7 @@ def patch_text_assets(
                 for route in item.get("value", {}).get("routes", []):
                     rn = route.get("routeName")
                     if rn in exact_strings:
-                        route["routeName"] = exact_strings[rn]
+                        route["routeName"] = shape_rtl_for_unity(exact_strings[rn])
                         updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -332,11 +335,11 @@ def patch_text_assets(
                     if not val:
                         continue
                     if val in exact_strings:
-                        entry[field] = exact_strings[val]
+                        entry[field] = shape_rtl_for_unity(exact_strings[val])
                     elif CJK_RE.search(val):
                         rendered = _translate_with_regex(val, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            entry[field] = rendered
+                            entry[field] = shape_rtl_for_unity(rendered)
                 updated_entries += 1
 
             for plant in tree.get("plants", []):
@@ -345,11 +348,11 @@ def patch_text_assets(
                     if not desc:
                         continue
                     if desc in exact_strings:
-                        buff["descriptionOverride"] = exact_strings[desc]
+                        buff["descriptionOverride"] = shape_rtl_for_unity(exact_strings[desc])
                     elif CJK_RE.search(desc):
                         rendered = _translate_with_regex(desc, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            buff["descriptionOverride"] = rendered
+                            buff["descriptionOverride"] = shape_rtl_for_unity(rendered)
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
             stats["patched_assets"].append({"name": name, "entries_updated": updated_entries})
@@ -361,7 +364,7 @@ def patch_text_assets(
             for item in tree.get("datas", []):
                 desc = item.get("description")
                 if desc in exact_strings:
-                    item["description"] = exact_strings[desc]
+                    item["description"] = shape_rtl_for_unity(exact_strings[desc])
                     updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -373,9 +376,9 @@ def patch_text_assets(
             updated = 0
             for talent in tree.get("talentDatas", []):
                 if talent.get("name") in exact_strings:
-                    talent["name"] = exact_strings[talent["name"]]
+                    talent["name"] = shape_rtl_for_unity(exact_strings[talent["name"]])
                 if talent.get("description") in exact_strings:
-                    talent["description"] = exact_strings[talent["description"]]
+                    talent["description"] = shape_rtl_for_unity(exact_strings[talent["description"]])
                 updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -388,7 +391,8 @@ def patch_text_assets(
                     if isinstance(topic, dict):
                         for k in ("title", "body"):
                             if isinstance(topic.get(k), str):
-                                topic[k] = shape_rtl_for_unity(topic[k])
+                                wrap_w = 46 if k == "body" else None
+                                topic[k] = shape_rtl_for_unity(topic[k], wrap_width=wrap_w)
                 data = obj.read()
                 data.m_Script = json.dumps(help_json, ensure_ascii=False, indent=2)
                 data.save()
@@ -432,7 +436,7 @@ def patch_text_assets(
                 if not tip_trans and isinstance(tip_val, str) and CJK_RE.search(tip_val):
                     tip_trans = _translate_with_regex(tip_val, compiled_regexs, exact_strings)
                 if tip_trans and tip_trans != tip_val:
-                    tree["tips"] = tip_trans
+                    tree["tips"] = shape_rtl_for_unity(tip_trans, wrap_width=46)
                     data.m_Script = json.dumps(tree, ensure_ascii=False)
                     modified = True
                     stats["tips_updated"] = stats.get("tips_updated", 0) + 1
@@ -467,7 +471,7 @@ def _patch_hover_garden_config(
                 serialized_tiers = bytearray()
                 replaced_names = []
                 for orig_tier in orig_tiers:
-                    trans = exact_map.get(orig_tier, orig_tier)
+                    trans = shape_rtl_for_unity(exact_map.get(orig_tier, orig_tier))
                     trans_with_space = f"{trans} " if not trans.endswith(" ") else trans
                     replaced_names.append(trans_with_space)
                     serialized_tiers.extend(serialized_string(trans_with_space))
@@ -511,7 +515,7 @@ def _patch_parallel_universe_monos(
                     try:
                         s = raw[i + 4 : i + 4 + ln].decode("utf-8")
                         if s in pu_map:
-                            out_buf.extend(serialized_string(pu_map[s]))
+                            out_buf.extend(serialized_string(shape_rtl_for_unity(pu_map[s])))
                             i += 4 + padded_old
                             changed = True
                             pu_patched_strings += 1

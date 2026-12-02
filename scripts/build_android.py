@@ -27,6 +27,7 @@ from lib.common import (  # noqa: E402
     configure_utf8_stdio,
     extract_version_tag,
     get_locale_dir,
+    read_json_optional,
     version_to_slug,
 )
 
@@ -50,6 +51,11 @@ def build_android(
     skip_textures: bool = False,
     enhanced_textures: bool | None = None,
     enhanced_audio: bool | None = None,
+    keystore_path: Path | None = None,
+    ks_alias: str = "androiddebugkey",
+    ks_pass: str = "android",
+    ks_key_pass: str = "android",
+    output_apk: Path | None = None,
 ) -> int:
     use_enhanced_tex = (variant == "enhanced") if enhanced_textures is None else enhanced_textures
     use_enhanced_audio = (variant == "enhanced") if enhanced_audio is None else enhanced_audio
@@ -159,7 +165,9 @@ def build_android(
     signed_dir = android_output / "signed"
     signed_dir.mkdir(parents=True, exist_ok=True)
 
-    keystore_path = Path("docs/signing/pvz-fusion-release.keystore")
+    if keystore_path is None:
+        local_ks = Path("release.keystore")
+        keystore_path = local_ks if local_ks.exists() else Path("docs/signing/pvz-fusion-release.keystore")
     cmd_sign = [
         "java", "-jar", str(signer_jar),
         "--apks", str(unsigned_apk),
@@ -169,17 +177,28 @@ def build_android(
         cmd_sign.extend(
             [
                 "--ks", str(keystore_path),
-                "--ksAlias", "androiddebugkey",
-                "--ksPass", "android",
-                "--ksKeyPass", "android",
+                "--ksAlias", ks_alias,
+                "--ksPass", ks_pass,
+                "--ksKeyPass", ks_key_pass,
             ]
         )
 
     run_command(cmd_sign, "Signing Android APK (v1, v2, v3)")
 
     # 5. Move and name final signed APK
+    locale_meta = read_json_optional(data_dir / "locale.json", default={}, warn=False)
+    locale_label = (
+        str(locale_meta.get("name") or data_dir.name).strip()
+        if isinstance(locale_meta, dict)
+        else "English"
+    )
     apk_suffix = "-Enhanced" if variant == "enhanced" else ""
-    final_signed_path = android_output / f"PvZ-Fusion-{version_tag}-English{apk_suffix}-Android.apk"
+    final_signed_path = (
+        output_apk
+        if output_apk is not None
+        else android_output / f"PvZ-Fusion-{version_tag}-{locale_label}{apk_suffix}-Android.apk"
+    )
+    final_signed_path.parent.mkdir(parents=True, exist_ok=True)
     matched_apks = sorted(signed_dir.glob("*-aligned-*.apk"))
     if matched_apks:
         shutil.move(str(matched_apks[0]), str(final_signed_path))
@@ -236,6 +255,11 @@ def main() -> int:
         default="lite",
         help="Build variant: lite (English only) or enhanced (custom Almanac textures/audio)",
     )
+    parser.add_argument("--keystore", type=Path, default=None, help="Path to signing keystore")
+    parser.add_argument("--ks-alias", default="androiddebugkey", help="Keystore key alias")
+    parser.add_argument("--ks-pass", default="android", help="Keystore password")
+    parser.add_argument("--ks-key-pass", default="android", help="Key password")
+    parser.add_argument("--output-apk", type=Path, default=None, help="Explicit output APK path")
 
     args = parser.parse_args()
     data_dir = args.data_dir if args.data_dir is not None else get_locale_dir(args.locale)
@@ -250,6 +274,11 @@ def main() -> int:
             skip_textures=args.skip_textures,
             enhanced_textures=True if args.enhanced_textures else None,
             enhanced_audio=True if args.enhanced_audio else None,
+            keystore_path=args.keystore,
+            ks_alias=args.ks_alias,
+            ks_pass=args.ks_pass,
+            ks_key_pass=args.ks_key_pass,
+            output_apk=args.output_apk,
         )
     except Exception as exc:
         print(f"Build failed: {exc}", file=sys.stderr)

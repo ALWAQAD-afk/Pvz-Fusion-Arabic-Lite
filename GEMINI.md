@@ -1,29 +1,24 @@
-# PvZ Fusion Translation Project Rules
+# PvZ Fusion Arabic Lite — Unified Project Rules (`GEMINI.md`)
 
-## Build & Release Protocol
+## 1. Execution & Zero-Waste Protocol (axxx503)
+- **Single-Agent Execution**: Work directly with a single agent; do not spawn subagents unless explicitly instructed.
+- **Zero-Waste Principle**: Execute silently and concisely. Keep terminal logs short (`--quiet` or minimal summary lines), avoid reading/dumping huge JSON files into context (use `grep` / Python slices), and never waste tokens repeating unchanged files.
+- **Smoke-Test First**: Never translate the full game before validating Arabic font rendering, letter joining, numbers, tags, and multi-line wrapping on an actual smoke-test Android APK build.
+- **Resource Awareness (Linux)**: Respect low RAM (4 GB) and disk limits; clean up temporary files and keep builds minimal.
 
-### 1. Local Testing & Iterative Development
-* **Default Target**: Build **only the PC version** to `build/PC_PVZ-Fusion-4.1/` using `scripts/build_pc.py`.
-* **Constraint**: Do not build the Android APK during iterative testing or debugging unless explicitly asked by the user.
-* **No ZIP Packaging During Testing**: Do not run `scripts/package_pc_zip.py` during iterative development. The user directly tests the game from `build/PC_PVZ-Fusion-4.1/PlantsVsZombiesRH.exe`. Only package ZIP files when explicitly preparing an official release for GitHub / Google Drive.
-* **Rebuild, Commit & Push After Each Prompt**: During iterative development, rebuild the PC version, commit changes, and push to `origin/main` after each prompt.
+## 2. Architecture & Build Policy (Tproplay + Android Focus)
+- **Primary Target**: Android APK (`scripts/build_android.py --locale ar`) via GitHub Actions / Linux, producing `PvZ-Fusion-Arabic-Android.apk` for Obtainium and direct installs.
+- **PC Compatibility**: Keep `scripts/build_pc.py --locale ar` compatible for cloud/PC testing.
+- **Two-Payload Strategy**: Only modify `data.unity3d` and `global-metadata.dat`. Keep Android manifest, DEX, native `.so` libraries, and audio untouched.
+- **Logical Arabic Only in JSON**: All Arabic text stored in `localization/ar/` MUST remain natural, human-readable **logical UTF-8 Arabic** (never pre-shaped or reversed). Build-time shaping (`scripts/lib/rtl_shaping.py`) runs automatically during `build_bundle.py` and `build_metadata_translation.py`.
 
-### 2. Releasing to GitHub & Google Drive
-* **Default Target**: Always build and package **both platforms**:
-  * **PC Build**: Run `scripts/build_pc.py`, then package via `scripts/package_pc_zip.py` (`build/PvZ-Fusion-4.1-English-PC.zip`).
-  * **Android Build**: Run `scripts/build_android.py` to compile mobile metadata/bundles, assemble the APK, and sign with `uber-apk-signer.jar` (`build/android-41/PvZ-Fusion-4.1-English-Android.apk`).
-  * **Harmony Fix**: Package via `scripts/package_harmony_fix.py` (`build/BepInEx-Harmony-Fix-v4.1.zip`) if applicable.
-  * **Custom Level Converter**: Regenerate `localization/en/Strings/eventnode_port_map.json` via `scripts/tools/generate_eventnode_map.py` and package `build/PvZ-Fusion-Custom-Level-Converter.zip` via `scripts/package_converter.py` for every version release.
-* **Documentation & Verification**: Compute SHA256 checksums and file sizes, update release notes in `docs/release-notes/`, commit, and push to `origin/main`.
-* **Distribution Mirrors**:
-  * **Google Drive**: Update existing file IDs in-place using `gdrive mutate update`.
-  * **GitHub Release**: Update release metadata and assets for `v4.1` using `scripts/publish_github_release.py`.
+## 3. Translation Data & Integrity Rules (Tproplay)
+- **Strict JSON-Only Translations**: Never hardcode translations or dictionaries inside Python scripts. Store all translations under `localization/ar/` (`Strings/`, `Almanac/`, `Editor/`). Python scripts act strictly as loaders, shapers, and builders.
+- **Regex 1-Based Numbering**: In `translation_regexs.json` and `customlevel_regexs.json`, all capture group references MUST strictly use 1-based indexing (`{1}`, `{2}` or `$1`, `$2`). Never use `{0}` as a regex group reference.
+- **Protected Internal Enums**: Never translate enum names parsed dynamically via reflection or `Enum.Parse()` — specifically entries in `localization/en/Strings/config/shooting_group_names.json`.
+- **Placeholder & Tag Integrity**: Preserve 100% of TextMeshPro rich-text tags (`<color=...>`, `</color>`, `<b>`, `<size=...>`, etc.) and format placeholders (`{0}`, `{1}`, `%s`, `%d`) when translating from clean English (`localization/en/`) into Arabic (`localization/ar/`).
+- **Mandatory QA Gate**: Always run `python3 scripts/qa_check_ar.py` after every translation batch and before building.
 
-### 3. Translation Data & Integrity Rules
-* **Strict JSON-Only Translations**: Never hardcode Chinese→English translations or dictionary mappings directly inside Python scripts. All translations must be stored in the appropriate JSON files under `localization/<locale>/Strings/` (e.g., `translation_strings.json`, `odyssey_evolution.json`, `abyss_buffs.json`) or structured files (`travel_buffs.json`, `tips_fs.json`). Scripts must only act as loaders/builders that read from these files.
-* **Regex 1-Based Numbering**: In `translation_regexs.json`, all dynamic capture group replacements must strictly use 1-based indexing (`{1}`, `{2}` or `$1`, `$2`). Never use `{0}` as a group reference.
-* **Screenshot Cleanup Policy**: When processing untranslated UI screenshots from `localization/untranslated_screenshot/`, delete only the processed `.png` files after verification. Never delete or remove the directories/subfolders themselves.
-* **Protected Internal Enums**: Never translate enum names and identifiers that are parsed dynamically via reflection or `Enum.Parse()` (such as entries listed in `localization/en/Strings/shooting_group_names.json`), as translating them causes runtime crashes and corrupts save files.
-* **Version Docstrings & Banners**: When updating the project to a new game version, update all script docstrings and console banners in `scripts/*.py` to reflect the new version number.
-* **Version Section Markers**: When updating to a new game version, add a section marker in `localization/<locale>/Strings/translation_strings.json` in the format `"-------Version-4.2": "Version-4.2------"` (matching the new version number).
-* **Dedicated Changelog File**: Do not store the version changelog in `translation_strings.json`. Store the English changelog in `localization/en/Strings/changelog.txt` (paired with `localization/Dumps/changelog.txt`).
+## 4. Attribution & Licensing Guardrails
+- Follow `Tproplay/Pvz-Fusion-Translation-Lite` (MIT) and `V7dt / axxx503` (non-commercial use with attribution; commercial use requires prior agreement via `https://bio.site/V7dt1` / `v7dtads@gmail.com`).
+- Bundle SIL OFL 1.1 license (`localization/ar/Fonts/OFL.txt`) with any redistributed font payload.

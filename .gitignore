@@ -46,6 +46,7 @@ localization/Dumps/untranslated_dump*.json
 *.7z
 *.jks
 *.keystore
+release.keystore
 *.p12
 *.pem
 *.key

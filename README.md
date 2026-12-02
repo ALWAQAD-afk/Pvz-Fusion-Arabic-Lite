@@ -1,130 +1,37 @@
-# Plants vs. Zombies: Fusion — English Translation Toolkit (PC & Android)
+# Pvz-Fusion-Arabic-Lite
 
-A unified, repeatable English translation toolkit for both the **PC (Windows)** and **Android (IL2CPP)** releases of *Plants vs. Zombies: Fusion* (植物大战僵尸：融合版).
-
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/mDeAWbfnKP)
-[![GitHub Release](https://img.shields.io/github/v/release/Tproplay/Pvz-Fusion-Translation-Lite?logo=github)](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases)
-
-Join our community on **[Discord (https://discord.gg/mDeAWbfnKP)](https://discord.gg/mDeAWbfnKP)** for updates, support, modding discussion, and reporting untranslated strings or bugs!
-
-This project provides automated tools to build, test, and package complete English translations without decompiling game code or distributing proprietary game binaries.
+مشروع تعريب عربي مستقل وخفيف للعبة **Plants vs. Zombies: Fusion (v4.2)** على نظام **Android (APK)** (مع الحفاظ على توافق سكريبتات البناء لنسخة **PC**)، مبني فوق محرك الترقيع والبناء من `Tproplay/Pvz-Fusion-Translation-Lite` وأدوات الخطوط والمعالجة العربية من `axxx503/Arabic-localization-game`.
 
 ---
 
-## 📥 Downloads (v4.2)
-
-| Platform | Primary Download (GitHub) | Alternative Mirror (Google Drive) |
-| :--- | :--- | :--- |
-| **PC (Windows)** | [GitHub Release (v4.2)](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/tag/v4.2) | [Google Drive Mirror](https://drive.google.com/file/d/144wpRsiN0O4dCPFkzwcwrfFgXONGgCq4/view?usp=sharing) |
-| **Android (APK)** | [GitHub Release (v4.2)](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/tag/v4.2) | [Google Drive Mirror](https://drive.google.com/file/d/1xLQUsHAmRqggBsJV7WXIbdWJKRurUkSH/view?usp=sharing) |
-| **Custom Level Converter** | [GitHub Release Download](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-Custom-Level-Converter.zip) | [Google Drive Mirror](https://drive.google.com/file/d/1-IDkf0dmqLkaIBYpWeSGc36VwwVnNsDd/view?usp=sharing) |
-
-> 📁 **Google Drive Folder**: Access all v4.2 downloads in the [Version 4.2 Folder](https://drive.google.com/drive/folders/1wY730XxCc7oFpocK8AUOBmIa4r5t9MpB?usp=sharing).
->
-> 📜 **Release Notes & Checksums**: View complete release notes, changelog, and SHA-256 verification hashes in [docs/release-notes/RELEASE-4.2-EN.md](docs/release-notes/RELEASE-4.2-EN.md).
+## المزايا التقنية
+- **بيانات عربية منطقية نظيفة (`localization/ar/`)**: تُحفظ النصوص العربية في ملفات JSON مقروءة بشكل طبيعي دون تقطيع أو عكس حروف، مع اعتماد آلية Fallback التلقائي إلى `localization/en/` للنصوص غير المترجمة بعد.
+- **معالجة عربية وقت البناء (`scripts/lib/rtl_shaping.py`)**: تشكيل الحروف العربية (Presentation Forms-B + Lam-Alef)، معالجة الأسطر المتعددة قبل عكس الاتجاه (لمنع انقلاب أسطر الموسوعة من الأسفل للأعلى)، وحماية وسوم TextMeshPro (`<color>`, `<size>`, `<b>`, `<align>`) والمتغيرات (`{0}`, `%s`, `%d`) والأرقام والنسب (`+25%`, `15~17s`).
+- **دمج الخط العربي (`localization/ar/Fonts/Arabic.ttf`)**: دمج خط عربي مرخص بـ SIL OFL 1.1 داخل `English.ttf` مع ربط جميع أشكال الحروف المنفصلة `U+FE80..U+FEF1` وفحصها عبر `freetype-py`.
+- **فحص جودة آلي (`scripts/qa_check_ar.py`)**: يتحقق من سلامة JSON، تطابق الوسوم والمتغيرات، منع `{0}` في Regex، وحماية التعدادات الحساسة (`shooting_group_names.json`).
+- **بناء وتوقيع آلي عبر GitHub Actions**: يخرج حزمة موقّعة باسم ثابت `PvZ-Fusion-Arabic-Android.apk` في **GitHub Releases** لدعم التحديث المباشر عبر **Obtainium**.
 
 ---
 
-## 🛠️ Dev Tools & Localization Workbench (Pinned Tools Release)
-
-Want to translate *PvZ: Fusion* into another language, fix strings/textures, test regex rules, or connect an AI agent via MCP? Download the **[Dev Tools Release (`dev-tools`)](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/tag/dev-tools)**:
-
-| Tool | Download (GitHub `dev-tools`) | Documentation |
-|---|---|---|
-| **PvZ Fusion Localizer v2.0 (Standalone)** | [PvzFusionLocalizer-v2.0-win-x64-standalone.zip](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/dev-tools/PvzFusionLocalizer-v2.0-win-x64-standalone.zip) | [Localizer & MCP Guide](docs/LOCALIZER.md) |
-| **PvZ Fusion Localizer v2.0 (.NET 10 Lightweight)** | [PvzFusionLocalizer-v2.0-win-x64-net10.zip](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/dev-tools/PvzFusionLocalizer-v2.0-win-x64-net10.zip) | [Dev Tools Release Notes](docs/release-notes/DEV-TOOLS.md) |
-
----
-
-## Architecture & Translation Policy
-
-### Two-Payload Strategy
-The release modifies exactly two files:
-1. `data.unity3d` (Unity asset bundle containing serialized UI strings, textures, and TextAssets)
-2. `global-metadata.dat` (IL2CPP compiled string literals)
-
-On Android, the APK manifest, DEX bytecode, native ARM64/ARMv7 binaries, audio banks, and application permissions remain **100% official and untouched**.
-
-### Upstream Authority
-- **Gameplay Terminology**: Plants, zombies, buffs, recipes, and items strictly follow authoritative community translations from [Teyliu/PVZF-Translation](https://github.com/Teyliu/PVZF-Translation).
-- **UI & System Text**: Generic UI, editor utilities, and system prompts use context-aware English allowlists stored in `localization/en/Strings/`.
-- **Engine Stability**: Developer console logs, internal unit tests, and solver harnesses are preserved or safely handled to ensure zero crash risk.
-
----
-
-## Moving Save Files Safely
-
-Do **not** copy an old game installation's entire directory over a new installation. Restoring the entire directory can overwrite clean metadata or inject incompatible caches.
-
-### Android Save Path:
-```text
-/storage/emulated/0/Android/data/com.LanPiaoPiao.PlantsVsZombiesRH/files/
-```
-
-### Migration Steps:
-> [!TIP]
-> **No Uninstall Required**: If you were previously using an English translation from this repository, you **do not need to uninstall the previous version**! All builds from this repository use our consistent release signing key, allowing you to install the updated APK directly over your existing installation without losing your save data or progression.
-> *(An uninstall is only required if you are migrating from the official Chinese APK or another translator's build with a different signature).*
-
-1. Back up your existing `files/` folder before uninstalling or updating.
-2. Install the new English APK.
-3. Launch the game once to the main menu, then exit completely.
-4. Restore only your progress files:
-   - `playerData.json` (main profile, progression, unlocks, and coins)
-   - `Player/Saves/`, `GardenUnifiedData.json`, `CustomIZ.json`, `AutoChessSaves/`
-5. Do **not** copy `il2cpp/`, `global-metadata.dat`, `data.unity3d`, or unknown cache files.
-
----
-
-## Credits & Attribution
-
-- **LanPiaoPiaoFly and the PvZ Fusion team:** The original game and official Chinese builds (**LanPiaoPiaoFly**, **机鱼**, **梦珞**, **蓝蝶**, and contributors).
-- **Teyliu and the PC Translation Community:** English translation strings, regex rules, Almanac databases, and community terminology ([Teyliu/PVZF-Translation](https://github.com/Teyliu/PVZF-Translation)).
-- **silvershadow:** Original Android translation project and font injection research ([silvershadowkat/pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation/releases)).
-- **Joseph Franci & aha:** Pioneering early Android translation research and foundation.
-- **Toolkit Contributors:** Research, deterministic builders, layout harmonization, and documentation maintenance.
-
----
-
-## 🔧 Custom Level Port Converter
-
-Community levels created in the **Chinese version** of PvZ Fusion store port names in Chinese (`"触发"`, `"行"`, `"完成"`, etc.). The English build expects English names, so these levels fail to wire correctly without conversion.
-
-**`scripts/tools/convert_custom_level.py`** fixes this automatically:
+## البناء والتشغيل (Linux)
 
 ```bash
-# Convert a single level file (outputs *_en.json)
-python scripts/tools/convert_custom_level.py my_level.json
+# 1. فحص الجودة لملفات التعريب العربية
+python3 scripts/qa_check_ar.py
 
-# Convert a whole folder
-python scripts/tools/convert_custom_level.py path/to/levels/
+# 2. تشغيل الاختبارات الوحدوية
+python3 -m unittest discover -s tests -v
 
-# In-place with backup
-python scripts/tools/convert_custom_level.py level.json --in-place --backup
-
-# Windows: drag & drop onto convert_level.bat
+# 3. بناء APK عربي من الـ APK الصيني الرسمي
+python3 scripts/build_android.py --locale ar --base-apk build/pvzrh4.2.apk
 ```
 
-📖 Full documentation: [docs/CUSTOM-LEVEL-CONVERTER.md](docs/CUSTOM-LEVEL-CONVERTER.md)
-
 ---
 
-## Documentation & Reference Links
+## حقوق النشر والاعتماد (Credits & Attribution)
+- **Tproplay** — [Pvz-Fusion-Translation-Lite](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite) (**MIT License**): الأساس التقني، محرك ترقيع `global-metadata.dat` و`data.unity3d`، هيكلة `localization/` متعددة اللغات، وأساس التشكيل العربي بلغة Python.
+- **V7dt / axxx503** — [Arabic-localization-game](https://github.com/axxx503/Arabic-localization-game) ([bio.site/V7dt1](https://bio.site/V7dt1)): **استخدام غير تجاري مع ذكر الاسم** — مهارة التعريب، بروتوكول Zero-Waste، أداة دمج الخطوط والتحقق عبر FreeType (`arabic_font_merger.py`)، ومنهجية تقسيم الأسطر المتعددة قبل BiDi.
+- **LanPiaoPiaoFly وفريق PvZ Fusion**: مطورو اللعبة الأصلية.
+- **Teyliu / PVZF-Translation**: قاعدة البيانات الإنجليزية المصدرية (CC BY-NC 4.0).
 
-- [PvZ Fusion Localizer v2.0 & Setup Guide](docs/LOCALIZER.md)
-- [Contributing Guide (Translators & Developers)](CONTRIBUTING.md)
-- [Dev Tools Release Notes & Checksums](docs/release-notes/DEV-TOOLS.md)
-- [Architecture & Developer Guide (Build Commands & Repo Structure)](docs/ARCHITECTURE.md)
-- [Custom Level Port Converter Guide](docs/CUSTOM-LEVEL-CONVERTER.md)
-- [Android Release Signing Key & Verification](docs/signing/SIGNING-KEY.md)
-- [Release Notes Archive](docs/release-notes/)
-- [Release Template](docs/RELEASE_TEMPLATE.md)
-- [4.0.5 Technical Research & Binary Layout](docs/RESEARCH-4.0.5.md)
-- [Maintainer & AI Agent Guide](docs/CLAUDE.md)
-- [Translation Maintenance Workflow](docs/WORKFLOW.md)
-- [Release Safety & Verification](docs/RELEASE-SAFETY.md)
-- [Third Party Licenses](THIRD_PARTY.md)
-
----
-
-*This is an independent fan-made localization project and is not affiliated with or endorsed by PopCap Games, Electronic Arts, or LanPiaoPiaoFly.*
+راجع [THIRD_PARTY.md](THIRD_PARTY.md) للتفاصيل الكاملة.
