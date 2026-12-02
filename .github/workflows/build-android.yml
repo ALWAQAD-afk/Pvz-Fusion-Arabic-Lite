@@ -65,8 +65,22 @@ jobs:
             exit 1
           fi
           mkdir -p build
-          curl -sSL -L -o build/pvzrh4.2.apk "$APK_URL"
+          if [[ "$APK_URL" == *"drive.google.com"* ]]; then
+            pip install -q gdown
+            gdown --fuzzy "$APK_URL" -O build/pvzrh4.2.apk
+          else
+            curl -sSL -L -o build/pvzrh4.2.apk "$APK_URL"
+          fi
           ls -lh build/pvzrh4.2.apk
+          FILE_SIZE=$(stat -c%s build/pvzrh4.2.apk)
+          if [ "$FILE_SIZE" -le 104857600 ]; then
+            echo "ERROR: Downloaded APK size ($FILE_SIZE bytes) is not greater than 100MB." >&2
+            exit 1
+          fi
+          if ! unzip -tqq build/pvzrh4.2.apk; then
+            echo "ERROR: Downloaded file is not a valid ZIP/APK archive." >&2
+            exit 1
+          fi
 
       - name: Decode Android signing keystore
         env:
