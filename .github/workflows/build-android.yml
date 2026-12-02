@@ -67,7 +67,7 @@ jobs:
           mkdir -p build
           if [[ "$APK_URL" == *"drive.google.com"* ]]; then
             pip install -q gdown
-            gdown --fuzzy "$APK_URL" -O build/pvzrh4.2.apk
+            gdown "$APK_URL" -O build/pvzrh4.2.apk
           else
             curl -sSL -L -o build/pvzrh4.2.apk "$APK_URL"
           fi
