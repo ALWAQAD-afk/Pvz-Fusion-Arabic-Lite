@@ -436,7 +436,7 @@
       "theZombieType": 72,
       "name": "سلم ربط الحياة",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>يحمل سلماً خشبياً مسحوراً بلعنة صامتة.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1350 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يطبق تكدسات لعنة [0.1×(الصحة+المتانة)/2] أو 100 تكدس على النباتات.\n<color=black>•</color> يجذبه فقط مغناطيس تسلا بالمعدّل الثاني.\n<color=black>اللعنة: </color>تزيد 1 تكدس كل 0.1ث وتقتل النبتة فوراً إذا هبطت صحتها تحت التكدسات.</color>"
+      "info": "<size=36>يحمل سلماً خشبياً مسحوراً بعائق صامتة.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1350 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يطبق تكدسات عائق [0.1×(الصحة+المتانة)/2] أو 100 تكدس على النباتات.\n<color=black>•</color> يجذبه فقط مغناطيس تسلا بالمعدّل الثاني.\n<color=black>العائق: </color>تزيد 1 تكدس كل 0.1ث وتقتل النبتة فوراً إذا هبطت صحتها تحت التكدسات.</color>"
     },
     {
       "theZombieType": 73,
@@ -724,7 +724,7 @@
       "theZombieType": 120,
       "name": "زومبي فطر الدمار",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>زومبي فطر الدمار؟ يا إلهي!\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>ينفجر ذاتياً مسبباً 1800 ضرر للنباتات في نطاق 3×3.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>جوزة الدمار</color>"
+      "info": "<size=36>زومبي فطر الدمار؟ يا أسطوري!\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>ينفجر ذاتياً مسبباً 1800 ضرر للنباتات في نطاق 3×3.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>جوزة الدمار</color>"
     },
     {
       "theZombieType": 121,
@@ -916,7 +916,7 @@
       "theZombieType": 215,
       "name": "الصندوق الغامض الماسي",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>يخرج عشوائياً أسوأ كوابيسك... أو بركة!\n\n<color=black>المتانة: </color><color=#4B0082>20000 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>بعد سقوط الصندوق يظهر زومبي أوديسي عشوائي بمتانة 80..120% مع فرصة فتح معدّل أوديسي (1/دقيقة).</color>"
+      "info": "<size=36>يخرج عشوائياً أسوأ كوابيسك... أو منحة!\n\n<color=black>المتانة: </color><color=#4B0082>20000 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>بعد سقوط الصندوق يظهر زومبي أوديسي عشوائي بمتانة 80..120% مع فرصة فتح معدّل أوديسي (1/دقيقة).</color>"
     },
     {
       "theZombieType": 216,
@@ -976,7 +976,7 @@
       "theZombieType": 225,
       "name": "كوماندوز الطلقات",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>محارب لا يُوقف ولا يُقهر.\n\n<color=black>الضرر: </color><color=#4B0082>80/0.1ث؛ 100 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع ويطلق بازلاء حديدية بسرعة جنونية تدفع المنوّمين.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتجاهل النباتات أثناء الحركة\n2. يطلق بازلاء حديدية ملعونة</color>"
+      "info": "<size=36>محارب لا يُوقف ولا يُقهر.\n\n<color=black>الضرر: </color><color=#4B0082>80/0.1ث؛ 100 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع ويطلق بازلاء حديدية بسرعة جنونية تدفع المنوّمين.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتجاهل النباتات أثناء الحركة\n2. يطلق بازلاء حديدية محظورة</color>"
     },
     {
       "theZombieType": 226,
@@ -1000,13 +1000,13 @@
       "theZombieType": 229,
       "name": "الأرشيدوق فارس الموت",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>يقود غضب الفرسان الملعونين.\n\n<color=black>الضرر: </color><color=#4B0082>80/0.1ث</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة؛ فائقة عند الاندفاع</color>\n<color=black>المتانة: </color><color=#4B0082>36000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم يتعافى 200 كل 0.1ث، يفرض تكدسات اللعنة باستمرار وبالاصطدام. ومع تعديل أوديسي يحول حصانه لمنجل يقلص متانة النباتات ويدمرها بالانفجارات.</color>"
+      "info": "<size=36>يقود غضب الفرسان المحظورين.\n\n<color=black>الضرر: </color><color=#4B0082>80/0.1ث</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة؛ فائقة عند الاندفاع</color>\n<color=black>المتانة: </color><color=#4B0082>36000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم يتعافى 200 كل 0.1ث، يفرض تكدسات العائق باستمرار وبالاصطدام. ومع تعديل أوديسي يحول حصانه لمنجل يقلص متانة النباتات ويدمرها بالانفجارات.</color>"
     },
     {
       "theZombieType": 230,
       "name": "الأرشيدوق المترجل",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>قائد ساقط ترجّل عن جواده.\n\n<color=black>الضرر: </color><color=#4B0082>100/0.1ث؛ 500 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>18000 + 18000 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع والتجمد والصعق؛ يطلق طلقة كل 0.1ث تفرض اللعنة والإرجاع.</color>"
+      "info": "<size=36>قائد ساقط ترجّل عن جواده.\n\n<color=black>الضرر: </color><color=#4B0082>100/0.1ث؛ 500 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>18000 + 18000 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع والتجمد والصعق؛ يطلق طلقة كل 0.1ث تفرض العائق والإرجاع.</color>"
     },
     {
       "theZombieType": 231,
@@ -1070,7 +1070,7 @@
     },
     {
       "theZombieType": 241,
-      "name": "العملاق السماوي",
+      "name": "العملاق الفائق",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
       "info": "<size=36>عند جرحه يستدعي نسخاً عنصرية ويكتسب قوة ساحقة.\n\n<color=black>الضرر: </color><color=#4B0082>4800 (سحق)</color>\n<color=black>المتانة: </color><color=#4B0082>18000 + 18000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>عملاق عند 50% صحة يزيل الحالات ويتحصن ضدها، ويستدعي عملاقاً عنصرياً بكل صف؛ إذا بقيت بعد 15ث يمتصها ويتضاعف حجمه ومتانته وهجومه.</color>"
     },
@@ -1132,19 +1132,19 @@
       "theZombieType": 251,
       "name": "الفارس الأسود",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>ينقض على النباتات ممتطياً جواداً ملعوناً بدرع حديدي.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 2)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة؛ فائقة عند الاندفاع</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع، يفرض تكدسات اللعنة عند الاندفاع والسحق، وعند موت الحصان يتحول لزومبي كرة قدم عملاق.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>انفجار 3×3 / تقليل ارتداد 50%</color>"
+      "info": "<size=36>ينقض على النباتات ممتطياً جواداً محظوراً بدرع حديدي.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 2)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة؛ فائقة عند الاندفاع</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع، يفرض تكدسات العائق عند الاندفاع والسحق، وعند موت الحصان يتحول لزومبي كرة قدم عملاق.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>انفجار 3×3 / تقليل ارتداد 50%</color>"
     },
     {
       "theZombieType": 252,
       "name": "قائد فرسان الخردق",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>يتقدم ممتطياً جواداً ملعوناً ويستدعي أتباعه عند الخطر.\n\n<color=black>الضرر: </color><color=#4B0082>80×6/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>4500 + 9000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع، يفرض اللعنة عند السحق، تحت 50% صحة يستدعي عمود فرسان سود، وعند موت حصانه يترجل ككوماندوز طلقات.</color>"
+      "info": "<size=36>يتقدم ممتطياً جواداً محظوراً ويستدعي أتباعه عند الخطر.\n\n<color=black>الضرر: </color><color=#4B0082>80×6/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>4500 + 9000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع، يفرض العائق عند السحق، تحت 50% صحة يستدعي عمود فرسان سود، وعند موت حصانه يترجل ككوماندوز طلقات.</color>"
     },
     {
       "theZombieType": 253,
-      "name": "شيطان الصندوق",
+      "name": "وحش الصندوق",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>تقذف صناديق مهرج ملعونة عن بُعد.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 4400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>صندوقها لا يجذبه المغناطيس؛ تقذفه غالباً للعمود الأخير بضرر 1000 وفرض 10% لعنة (أو تنفجر ذاتياً).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. اللعنة ×2 وتجديد الصندوق كل 6ث\n2. مناعة من صد المظلات</color>"
+      "info": "<size=36>تقذف صناديق مهرج محظورة عن بُعد.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 4400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>صندوقها لا يجذبه المغناطيس؛ تقذفه غالباً للعمود الأخير بضرر 1000 وفرض 10% عائق (أو تنفجر ذاتياً).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. العائق ×2 وتجديد الصندوق كل 6ث\n2. مناعة من صد المظلات</color>"
     },
     {
       "theZombieType": 254,
@@ -1162,7 +1162,7 @@
       "theZombieType": 256,
       "name": "بهلوان كرة القدم العملاق",
       "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
-      "info": "<size=36>يتدحرج عبر الثغرات ويمزق النباتات بمخالبه.\n\n<color=black>الضرر: </color><color=#4B0082>100 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>مقاومة إرجاع 80%، عضاته تفرض اللعنة، وبعد أول عضة يتدحرج 2.7 خانة.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتدحرج فور الظهور\n2. ضرر ×2 بعد التدحرج</color>"
+      "info": "<size=36>يتدحرج عبر الثغرات ويمزق النباتات بمخالبه.\n\n<color=black>الضرر: </color><color=#4B0082>100 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>مقاومة إرجاع 80%، عضاته تفرض العائق، وبعد أول عضة يتدحرج 2.7 خانة.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتدحرج فور الظهور\n2. ضرر ×2 بعد التدحرج</color>"
     },
     {
       "theZombieType": 257,

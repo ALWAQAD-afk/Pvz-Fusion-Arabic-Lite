@@ -381,6 +381,19 @@ class TestMetadataRoundTripAndRules(unittest.TestCase):
             self.assertLessEqual(len(visible), 22)
 
 
+        # Reverse en -> ar metadata matching & RTL shaping
+        ar_strings_dir = REPO_ROOT / "localization" / "ar" / "Strings"
+        exact_ar, pc_sources_ar, regex_ar, _counts_ar, req_ar = bmt.load_pc_translations(ar_strings_dir)
+        for en_sample in ("Sound Investment", " upgrades to ", "Crush Protection", "Please select a difficulty."):
+            translated, method = bmt.translate_literal(
+                en_sample, exact_ar, pc_sources_ar, {}, regex_ar, req_ar
+            )
+            self.assertIsNotNone(method, f"Expected reverse match for {en_sample!r}")
+            self.assertNotEqual(translated, en_sample)
+            shaped = shape_rtl_for_unity(translated)
+            self.assertTrue(shaped.strip())
+
+
 class TestAllScriptsCompile(unittest.TestCase):
     def test_all_python_files_compile_cleanly(self) -> None:
         py_files = sorted(SCRIPTS_DIR.rglob("*.py"))
