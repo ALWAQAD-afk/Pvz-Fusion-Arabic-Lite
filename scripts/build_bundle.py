@@ -336,7 +336,7 @@ def patch_text_assets(
                         continue
                     if val in exact_strings:
                         entry[field] = shape_rtl_for_unity(exact_strings[val])
-                    elif CJK_RE.search(val):
+                    else:
                         rendered = _translate_with_regex(val, compiled_regexs, exact_strings)
                         if rendered is not None:
                             entry[field] = shape_rtl_for_unity(rendered)
@@ -349,7 +349,7 @@ def patch_text_assets(
                         continue
                     if desc in exact_strings:
                         buff["descriptionOverride"] = shape_rtl_for_unity(exact_strings[desc])
-                    elif CJK_RE.search(desc):
+                    else:
                         rendered = _translate_with_regex(desc, compiled_regexs, exact_strings)
                         if rendered is not None:
                             buff["descriptionOverride"] = shape_rtl_for_unity(rendered)
@@ -721,6 +721,38 @@ def patch_ui_strings(
             ("customlevel_strings.json", "abyss_buffs.json", "travel_buffs.json", "odyssey_evolution.json"),
         )
     )
+
+    # Build reverse en -> local mappings for APKs/bundles with partially English strings
+    en_strings_dir = resolve_english_base_dir(strings_dir)
+    if en_strings_dir is not None and en_strings_dir != strings_dir and en_strings_dir.is_dir():
+        for rel_name in (
+            "core/translation_strings.json",
+            "android/android_metadata_strings.json",
+            "config/in_level_overrides.json",
+            "config/runtime_backing_strings.json",
+            "config/almanac_type_map.json",
+        ):
+            en_path = en_strings_dir / rel_name
+            if not en_path.is_file():
+                continue
+            en_payload = read_json_optional(en_path, default=None, warn=False)
+            if not isinstance(en_payload, dict):
+                continue
+            for zh_key, en_val in en_payload.items():
+                if not isinstance(zh_key, str) or not isinstance(en_val, str):
+                    continue
+                if zh_key in protected_names or en_val in protected_names:
+                    continue
+                ar_val = exact_map.get(zh_key)
+                if not ar_val or ar_val == en_val or CJK_RE.search(en_val):
+                    continue
+                stripped = en_val.strip()
+                if len(stripped) < 3:
+                    continue
+                if ("_" in stripped or "/" in stripped) and " " not in stripped:
+                    continue
+                exact_map.setdefault(en_val, ar_val)
+
     for protected in protected_names:
         exact_map.pop(protected, None)
 
@@ -786,48 +818,47 @@ def patch_ui_strings(
         if text not in protected_names:
             has_cjk = bool(CJK_RE.search(text))
             norm_text = text.replace("\r", "").strip()
-            if has_cjk or text in exact_map or norm_text in exact_map_norm:
-                if has_cjk:
-                    stats["total_cjk_seen"] += 1
-                if is_input_field:
-                    replacer = replace_input_field_text
-                elif is_ui_text:
-                    replacer = lambda r, v: replace_ui_text(r, v, ui_text_script_ids)
-                else:
-                    replacer = replace_tmp_text
+            if has_cjk:
+                stats["total_cjk_seen"] += 1
+            if is_input_field:
+                replacer = replace_input_field_text
+            elif is_ui_text:
+                replacer = lambda r, v: replace_ui_text(r, v, ui_text_script_ids)
+            else:
+                replacer = replace_tmp_text
 
-                val = exact_map.get(text)
-                if val is None:
-                    val = exact_map_norm.get(norm_text)
-                    if val is not None:
-                        if "\r\r\n" in text:
-                            val = val.replace("\r\n", "\n").replace("\n", "\r\r\n")
-                        elif "\r\n" in text:
-                            val = val.replace("\r\n", "\n").replace("\n", "\r\n")
-
+            val = exact_map.get(text)
+            if val is None:
+                val = exact_map_norm.get(norm_text)
                 if val is not None:
-                    val = format_ui_text_for_platform(val, platform=platform, is_ui_text=is_ui_text)
-                    new_raw = replacer(new_raw, val)
-                    stats["exact_matches"] += 1
-                    text_modified = True
-                else:
-                    for regex, repl in compiled_regexs:
-                        match = regex.search(text) or regex.search(norm_text)
-                        if match:
-                            try:
-                                translated_text = render_regex_template(repl, match, exact_map)
-                                translated_text = format_ui_text_for_platform(
-                                    translated_text, platform=platform, is_ui_text=is_ui_text
-                                )
-                                new_raw = replacer(new_raw, translated_text)
-                                stats["regex_matches"] += 1
-                                text_modified = True
-                                break
-                            except (ValueError, IndexError) as exc:
-                                print(
-                                    f"Warning: UI regex render failed ({regex.pattern!r}): {exc}",
-                                    file=sys.stderr,
-                                )
+                    if "\r\r\n" in text:
+                        val = val.replace("\r\n", "\n").replace("\n", "\r\r\n")
+                    elif "\r\n" in text:
+                        val = val.replace("\r\n", "\n").replace("\n", "\r\n")
+
+            if val is not None:
+                val = format_ui_text_for_platform(val, platform=platform, is_ui_text=is_ui_text)
+                new_raw = replacer(new_raw, val)
+                stats["exact_matches"] += 1
+                text_modified = True
+            else:
+                for regex, repl in compiled_regexs:
+                    match = regex.search(text) or regex.search(norm_text)
+                    if match:
+                        try:
+                            translated_text = render_regex_template(repl, match, exact_map)
+                            translated_text = format_ui_text_for_platform(
+                                translated_text, platform=platform, is_ui_text=is_ui_text
+                            )
+                            new_raw = replacer(new_raw, translated_text)
+                            stats["regex_matches"] += 1
+                            text_modified = True
+                            break
+                        except (ValueError, IndexError) as exc:
+                            print(
+                                f"Warning: UI regex render failed ({regex.pattern!r}): {exc}",
+                                file=sys.stderr,
+                            )
 
         backing_res = replace_runtime_backing_text(new_raw, runtime_backing)
         if backing_res is not None:
