@@ -25,7 +25,7 @@ LOC_EN = REPO_ROOT / "localization" / "en"
 
 PRES_FORM_RE = re.compile(r"[\uFB50-\uFDFF\uFE70-\uFEFF]")
 PLACEHOLDER_RE = re.compile(
-    r"(\{\d+(?:,[^}:]+)?(?::[^}]+)?\}|%(?:\d+\$)?[+\-#0 ]*(?:\d+)?(?:\.\d+)?[sdfuxX])"
+    r"(\{\d+(?:,[^}:]+)?(?::[^}]+)?\}|(?<![\d.])%(?:\d+\$)?[+\-#0]*(?:\d+)?(?:\.\d+)?[sdfuxX])"
 )
 COLOR_TAG_RE = re.compile(r"</?color(?:=[^>]*)?>", re.IGNORECASE)
 TAG_OPEN_RE = re.compile(r"<([a-z][a-z0-9-]*)(?:=[^>]*)?>", re.IGNORECASE)
@@ -65,12 +65,73 @@ def _check_string_pair(
     if en_colors != ar_colors:
         warnings.append(f"[{label}] <color> tag count differs: EN={en_colors} vs AR={ar_colors}")
 
-    # Verify any opened <color> or <b> has matching close in AR if EN had balanced tags
+    # Verify <color>, <b>, <i>, <u> tag balance: balanced AR tags (opens == closes) are always valid in TMP;
+    # otherwise require matching the English open-close delta.
     for tag in ("color", "b", "i", "u"):
+        en_opens = len(re.findall(rf"<{tag}(?:=[^>]*)?>", en_val, re.IGNORECASE)) if en_val else 0
+        en_closes = len(re.findall(rf"</{tag}>", en_val, re.IGNORECASE)) if en_val else 0
         opens = len(re.findall(rf"<{tag}(?:=[^>]*)?>", ar_val, re.IGNORECASE))
         closes = len(re.findall(rf"</{tag}>", ar_val, re.IGNORECASE))
-        if opens != closes:
+        expected_diff = (en_opens - en_closes) if en_val else 0
+        if (opens - closes) != expected_diff and opens != closes:
             errors.append(f"[{label}] Unbalanced <{tag}> tags in AR ({opens} open vs {closes} close)")
+
+    # Warn if a short single-line UI/button string significantly exceeds English length
+    is_ui_file = label.startswith(("Strings/core/", "Strings/android/", "Strings/config/"))
+    if is_ui_file and en_val and "\n" not in en_val and "\n" not in ar_val:
+        en_vis = re.sub(r"<[^>]+>", "", en_val).strip()
+        ar_vis = re.sub(r"<[^>]+>", "", ar_val).strip()
+        if 2 <= len(en_vis) <= 20 and len(ar_vis) > max(len(en_vis) + 4, int(len(en_vis) * 1.35)):
+            warnings.append(
+                f"[{label}] Narrow button/label length warning: EN({len(en_vis)})={en_vis!r} vs AR({len(ar_vis)})={ar_vis!r}"
+            )
+
+
+def _walk_nested_strings(ar_obj: Any, en_obj: Any, prefix: str, out: list[tuple[str, str, str]]) -> None:
+    if isinstance(ar_obj, dict):
+        for k, v in ar_obj.items():
+            if k in ("source", "titles"):
+                continue
+            ev = en_obj.get(k, "") if isinstance(en_obj, dict) else ""
+            _walk_nested_strings(v, ev, f"{prefix}.{k}" if prefix else str(k), out)
+    elif isinstance(ar_obj, list):
+        for idx, v in enumerate(ar_obj):
+            ev = en_obj[idx] if isinstance(en_obj, list) and idx < len(en_obj) else ""
+            _walk_nested_strings(v, ev, f"{prefix}[{idx}]", out)
+    elif isinstance(ar_obj, str) and ar_obj.strip():
+        out.append((prefix, str(en_obj) if isinstance(en_obj, str) else "", ar_obj))
+
+
+def _has_visible_text(val: Any) -> bool:
+    return isinstance(val, str) and bool(re.sub(r"<[^>]+>", "", val).strip())
+
+
+def _count_translatable_en(en_obj: Any, name: str, protected: set[str]) -> int:
+    if name in ("translation_regexs.json", "customlevel_regexs.json") and isinstance(en_obj, dict):
+        return len(en_obj)
+    if isinstance(en_obj, dict):
+        if "plants" in en_obj and isinstance(en_obj["plants"], list):
+            return sum(
+                1
+                for item in en_obj["plants"]
+                if isinstance(item, dict)
+                for f in ("name", "introduce", "info", "cost")
+                if _has_visible_text(item.get(f))
+            )
+        if "zombies" in en_obj and isinstance(en_obj["zombies"], list):
+            return sum(
+                1
+                for item in en_obj["zombies"]
+                if isinstance(item, dict)
+                for f in ("name", "introduce", "info")
+                if _has_visible_text(item.get(f))
+            )
+        if name == "LevelCreatorHelpTranslate.json" or any(isinstance(v, (dict, list)) for v in en_obj.values()):
+            pairs: list[tuple[str, str, str]] = []
+            _walk_nested_strings(en_obj, en_obj, "", pairs)
+            return len(pairs)
+        return sum(1 for k, v in en_obj.items() if k not in protected and isinstance(v, str) and v.strip())
+    return 0
 
 
 def main() -> int:
@@ -181,6 +242,16 @@ def main() -> int:
                                 warnings,
                             )
                             translated_count += 1
+            elif ar_path.name in ("glossary_ar.json", "locale.json"):
+                continue
+            elif any(isinstance(v, (dict, list)) for v in ar_data.values()):
+                pairs: list[tuple[str, str, str]] = []
+                _walk_nested_strings(ar_data, en_data if isinstance(en_data, dict) else {}, "", pairs)
+                for sub_key, en_v, ar_v in pairs:
+                    if sub_key in protected_names and ar_v != sub_key:
+                        errors.append(f"[{rel}] Protected Enum name {sub_key!r} was translated to {ar_v!r}")
+                    _check_string_pair(en_v, ar_v, f"{rel}#{sub_key}", errors, warnings)
+                    translated_count += 1
             else:
                 for k, v in ar_data.items():
                     if k in protected_names and v != k:
@@ -191,9 +262,41 @@ def main() -> int:
                             _check_string_pair(en_v, v, f"{rel}#{k}", errors, warnings)
                         translated_count += 1
 
+    # 4. Verify Android required overrides coverage
+    req_path = LOC_EN / "Strings" / "android" / "android_required_overrides.json"
+    if req_path.is_file():
+        req_keys = _load_json(req_path, errors)
+        ar_ts_path = LOC_AR / "Strings" / "core" / "translation_strings.json"
+        ar_meta_path = LOC_AR / "Strings" / "android" / "android_metadata_strings.json"
+        ar_ts = _load_json(ar_ts_path, errors) if ar_ts_path.is_file() else {}
+        ar_meta = _load_json(ar_meta_path, errors) if ar_meta_path.is_file() else {}
+        if isinstance(req_keys, list) and isinstance(ar_ts, dict) and isinstance(ar_meta, dict):
+            missing_req = [k for k in req_keys if k not in ar_ts and k not in ar_meta]
+            if missing_req:
+                errors.append(f"Missing android_required_overrides keys: {missing_req[:10]}")
+
+    # 5. Calculate coverage vs translatable EN entries (excluding non-translatable fallbacks)
+    non_translatable = {
+        "locale.json",
+        "Strings/config/shooting_group_names.json",
+        "Strings/config/custom_iz_level_map.json",
+        "Strings/android/android_required_overrides.json",
+        "Textures/Texture_TOC.json",
+        "Editor/eventnode_port_map.json",
+    }
+    en_total = 0
+    for en_path in sorted(LOC_EN.rglob("*.json")):
+        rel_str = str(en_path.relative_to(LOC_EN)).replace("\\", "/")
+        if rel_str in non_translatable:
+            continue
+        en_obj = _load_json(en_path, errors)
+        if en_obj is not None:
+            en_total += _count_translatable_en(en_obj, en_path.name, protected_names)
+    cov_pct = (translated_count / en_total * 100.0) if en_total else 0.0
+
     print(
-        f"QA Summary: {len(json_files)} JSON file(s), {translated_count} translated field(s), "
-        f"{len(warnings)} warning(s), {len(errors)} error(s)"
+        f"QA Summary: {len(json_files)} JSON file(s), {translated_count}/{en_total} translated field(s) "
+        f"({cov_pct:.2f}%), {len(warnings)} warning(s), {len(errors)} error(s)"
     )
     for w in warnings[:20]:
         print(f"  WARN: {w}")

@@ -1037,7 +1037,11 @@ def main() -> int:
                 }
             )
 
-        translated_text = shape_rtl_for_unity(translated_text.replace("\u2014", "-"))
+        is_long_buff = modifier_reason is not None or len(re.sub(r"<[^>]+>", "", translated_text)) > 35
+        meta_wrap = 22 if is_long_buff else None
+        translated_text = shape_rtl_for_unity(
+            translated_text.replace("\u2014", "-"), wrap_width=meta_wrap
+        )
         final_methods.append(method)
         if CJK_RE.search(translated_text):
             cjk_after += 1

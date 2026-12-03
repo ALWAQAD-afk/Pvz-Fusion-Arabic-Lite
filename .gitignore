@@ -55,6 +55,7 @@ release.keystore
 !docs/signing/
 !docs/signing/**
 .venv/
+qa_screenshots/
 build/
 temp/
 artifacts/

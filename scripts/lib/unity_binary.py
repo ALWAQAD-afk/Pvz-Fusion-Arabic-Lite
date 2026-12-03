@@ -188,7 +188,7 @@ def patch_almanac_text_asset(
                 val = val.lstrip("\r\n")
                 if not val.endswith("\n"):
                     val = val + "\n"
-            wrap_w = 44 if field_name in ("introduce", "info") else None
+            wrap_w = 22 if field_name in ("introduce", "info") else None
             item[field_name] = shape_rtl_for_unity(val, wrap_width=wrap_w)
             fields_updated += 1
             entry_touched = True

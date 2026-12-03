@@ -298,7 +298,7 @@ def patch_text_assets(
                 if orig_title in detail_trans:
                     text_val = detail_trans[orig_title]
                     if isinstance(text_val, str):
-                        text_val = shape_rtl_for_unity(clean_size_tags(text_val), wrap_width=44)
+                        text_val = shape_rtl_for_unity(clean_size_tags(text_val), wrap_width=22)
                     detail["text"] = text_val
                 mapped_type = almanac_type_map.get(detail.get("type"), detail.get("type"))
                 if isinstance(mapped_type, str):
@@ -391,7 +391,7 @@ def patch_text_assets(
                     if isinstance(topic, dict):
                         for k in ("title", "body"):
                             if isinstance(topic.get(k), str):
-                                wrap_w = 46 if k == "body" else None
+                                wrap_w = 22 if k == "body" else None
                                 topic[k] = shape_rtl_for_unity(topic[k], wrap_width=wrap_w)
                 data = obj.read()
                 data.m_Script = json.dumps(help_json, ensure_ascii=False, indent=2)
@@ -436,7 +436,7 @@ def patch_text_assets(
                 if not tip_trans and isinstance(tip_val, str) and CJK_RE.search(tip_val):
                     tip_trans = _translate_with_regex(tip_val, compiled_regexs, exact_strings)
                 if tip_trans and tip_trans != tip_val:
-                    tree["tips"] = shape_rtl_for_unity(tip_trans, wrap_width=46)
+                    tree["tips"] = shape_rtl_for_unity(tip_trans, wrap_width=22)
                     data.m_Script = json.dumps(tree, ensure_ascii=False)
                     modified = True
                     stats["tips_updated"] = stats.get("tips_updated", 0) + 1

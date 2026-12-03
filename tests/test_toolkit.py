@@ -367,12 +367,18 @@ class TestMetadataRoundTripAndRules(unittest.TestCase):
         self.assertIn("\uFE8D\u064B", shape_rtl_for_unity("شكراً"))
         self.assertIn("\uFE8E\u064B", shape_rtl_for_unity("كتاباً"))
 
-        # Multi-line wrapping puts first logical words on the top line
-        para = shape_rtl_for_unity("الكلمةالأولى هنا والكلمةالأخيرة هناك", wrap_width=18)
+        # Multi-line wrapping puts first logical words on the top line (22-char max visible width)
+        para = shape_rtl_for_unity(
+            "<color=black>كيف تستطيع نبتة واحدة إنتاج وإطلاق كل هذه البازلاء؟</color>",
+            wrap_width=22,
+        )
         lines = para.split("\n")
-        self.assertGreaterEqual(len(lines), 2)
-        self.assertIn(shape_rtl_for_unity("الكلمةالأولى"), lines[0])
-        self.assertIn(shape_rtl_for_unity("هناك"), lines[-1])
+        self.assertGreaterEqual(len(lines), 3)
+        self.assertIn(shape_rtl_for_unity("كيف"), lines[0])
+        self.assertIn(shape_rtl_for_unity("البازلاء؟"), lines[-1])
+        for line in lines:
+            visible = re.sub(r"<[^>]+>", "", line)
+            self.assertLessEqual(len(visible), 22)
 
 
 class TestAllScriptsCompile(unittest.TestCase):
