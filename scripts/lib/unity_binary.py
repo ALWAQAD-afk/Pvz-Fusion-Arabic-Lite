@@ -6,7 +6,7 @@ import struct
 from typing import Any
 
 from .common import NORMALIZE_PERCENT_SIZE_RE, clean_size_tags, normalize_almanac_text
-from .rtl_shaping import shape_rtl_for_unity
+from .rtl_shaping import align_right_multiline, shape_rtl_for_unity
 
 TEXT_OFFSET = 88
 UI_TEXT_OFFSET = 144
@@ -189,7 +189,10 @@ def patch_almanac_text_asset(
                 if not val.endswith("\n"):
                     val = val + "\n"
             wrap_w = 22 if field_name in ("introduce", "info") else None
-            item[field_name] = shape_rtl_for_unity(val, wrap_width=wrap_w)
+            shaped = shape_rtl_for_unity(val, wrap_width=wrap_w)
+            if field_name in ("introduce", "info"):
+                shaped = align_right_multiline(shaped)
+            item[field_name] = shaped
             fields_updated += 1
             entry_touched = True
 

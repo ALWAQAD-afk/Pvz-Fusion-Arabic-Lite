@@ -381,17 +381,19 @@ class TestMetadataRoundTripAndRules(unittest.TestCase):
             self.assertLessEqual(len(visible), 22)
 
 
-        # Reverse en -> ar metadata matching & RTL shaping
-        ar_strings_dir = REPO_ROOT / "localization" / "ar" / "Strings"
-        exact_ar, pc_sources_ar, regex_ar, _counts_ar, req_ar = bmt.load_pc_translations(ar_strings_dir)
-        for en_sample in ("Sound Investment", " upgrades to ", "Crush Protection", "Please select a difficulty."):
-            translated, method = bmt.translate_literal(
-                en_sample, exact_ar, pc_sources_ar, {}, regex_ar, req_ar
-            )
-            self.assertIsNotNone(method, f"Expected reverse match for {en_sample!r}")
-            self.assertNotEqual(translated, en_sample)
-            shaped = shape_rtl_for_unity(translated)
-            self.assertTrue(shaped.strip())
+
+
+class TestArabicTexturesSize(unittest.TestCase):
+    def test_ar_textures_match_english_dimensions(self) -> None:
+        from PIL import Image
+
+        ar_root = REPO_ROOT / "localization" / "ar" / "Textures"
+        en_root = REPO_ROOT / "localization" / "en" / "Textures"
+        files = sorted(ar_root.rglob("*.png"))
+        self.assertTrue(files)
+        for ar_png in files:
+            with Image.open(ar_png) as a, Image.open(en_root / ar_png.relative_to(ar_root)) as e:
+                self.assertEqual(a.size, e.size, ar_png.name)
 
 
 class TestAllScriptsCompile(unittest.TestCase):

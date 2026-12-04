@@ -824,14 +824,5 @@
   "^Page\\s*\\((\\d+/\\d+)\\)$": "صفحة ({1})",
   "^Current Luck:\\s*(.+)$": "الحظ الحالي: {1}",
   "^Enemies on the field:\\s*(\\d+)$": "الأعداء في الساحة: {1}",
-  "^Select Cycle (\\d+) Spawn Route$": "اختر مسار الموجة {1}",
-  "^Money:\\s*\\$(\\d+)$": "المال: {1}$",
-  "^Unlock (.+)$": "فتح {1}",
-  "^Completions at this difficulty:\\s*(\\d+)$": "مرات الإتمام بهذه الصعوبة: {1}",
-  "^Current Zoom:\\s*(.+)$": "التقريب الحالي: {1}",
-  "^Zombie\\(s\\):\\s*(\\d+)$": "الزومبي: {1}",
-  "^(.+?)\\s+upgrades to\\s+(.+)$": "{1} يترقى إلى {2}",
-  "^Role:\\s*(.+)$": "الدور: {1}",
-  "^(\\d+) extra rerolls, normal Zombie count$": "{1} محاولات إضافية، عدد زومبي عادي",
-  "^(\\d+) extra rerolls, Zombies have (\\d+)x HP$": "{1} محاولات إضافية، صحة الزومبي ×{2}"
+  "^Select Cycle (\\d+) Spawn Route$": "اختر مسار الموجة {1}"
 }

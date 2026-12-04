@@ -15,6 +15,7 @@ import json
 import os
 import shutil
 import tempfile
+import uuid
 import zipfile
 from pathlib import Path
 
@@ -22,6 +23,7 @@ from pathlib import Path
 DATA_ENTRY = "assets/bin/Data/data.unity3d"
 METADATA_ENTRY = "assets/bin/Data/Managed/Metadata/global-metadata.dat"
 RESOURCES_ENTRY = "assets/bin/Data/resources.resource"
+GUID_ENTRY = "assets/bin/Data/unity_app_guid"
 SIGNATURE_SUFFIXES = (".SF", ".RSA", ".DSA", ".EC")
 
 
@@ -85,6 +87,10 @@ def main() -> int:
     removed_signatures: list[str] = []
     replaced: list[dict[str, object]] = []
     seen: set[str] = set()
+    # New app GUID per release forces Unity on Android to drop its cached global-metadata.dat.
+    guid_seed = sha256_file(args.metadata) + sha256_file(args.data_bundle)
+    new_guid = uuid.uuid5(uuid.NAMESPACE_URL, guid_seed).hex
+    guid_replaced = False
     try:
         with zipfile.ZipFile(args.base_apk, "r") as source, zipfile.ZipFile(
             temporary, "w", allowZip64=True
@@ -92,6 +98,14 @@ def main() -> int:
             for info in source.infolist():
                 if is_old_signature(info.filename):
                     removed_signatures.append(info.filename)
+                    continue
+                if info.filename == GUID_ENTRY:
+                    cloned = copy.copy(info)
+                    cloned.file_size = 0
+                    cloned.compress_size = 0
+                    cloned.CRC = 0
+                    target.writestr(cloned, new_guid.encode("ascii"))
+                    guid_replaced = True
                     continue
                 replacement = replacements.get(info.filename)
                 if replacement is None:
@@ -108,6 +122,8 @@ def main() -> int:
                         "replacement_sha256": sha256_file(replacement),
                     }
                 )
+        if not guid_replaced:
+            raise KeyError(f"base APK is missing {GUID_ENTRY}")
         missing = replacements.keys() - seen
         if missing:
             raise KeyError(f"base APK is missing expected entries: {sorted(missing)}")
@@ -146,6 +162,7 @@ def main() -> int:
         },
         "removed_signature_entries": sorted(removed_signatures),
         "replaced_entries": replaced,
+        "unity_app_guid": new_guid,
     }
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

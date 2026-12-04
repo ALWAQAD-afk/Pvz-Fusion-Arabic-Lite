@@ -343,6 +343,15 @@ def _wrap_logical_line(line: str, wrap_width: int) -> list[str]:
     return wrapped
 
 
+def align_right_multiline(text: str) -> str:
+    """Prefix multi-line shaped text with <align=right> unless it already has an align tag."""
+    if not isinstance(text, str) or "<align=" in text.lower():
+        return text
+    if "\n" not in text and "\\n" not in text:
+        return text
+    return "<align=right>" + text
+
+
 def shape_rtl_for_unity(text: str, wrap_width: int | None = None) -> str:
     """Shape and visually reorder Arabic/Persian text for Unity LTR rendering."""
     if not text or not RTL_CHAR_RE.search(text):

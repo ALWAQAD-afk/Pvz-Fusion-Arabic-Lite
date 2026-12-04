@@ -452,41 +452,6 @@ def load_pc_translations(
         regex_entries.extend(compiled)
         counts[filename] = len(compiled)
 
-    # Build reverse en -> local mappings for APKs with partially English strings
-    en_strings_dir = resolve_english_base_dir(strings_dir)
-    if en_strings_dir is not None and en_strings_dir != strings_dir and en_strings_dir.is_dir():
-        en_reverse_added = 0
-        for rel_name in (
-            "core/translation_strings.json",
-            "android/android_metadata_strings.json",
-            "config/in_level_overrides.json",
-            "config/runtime_backing_strings.json",
-            "config/almanac_type_map.json",
-        ):
-            en_path = en_strings_dir / rel_name
-            if not en_path.is_file():
-                continue
-            en_payload = read_json_optional(en_path, default=None, warn=False)
-            if not isinstance(en_payload, dict):
-                continue
-            for zh_key, en_val in en_payload.items():
-                if not isinstance(zh_key, str) or not isinstance(en_val, str):
-                    continue
-                if zh_key in ROUGE_SHOOTING_GROUP_NAMES or en_val in ROUGE_SHOOTING_GROUP_NAMES:
-                    continue
-                ar_val = exact.get(zh_key)
-                if not ar_val or ar_val == en_val or CJK_RE.search(en_val):
-                    continue
-                stripped = en_val.strip()
-                if len(stripped) < 3:
-                    continue
-                if ("_" in stripped or "/" in stripped) and " " not in stripped:
-                    continue
-                if en_val not in exact:
-                    exact[en_val] = ar_val
-                    en_reverse_added += 1
-        counts["en_reverse_exact"] = en_reverse_added
-
     pc_exact_sources = set(exact)
 
     android_confirmed = read_json_with_english_fallback(strings_dir, "android_metadata_strings.json", default={}, warn=False)
@@ -665,7 +630,7 @@ def translate_literal(
             seen.add(value)
         return value
 
-    if not CJK_RE.search(text) and text not in exact:
+    if not CJK_RE.search(text) and not (text in exact and NON_CJK_UI_SYMBOL_RE.search(text)):
         return text, None
     if text in active_protected:
         return text, None
@@ -1073,7 +1038,7 @@ def main() -> int:
             )
 
         is_long_buff = modifier_reason is not None or len(re.sub(r"<[^>]+>", "", translated_text)) > 35
-        meta_wrap = 22 if is_long_buff else None
+        meta_wrap = 28 if is_long_buff else None
         translated_text = shape_rtl_for_unity(
             translated_text.replace("\u2014", "-"), wrap_width=meta_wrap
         )

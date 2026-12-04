@@ -44,7 +44,7 @@ from lib.common import (  # noqa: E402
     resolve_locale_font,
     write_json_atomic,
 )
-from lib.rtl_shaping import shape_rtl_for_unity  # noqa: E402
+from lib.rtl_shaping import align_right_multiline, shape_rtl_for_unity  # noqa: E402
 from lib.unity_binary import (  # noqa: E402
     TEXT_OFFSET,
     UI_TEXT_OFFSET,
@@ -298,7 +298,9 @@ def patch_text_assets(
                 if orig_title in detail_trans:
                     text_val = detail_trans[orig_title]
                     if isinstance(text_val, str):
-                        text_val = shape_rtl_for_unity(clean_size_tags(text_val), wrap_width=22)
+                        text_val = align_right_multiline(
+                            shape_rtl_for_unity(clean_size_tags(text_val), wrap_width=48)
+                        )
                     detail["text"] = text_val
                 mapped_type = almanac_type_map.get(detail.get("type"), detail.get("type"))
                 if isinstance(mapped_type, str):
@@ -721,37 +723,6 @@ def patch_ui_strings(
             ("customlevel_strings.json", "abyss_buffs.json", "travel_buffs.json", "odyssey_evolution.json"),
         )
     )
-
-    # Build reverse en -> local mappings for APKs/bundles with partially English strings
-    en_strings_dir = resolve_english_base_dir(strings_dir)
-    if en_strings_dir is not None and en_strings_dir != strings_dir and en_strings_dir.is_dir():
-        for rel_name in (
-            "core/translation_strings.json",
-            "android/android_metadata_strings.json",
-            "config/in_level_overrides.json",
-            "config/runtime_backing_strings.json",
-            "config/almanac_type_map.json",
-        ):
-            en_path = en_strings_dir / rel_name
-            if not en_path.is_file():
-                continue
-            en_payload = read_json_optional(en_path, default=None, warn=False)
-            if not isinstance(en_payload, dict):
-                continue
-            for zh_key, en_val in en_payload.items():
-                if not isinstance(zh_key, str) or not isinstance(en_val, str):
-                    continue
-                if zh_key in protected_names or en_val in protected_names:
-                    continue
-                ar_val = exact_map.get(zh_key)
-                if not ar_val or ar_val == en_val or CJK_RE.search(en_val):
-                    continue
-                stripped = en_val.strip()
-                if len(stripped) < 3:
-                    continue
-                if ("_" in stripped or "/" in stripped) and " " not in stripped:
-                    continue
-                exact_map.setdefault(en_val, ar_val)
 
     for protected in protected_names:
         exact_map.pop(protected, None)
