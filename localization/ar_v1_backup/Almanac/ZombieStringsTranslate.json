@@ -1,0 +1,1462 @@
+{
+  "zombies": [
+    {
+      "theZombieType": 0,
+      "name": "زومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي حديقة عادي.\n\n<color=black>الضرر: </color><color=#4B0082>50/0.5ث (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>270</color>"
+    },
+    {
+      "theZombieType": 1,
+      "name": "زومبي العلم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يشير وصوله إلى موجة ضخمة من الزومبي.\n\n<color=black>المتانة: </color><color=#4B0082>270</color>\n<color=black>السمات: </color><color=#4B0082>يظهر في موجات الراية فقط افتراضياً، وأسرع قليلاً من الزومبي العادي.</color>"
+    },
+    {
+      "theZombieType": 2,
+      "name": "زومبي المخروط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مخروط المرور على رأسه يضاعف صموده مرتين.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 370 (النوع 1)</color>"
+    },
+    {
+      "theZombieType": 3,
+      "name": "زومبي القفز بالزانة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقفز زومبي الزانة باستخدام عصاه.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>يقفز فوق أول نبتة تصادفه. تصده النباتات الطويلة.</color>"
+    },
+    {
+      "theZombieType": 4,
+      "name": "زومبي الدلو",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>خوذة الدلو تمنحه مقاومة عالية جداً للضرر.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يمكن إزالة الدلو بفطر المغناطيس.</color>"
+    },
+    {
+      "theZombieType": 5,
+      "name": "زومبي الجريدة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>توفر صحيفته دفاعاً محدوداً.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 200 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يسير ببطء أولاً، ثم يتسارع بعد فقدان صحيفته (سرعة الحركة ×2.5، الهجوم ×1.5).</color>"
+    },
+    {
+      "theZombieType": 6,
+      "name": "راقص القفز بالزانة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>بعد القفز يستدعي راقصي الزانة الاحتياطيين.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>يستدعي 4 راقصي زانة احتياطيين بعد القفز، ولا يستدعيهم إذا صُدّت قفزته.</color>"
+    },
+    {
+      "theZombieType": 7,
+      "name": "راقص الزانة الاحتياطي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتسلق فوق النبتة.\n\n<color=black>المتانة: </color><color=#4B0082>270</color>\n<color=black>السمات: </color><color=#4B0082>يقفز فوق أول نبتة يصادفها. تصده النباتات الطويلة.</color>"
+    },
+    {
+      "theZombieType": 8,
+      "name": "زومبي الباب الشبكي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يصد الطلقات القادمة من الأمام.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يمكن إزالة الباب الشبكي بفطر المغناطيس.</color>"
+    },
+    {
+      "theZombieType": 9,
+      "name": "زومبي كرة القدم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يركض بسرعة فائقة.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يمكن إزالة خوذة كرة القدم بفطر المغناطيس.</color>"
+    },
+    {
+      "theZombieType": 10,
+      "name": "زومبي مايكل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقود الهجوم بحركات رقصه الأسطورية.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>يستدعي 4 راقصي قفز بالزانة ويعيد استدعاءهم عند موت أحدهم. لا يستدعي أثناء الأكل.</color>"
+    },
+    {
+      "theZombieType": 11,
+      "name": "زومبي عوامة البطة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستطيع السباحة في مسارات الماء.\n\n<color=black>المتانة: </color><color=#4B0082>270</color>"
+    },
+    {
+      "theZombieType": 12,
+      "name": "زومبي عوامة المخروط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستطيع السباحة في مسارات الماء.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 370 (النوع 1)</color>"
+    },
+    {
+      "theZombieType": 13,
+      "name": "زومبي عوامة الدلو",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستطيع السباحة في مسارات الماء.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>"
+    },
+    {
+      "theZombieType": 14,
+      "name": "غواصة الزومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>المركبة الأولى للزومبي ضد النباتات المائية.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>تتحرك بسرعة وتُغرق أي نبتة تلامسها، مسببة 500 ضرر للنباتات المقاومة للسحق.</color>"
+    },
+    {
+      "theZombieType": 15,
+      "name": "الزومبي الباحث",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يسبب ضرراً هائلاً برفقة كتبه المتينة.\n\n<color=black>الضرر: </color><color=#4B0082>400</color>\n<color=black>المتانة: </color><color=#4B0082>720 + 1100 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>مناعة مؤقتة وسرعة متزايدة (الحركة ×10، الهجوم ×3) بعد تحطم كتابه.</color>"
+    },
+    {
+      "theZombieType": 16,
+      "name": "جرافة الجليد زومبوني",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تسحق النباتات وتترك مساراً جليدياً خلفها.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>محصنة ضد التجميد الجزئي والتجميد الجزئي العميق.</color>"
+    },
+    {
+      "theZombieType": 17,
+      "name": "زومبي الغطس",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يغوص تحت الماء.\n\n<color=black>المتانة: </color><color=#4B0082>270</color>\n<color=black>السمات: </color><color=#4B0082>يغوص لتفادي هجمات المقذوفات المستقيمة.</color>"
+    },
+    {
+      "theZombieType": 18,
+      "name": "زلاجة زومبوني",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تظهر فقط عند وجود جليد في الساحة.\n\n<color=black>المتانة: </color><color=#4B0082>2700</color>\n<color=black>السمات: </color><color=#4B0082>تتحرك بسرعة كبيرة فوق الجليد. محصنة ضد التجميد الجزئي والعميق.</color>"
+    },
+    {
+      "theZombieType": 19,
+      "name": "زومبي راكب الدولفين",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستخدم الدلافين لتجاوز دفاعاتك.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>يقفز فوق أول نبتة يصادفها. تصده النباتات الطويلة.</color>"
+    },
+    {
+      "theZombieType": 20,
+      "name": "زومبي الرمح الثلاثي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يرمي رمحاً ثلاثياً لمهاجمة نباتاتك.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>بعد 6-9ث من الدخول أو عند إعاقته، يرمي رمحاً ثلاثياً يسبب البلل وضرراً يساوي 20% (أدنى 60) من صحة النبتة الحالية.</color>\n<color=black>أدنى مدى بحث: </color><color=#4B0082>3 خانات أمامه</color>"
+    },
+    {
+      "theZombieType": 21,
+      "name": "صندوق الماس",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>هل هذا... زومبي مخروط؟\n\n<color=black>المتانة: </color><color=#4B0082>2000 + 4400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يتحول إلى صندوق الذهب عند فقدان درعه.</color>"
+    },
+    {
+      "theZombieType": 22,
+      "name": "صندوق الذهب",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>هل هذا... زومبي مخروط؟\n\n<color=black>المتانة: </color><color=#4B0082>2000 + 2200 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يتحول إلى صندوق الفضة عند فقدان درعه.</color>"
+    },
+    {
+      "theZombieType": 23,
+      "name": "صندوق الفضة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>هل هذا... زومبي مخروط؟\n\n<color=black>المتانة: </color><color=#4B0082>2000 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يتحول إلى زومبي المخروط عند فقدان درعه.</color>"
+    },
+    {
+      "theZombieType": 24,
+      "name": "زومبي صندوق المهرج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحمل مفاجأة متفجرة.\n\n<color=black>ضرر الانفجار: </color><color=#4B0082>1 مليون</color>\n<color=black>نطاق الانفجار: </color><color=#4B0082>1.375 خانة (≈ 3×3)</color>\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>ينفجر أحياناً ويقضي فوراً على النباتات المحيطة.</color>"
+    },
+    {
+      "theZombieType": 25,
+      "name": "زومبي البالون",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطفو فوق الساحة محصناً ضد معظم الهجمات.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 20 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>لا تصيبه معظم النباتات أثناء الطيران.</color>"
+    },
+    {
+      "theZombieType": 26,
+      "name": "منطاد الزومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يسقط قنابل قاتلة أثناء تحليقه فوق نباتاتك.\n\n<color=black>ضرر القنبلة: </color><color=#4B0082>500</color>\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>يسقط قنابل صندوق المهرج كل 3ث على النبتة أسفله. يرتد نصف خانة بفعل نفل الرياح، ويسقط بعد 10 إصابات من الصبار المغناطيسي أو الماجنيتار.</color>"
+    },
+    {
+      "theZombieType": 27,
+      "name": "يتي راكب الحوت الأبيض",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقفز للأمام ثلاث خانات ثم يستدير ليهاجم نباتاتك من الخلف.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>لا يمكن صد قفزته بالنباتات الطويلة.</color>"
+    },
+    {
+      "theZombieType": 28,
+      "name": "زومبي الحفّار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحفر تحت الأرض لتجاوز دفاعاتك.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>يحفر نفقاً ويظهر يسار العشب. معرض لفطر المغناطيس ولغم البطاطس الجاهز.</color>"
+    },
+    {
+      "theZombieType": 29,
+      "name": "مروحية جوزة الدلو",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>محصنة ضد نفل الرياح!\n\n<color=black>المتانة: </color><color=#4B0082>270 + 500 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصنة ضد نفل الرياح. تكسب خوذة جوزة الدلو بمتانة 2200 (النوع 1) عند الهبوط.</color>"
+    },
+    {
+      "theZombieType": 30,
+      "name": "مهرج الصندوق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>قد ينفجر أيضاً بعد موته!\n\n<color=black>المتانة: </color><color=#4B0082>720 + 370 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يصبح شرساً وتتضاعف سرعته بعد الانفجار. عند هزيمته لديه فرصة للانفجار والتحول لزومبي صندوق المهرج، وتزيد الفرصة مع بقائه في الساحة.</color>"
+    },
+    {
+      "theZombieType": 31,
+      "name": "زومبي المنجنيق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقذف كرات السلة لمهاجمة نباتاتك.\n\n<color=black>الضرر: </color><color=#4B0082>60/3ث</color>\n<color=black>المتانة: </color><color=#4B0082>850</color>\n<color=black>السمات: </color><color=#4B0082>يقذف الكرات على أقصى نبتة يساراً بمساره. بعد نفاد 25 كرة يتقدم ويسحق النباتات.</color>"
+    },
+    {
+      "theZombieType": 32,
+      "name": "زومبي العصا النطاطة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقفز فوق دفاعاتك.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>يقفز فوق النباتات. يمكن نزع العصا النطاطة بفطر المغناطيس.</color>"
+    },
+    {
+      "theZombieType": 33,
+      "name": "زومبي السلم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستخدم سلماً لتخطي العوائق.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 720 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يضع السلم لتجاوز الدفاعات (لا يمكن نقل النبتة بالقفاز). تُدمر السلالم بالمحارق ويُنزع السلم بفطر المغناطيس.</color>"
+    },
+    {
+      "theZombieType": 34,
+      "name": "زومبي البطيخ النطاط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يشحن طاقته ويقفز نحو دفاعاتك!\n\n<color=black>المتانة: </color><color=#4B0082>270 + 2200 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>في النصف الأيمن يشحن 5ث ثم يقفز قفزة كبيرة (~4 خانات) مرة واحدة.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>دمجات المظلة</color>"
+    },
+    {
+      "theZombieType": 35,
+      "name": "العملاق غارغانتوار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي ضخم وبطيء يسحق كل ما يعترض طريقه.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>عملاق. يرمي قزماً عند نصف صحته. يسبب 500 ضرر للمقاومات للسحق، 50 لصخرة الأشواك، و1800 للمنوّمين بكل ضربة.</color>"
+    },
+    {
+      "theZombieType": 36,
+      "name": "العملاق غيغا غارغانتوار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>العملاق الهائج يسحق كل شيء بقوة مرعبة.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>يرث جميع سمات العملاق العادي.</color>"
+    },
+    {
+      "theZombieType": 37,
+      "name": "القزم إمب",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>صغير وماكر يتسلل للمساحات الضيقة.\n\n<color=black>المتانة: </color><color=#4B0082>270</color>\n<color=black>السمات: </color><color=#4B0082>أثناء وجوده بالجو يمكن طرده خارج الشاشة بقدرات بعض دمجات المظلة.</color>"
+    },
+    {
+      "theZombieType": 38,
+      "name": "العملاق الآلي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ابتكار آلي معدني بالكامل يدوس دفاعاتك بلا تردد.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> عملاق محصن ضد معظم الحالات.\n<color=black>•</color> يسحق النباتات (500 لمقاومات السحق، 150 لصخرة الأشواك)، ويسبب 1000 ضرر/ث للمنوّمين.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>فطر المغناطيس</color>"
+    },
+    {
+      "theZombieType": 39,
+      "name": "العملاق الآلي الفائق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>أحدث آلة دمار تقترب بخطى ثابتة.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>يرث جميع سمات العملاق الآلي.</color>"
+    },
+    {
+      "theZombieType": 40,
+      "name": "جوزة الزومبي الآلية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>كرة بولينغ متدحرجة في صف الزومبي.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> تبدل المسار عند إصابة نبتة وتتسارع بالمنحدرات.\n<color=black>•</color> تسحق النباتات بمتانة ≤1000 وتسبب 1000 ضرر للأقوى.\n<color=black>•</color> العيون الحمراء/الزرقاء تطلق كرة نار/جليد و5 أقزام عند الموت؛ الصفراء تسقط شظية ميكا-نت.\n<color=black>•</color> الكرات تصد 30 طلقة وتدوم 30ث.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>دمجات المظلة</color>"
+    },
+    {
+      "theZombieType": 41,
+      "name": "تمثال الزومبي الفضي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي تحول لتمثال فضي.\n\n<color=black>المتانة: </color><color=#4B0082>200</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> ثابت ولا يُعاد توجيه ضرره ولا يُدفع بالمظلة.\n<color=black>•</color> يخسر صحته سريعاً بعد 15ث.\n<color=black>•</color> يسقط ماسة (1000 عملة) عند موته.</color>"
+    },
+    {
+      "theZombieType": 42,
+      "name": "تمثال الزومبي الذهبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تمثال ذهبي رمز الثراء!\n\n<color=black>المتانة: </color><color=#4B0082>300</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> ثابت ولا يُعاد توجيه ضرره ولا يُدفع بالمظلة.\n<color=black>•</color> يخسر صحته سريعاً بعد 15ث.\n<color=black>•</color> يسقط 3 ماسات (3000 عملة) عند موته.</color>"
+    },
+    {
+      "theZombieType": 43,
+      "name": "العملاق المدرع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستدعي أقزاماً مع كل ضربة بمطرقته!\n\n<color=black>المتانة: </color><color=#4B0082>8000 + 24000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> زعيم وعملاق بنصف سرعة العملاق العادي.\n<color=black>•</color> أقصى ضرر يتلقاه 5000 للضربة قبل التقليل.\n<color=black>•</color> محصن ضد التنويم والالتهام والدفع، وتُقلّص مدة الحالات للنصف.\n<color=black>•</color> يرمي كرة ميكا-نت عند نصف المتانة ويستدعي 1-3 أقزام بكل ضربة.\n<color=black>•</color> يظهر في الموجة الأخيرة بمراحل 4+ رايات على صعوبة 5.</color>"
+    },
+    {
+      "theZombieType": 44,
+      "name": "د. زومبوس",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>د. زومبوس يحكم الجميع.\n\n<color=black>المتانة: </color><color=#4B0082>60000</color>\n<color=black>السمات: </color><color=#4B0082>يسقط كأساً عند هزيمته. الحد الأقصى للضرر 5000 قبل التقليل. محصن ضد معظم الحالات عدا التجميد الجزئي والتجميد والاحتراق. ينشر زومبي، يدوس 4 أعمدة يميناً، يطلق كرات جليد ونار، وينزل زومبي الحبل وعربات مخيم تدمر 2×3.</color>"
+    },
+    {
+      "theZombieType": 45,
+      "name": "زومبي الحبل المطاطي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يهبط من السماء ليسرق نبتة، ويعطي الأولوية لليقطين.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>المظلات</color>\n<color=black>معدّل أوديسي:\n</color><color=#4B0082>ينال 90% تقليل ضرر ويمكنه إنزال زومبي أوديسي حتى العمود 4.</color>"
+    },
+    {
+      "theZombieType": 46,
+      "name": "د. زومبوس الذهبي الأعظم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>أراقبك في كل خطوة.\n\n<color=black>المتانة: </color><color=#4B0082>60000</color>\n<color=black>السمات: </color><color=#4B0082>يرث سمات د. زومبوس، ويعطل القفازات والمطرقة عند ظهوره (تُفتح المطرقة عند 2/3 الصحة والقفازات عند 1/3). عرباته تمسح الحزام الناقل أيضاً.</color>\n<size=36>وصفة الدمج: </size><color=#4B0082>د. زومبوس + الكأس</color>"
+    },
+    {
+      "theZombieType": 47,
+      "name": "زومبي اليتي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يهرب أحياناً من الساحة.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>يجمد النباتات في نطاق 3×3 حوله (الفلفل الحار وجذع الشعلة وفطر الجليد محصنون). قد يحمل قطع أحجية في أوديسي المتطورة.</color>"
+    },
+    {
+      "theZombieType": 48,
+      "name": "زومبي نيان",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يملك درعاً فائق الصلابة.\n\n<color=black>المتانة: </color><color=#4B0082>8888 + 8888 (النوع 1)</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>تسبب له مفرقعة الفلفل 15× ضرراً.</color>"
+    },
+    {
+      "theZombieType": 49,
+      "name": "قاذف كرات ثلج فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقصف نباتاتك بكرات الثلج ويجمدها.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>الضرر: </color><color=#4B0082>20/5ث</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> محصن ضد التجميد الجزئي والتجميد ويتأثر بالتجميد العميق.\n<color=black>•</color> يطلق كرات ثلج بضرر 20 وتجميد 5ث بنطاق 3×3، وتضيف 20 نقطة برودة للمنوّمين.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>قشرة المظلة</color>"
+    },
+    {
+      "theZombieType": 50,
+      "name": "حامل درع فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>حامل درع يعكس المقذوفات المستقيمة ككرات ثلج.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 2200 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> محصن ضد التجميد الجزئي والتجميد ويتأثر بالعميق.\n<color=black>•</color> يرفع درعه كل 1.35ث لعكس الطلقات ككرات ثلج بضرر ارتداد 20، ويضرب بدرعه بضرر 50 بدل العض.</color>"
+    },
+    {
+      "theZombieType": 51,
+      "name": "رامي حراب فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يرمي حراباً ثلجية تُجلّد نباتاتك.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> محصن ضد التجميد الجزئي والتجميد ويتأثر بالعميق.\n<color=black>•</color> يرث سمات الرمح الثلاثي؛ حرابه لا تجذبها المظلات وتُجلّد النباتات.</color>"
+    },
+    {
+      "theZombieType": 52,
+      "name": "ناقل الزمن",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>قوة تتجاوز الزمكان.\n\n<color=black>الضرر: </color><color=#4B0082>20/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>270 + 200 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يطلق بازلاء زمكانية وكل 6ث يستدعي زومبي عشوائياً من البوابة، ويسقط نواة زمكانية عند موته.</color>"
+    },
+    {
+      "theZombieType": 53,
+      "name": "قرص تجميد فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يجمد النباتات أثناء تحليقه ويغادر مع تعزيزات.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد نفل الرياح، يجمد ما تحته ثم يعكس اتجاهه، وعند خروجه يستدعي فرقة فيلق الصقيع.</color>"
+    },
+    {
+      "theZombieType": 54,
+      "name": "دمية التدريب",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>دمية اختبار حرفياً.\n\n<color=black>المتانة: </color><color=#4B0082>10000 (لا يُقهر)</color>\n<color=black>السمات: </color><color=#4B0082>تعرض آخر ضرر والضرر في الثانية وإجمالي الضرر المتلقى.</color>"
+    },
+    {
+      "theZombieType": 55,
+      "name": "رأس الكتلة فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>جندي يرتدي خوذة كتلة جليدية.\n\n<color=black>المتانة: </color><color=#4B0082>500 + 370 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي والتجميد ويتأثر بالتجميد العميق.</color>"
+    },
+    {
+      "theZombieType": 56,
+      "name": "فرو الثلج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مخلوق معادٍ من السهول الثلجية.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي. بطيء جداً ويسحق النباتات دون عض.</color>"
+    },
+    {
+      "theZombieType": 57,
+      "name": "كبير فرو الثلج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>سيد السهول الثلجية.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي. بطيء جداً ويسحق النباتات.</color>"
+    },
+    {
+      "theZombieType": 58,
+      "name": "المنقّب",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحمل معولاً عشوائياً لاختراق دفاعاتك.\n\n<color=black>الضرر: </color><color=#4B0082>50 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>720 + 1400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يراكم تقدم التنقيب ضد النباتات الدفاعية ليقتلها فوراً عند 100%.\n<color=black>•</color> يتضاعف ضرر المعول ×5 إذا كانت متانة النبتة دون قوة المعول (ذهب 150/4000، حديد 50/16000، ألماس 100/32000).</color>"
+    },
+    {
+      "theZombieType": 59,
+      "name": "زومبي جريدة برأس دولفين",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يغضب عند تمزق صحيفته ويعود لإحضار أخرى.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 720 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يتسارع ويرجع للخلف بعد فقدان صحيفته؛ عند خروجه يميناً يظهر بديل جديد (لا يتفعل إذا كان منوّماً).</color>"
+    },
+    {
+      "theZombieType": 60,
+      "name": "صاروخ بومر",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>أنا قنبلة. أنا أنفجر.\n\n<color=black>المتانة: </color><color=#4B0082>1000</color>\n<color=black>السمات: </color><color=#4B0082>يُستهدف بمضادات الجو فقط ويمكن إبعاده بنفل الرياح.</color>"
+    },
+    {
+      "theZombieType": 61,
+      "name": "زومبي كرة قدم برأس دولفين",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتحرك بخفة متباهياً بخوذته.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يتجاهل النباتات وهو يرتدي خوذته؛ عند بلوغ العمود الأول أو حافة الساحة يستعيد صحته وخوذته ويعكس الاتجاه.</color>"
+    },
+    {
+      "theZombieType": 62,
+      "name": "فرلينغ",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>صغير فرو الثلج المحب للتدحرج.\n\n<color=black>المتانة: </color><color=#4B0082>300</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> محصن ضد التجميد الجزئي؛ يصطدم مسبباً ضرراً بقدر صحته الحالية ثم يموت.\n<color=black>•</color> لديه فرصة 1/3 لتفادي أي ضرر.</color>"
+    },
+    {
+      "theZombieType": 63,
+      "name": "زومبي الحبل السارق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحمل نفائس وصناديق غامضة!\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يظهر في موجات الراية فقط.\n<color=black>•</color> إن صُدّ بورقة المظلة يعود لإنزال عملاق غامض يميناً.\n<color=black>•</color> يسقط 3 ماسات و200 شمس عند هزيمته.</color>"
+    },
+    {
+      "theZombieType": 64,
+      "name": "مايكل الشاطئ",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يكشف تماثيل حجرية من حضارات ساحلية مفقودة!\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يستدعي 4 تماثيل راقصة بـ 500 صحة، تتحطم بعد 15ث لتخرج مايكل الشاطئ بنفس صحتها المتبقية.</color>"
+    },
+    {
+      "theZombieType": 65,
+      "name": "تمثال الرقص الحجري",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>همم.\n\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>السمات: </color><color=#4B0082>يتحطم بعد 15ث ليخرج مايكل الشاطئ بصحة مساوية لمتبقي صحة التمثال.</color>"
+    },
+    {
+      "theZombieType": 66,
+      "name": "بهلوان كرة القدم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ينفذ تدحرجات مراوغة.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>عند أول تلامس مع نبتة يتدحرج خانتين للأمام متجاهلاً العوائق.</color>"
+    },
+    {
+      "theZombieType": 67,
+      "name": "البهلوان المتدحرج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتدحرج بسرعة وصغر حجمه يصعّب إصابته.\n\n<color=black>المتانة: </color><color=#4B0082>300</color>\n<color=black>السمات: </color><color=#4B0082>يتجاهل النباتات باحتمال 2/3 (بحد أقصى 3 نباتات)، وعند الاصطدام يسبب ضرراً بقدر صحته ويموت، ويفلت من الضرر باحتمال 1/3.</color>"
+    },
+    {
+      "theZombieType": 68,
+      "name": "راكب الدجاج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يمتطي دجاجة تندفع لنقر النباتات.\n\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>السمات: </color><color=#4B0082>سريع جداً، وعند موت الدجاجة يسقط قزم إمب في الساحة.</color>"
+    },
+    {
+      "theZombieType": 69,
+      "name": "فارس الزومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يمتطي حصان حرب ويندفع نحو النباتات.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>فائقة السرعة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع؛ يسحق أول نبتة يصطدم بها ويتوقف ~3ث قبل الاندفاع مجدداً.</color>"
+    },
+    {
+      "theZombieType": 70,
+      "name": "قائد الفرسان",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستدعي تعزيزات ويهتاج عند موت حصانه.\n\n<color=black>الضرر: </color><color=#4B0082>80×4/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>1800 (الجسم) + 1400 (الحصان، النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يظهر بموجات الراية ومحصن ضد الإرجاع.\n<color=black>•</color> يستدعي فارس زومبي بكل مسار عند 50% صحة ويمنحهم 66% تقليل ضرر.\n<color=black>•</color> إذا مات حصانه يترجل ككوماندوز خردق جبار.</color>"
+    },
+    {
+      "theZombieType": 71,
+      "name": "الطير المائي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ينزلق على الماء بسرعة فائقة.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة</color>\n<color=black>السمات: </color><color=#4B0082>يسحق أول نبتة، يقذف قزماً على اليابسة المجاورة ثم ينفجر.</color>"
+    },
+    {
+      "theZombieType": 72,
+      "name": "سلم ربط الحياة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحمل سلماً خشبياً مسحوراً بعائق صامتة.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1350 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يطبق تكدسات عائق [0.1×(الصحة+المتانة)/2] أو 100 تكدس على النباتات.\n<color=black>•</color> يجذبه فقط مغناطيس تسلا بالمعدّل الثاني.\n<color=black>العائق: </color>تزيد 1 تكدس كل 0.1ث وتقتل النبتة فوراً إذا هبطت صحتها تحت التكدسات.</color>"
+    },
+    {
+      "theZombieType": 73,
+      "name": "زومبي لهب الموتى",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زهرة شريرة تستدعي الزومبي وتستبدل النباتات.\n\n<color=black>المتانة: </color><color=#4B0082>300</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> تظهر في الأعمدة الخمسة اليمنى، لا تُنقل بالقفاز ولا تُجرف.\n<color=black>•</color> تمتص مقذوفات النباتات متلقية 30 ضرر.\n<color=black>•</color> تستدعي زومبي عشوائياً كل 15ث وعند الموت وتسقط سماد زومبي (وتزول بسماد النباتات مع صندوق هدايا).</color>"
+    },
+    {
+      "theZombieType": 74,
+      "name": "زومبي الفلفل المنوّم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تحرق الزومبي المنوّمين في مسارها.\n\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>تنفجر ذاتياً مطلقة صف لهب يسبب 1800 ضرر للزومبي المنوّمين في مسارها فقط.</color>"
+    },
+    {
+      "theZombieType": 75,
+      "name": "حفّار الفلفل المنوّم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تحوّل النباتات لزومبي منوّمين ثم تحرقهم.\n\n<color=black>المتانة: </color><color=#4B0082>1500</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> بمعولها تحوّل النباتات غير الدفاعية لزومبي منوّمين أو تضيف 500 تقدم تنقيب للدفاعية.\n<color=black>•</color> عند الخروج يساراً تنفجر بلهب يضر المنوّمين في مسارها بـ 1800.</color>"
+    },
+    {
+      "theZombieType": 76,
+      "name": "عملاق الرمح الثلاثي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عملاق مائي يرمي رماحاً ثلاثية بدل الأقزام.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> عملاق محصن ضد الغرق.\n<color=black>•</color> يرمي 4 رماح عند نصف الصحة تسبب البلل و20% ضرر (أدنى 60)؛ وسحقه يسبب 500 للمقاومات، 50 للأشواك، و1800 للمنوّمين.</color>"
+    },
+    {
+      "theZombieType": 77,
+      "name": "القفاز الأولمبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>بارع في القفز الطويل بعد الجري السريع.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>يقفز 3 خانات عند أول نبتة، وإذا استمر جريه أكثر من 8ث لا تصده النباتات الطويلة.</color>"
+    },
+    {
+      "theZombieType": 78,
+      "name": "زومبي كرة القدم المتخفي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يغيّر زيه حسب شدة الضرر الوارد.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>بعد 15ث إن بقي بخوذته يصبح عادياً وإلا مهاجماً يتجاهل النباتات؛ وإن هُزم خلال 3ث يصبح عملاق كرة قدم بمتانة عالية لا تُنزع خوذته بالمغناطيس.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>فطر المغناطيس</color>"
+    },
+    {
+      "theZombieType": 79,
+      "name": "مهاجم كرة القدم السريع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتقدم ملتفاّ حول النباتات برشاقة.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يتجاهل النباتات.</color>"
+    },
+    {
+      "theZombieType": 80,
+      "name": "قفاز الزمن",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يفتح دوامة زمنية بعصاه.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1100 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>عند القفز ينتقل آنياً لخانة عشوائية ضمن 3×3، ويسقط نواة زمكانية عند موته.</color>"
+    },
+    {
+      "theZombieType": 81,
+      "name": "المدرب",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يدرّب قافزي الزانة ويقود بنفسه عند تحطم كتيبه.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 720 (النوع 2)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيء، ثم سريعة متوسطة بعد تحطم كتيبه</color>\n<color=black>السمات: </color><color=#4B0082>يزيد مدى قفز زومبي الزانة بمساره 1 خانة (و1.5 خانة + استدعاء قافز زانة بعد تحطم الكتيب).</color>"
+    },
+    {
+      "theZombieType": 82,
+      "name": "زومبي الجريدة بالدلو",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يشارك خبرة الحماية عبر مجلته.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1) + 1100 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يمنح 50 DR لنفسه ولزومبي الجريدة بمساره (ترتفع لـ 100 بعد تحطم مجلته).</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>فطر المغناطيس</color>"
+    },
+    {
+      "theZombieType": 83,
+      "name": "بطريق الزومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>لطيف المظهر لكنه خطير في بيئته.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي؛ يقفز مسبباً 100×2 ضرر، وينزلق فوق الجليد وأثناء العواصف ساحقاً النباتات.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>حاجز الخيزران</color>"
+    },
+    {
+      "theZombieType": 84,
+      "name": "جندي فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي أساسي يسكن التندرا.\n\n<color=black>المتانة: </color><color=#4B0082>270</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي والتجميد.</color>"
+    },
+    {
+      "theZombieType": 85,
+      "name": "جليد فيلق الصقيع المكثف",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستخدم طبقات الجليد كدرع.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي والتجميد.</color>"
+    },
+    {
+      "theZombieType": 86,
+      "name": "البطريق الإمبراطور الزومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ملك البطاريق.\n\n<color=black>المتانة: </color><color=#4B0082>1440</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي؛ يقفز بضرر 500×2، وينزلق ساحقاً، ويستدعي عاصفة ثلجية فوراً في خرائط الثلج.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>حاجز الخيزران</color>"
+    },
+    {
+      "theZombieType": 87,
+      "name": "ذو قبعة القصدير",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يرتدي خوذة ألمنيوم عازلة ومتينة.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1470 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>"
+    },
+    {
+      "theZombieType": 88,
+      "name": "الفيل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>وحش هائل يدوس دفاعاتك.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>\n<color=black>السمات: </color><color=#4B0082>عملاق محصن ضد الإرجاع؛ يسحق النباتات ويدفع الزومبي العاديين عند قدميه للأمام.</color>"
+    },
+    {
+      "theZombieType": 89,
+      "name": "جوزة البولينغ",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تتدحرج بين الصفوف وترتد مسببة الضرر.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>الضرر: </color><color=#4B0082>100 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصنة ضد السم والصعق؛ تتسارع بالمنحدرات وتغير مسارها بعد ضرب النبتة.</color>"
+    },
+    {
+      "theZombieType": 90,
+      "name": "جوزة البولينغ العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>كرة بولينغ زومبي أقوى.\n\n<color=black>المتانة: </color><color=#4B0082>2700</color>\n<color=black>الضرر: </color><color=#4B0082>200 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصنة ضد السم والصعق؛ تتسارع بالمنحدرات وتغير مسارها بعد ضرب النبتة.</color>"
+    },
+    {
+      "theZombieType": 91,
+      "name": "قفاز كرة القدم بالزانة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي كرة قدم يقفز بالزانة أيضاً.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1400 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>يقفز فوق أول نبتة (تصده الطويلة) ثم يفقد عصاه.</color>"
+    },
+    {
+      "theZombieType": 92,
+      "name": "الآلي التائه",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>آلي مصمم للاستكشاف أثناء العواصف الثلجية.\n\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>الضرر: </color><color=#4B0082>50 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي؛ في العاصفة يستعيد صحته ويكسب درع جليد 370 يترقى إلى جليد مكثف 1100 (النوع 1).</color>"
+    },
+    {
+      "theZombieType": 93,
+      "name": "آلي درع القوة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تشير الإشارة الخضراء لدرعه المتين.\n\n<color=black>المتانة: </color><color=#4B0082>500 + 500 (النوع 2)</color>\n<color=black>الضرر: </color><color=#4B0082>50 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>\n<color=black>السمات: </color><color=#4B0082>يرث سمات الآلي التائه، يمنح درع القوة 400 DR ويحصّنه، وعند صد الإشارة الخضراء يُصعق 4ث ويفقد الدرع.</color>"
+    },
+    {
+      "theZombieType": 94,
+      "name": "آلي النصل الاهتزازي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تشير الإشارة الحمراء لنصله القوي.\n\n<color=black>المتانة: </color><color=#4B0082>500 + 500 (النوع 2)</color>\n<color=black>الضرر: </color><color=#4B0082>400 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>\n<color=black>السمات: </color><color=#4B0082>يملك 400 DR ومناعة؛ عند صد إشارته الحمراء يُصعق 4ث ويفقد نصله.</color>"
+    },
+    {
+      "theZombieType": 95,
+      "name": "البطريق الآلي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تشير الإشارة الحمراء لانزلاقه بلا عائق.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>الضرر: </color><color=#4B0082>100 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>متوسطة، وسريعة عند الانزلاق</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي؛ سحق نبتة يستدعي عاصفة ثلجية، وعند صد إشارته الحمراء يتوقف ويُصعق 4ث.</color>"
+    },
+    {
+      "theZombieType": 96,
+      "name": "آلي فرو الثلج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يندفع بسرعة مع الإشارة الخضراء ويتراجع عند تعطلها.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>الضرر: </color><color=#4B0082>50 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة، ومتوسطة عند التراجع</color>\n<color=black>السمات: </color><color=#4B0082>عند صد إشارته الخضراء يُصعق 4ث ثم يتراجع متجاهلاً النباتات حتى تستعاد بعد 6ث.</color>"
+    },
+    {
+      "theZombieType": 97,
+      "name": "سلطعون الثلج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مخلوق صغير يعيش داخل كتل الجليد.\n\n<color=black>المتانة: </color><color=#4B0082>200</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>يتجاهل النباتات ويصعب استهدافه لانخفاضه. يظهر عند تحطيم الزومبي لكتل الجليد في ثلوج الليل.</color>"
+    },
+    {
+      "theZombieType": 98,
+      "name": "منقار الثلج (معادٍ)",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مخلوق قديم غاضب بعد مهاجمته من النباتات أولاً.\n\n<color=black>المتانة: </color><color=#8B0000>3000</color>\n<color=black>الضرر: </color><color=#8B0000>200 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> يسقط 50 شمساً عند موته أو خروجه.\n<color=black>•</color> يتجول بين الأعمدة 6 و10 وينقلب لصف العدو عند إصابته أو جرفه.</color>"
+    },
+    {
+      "theZombieType": 99,
+      "name": "الآلي ذو البرج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تشير الإشارة الحمراء لقدرته على الرماية.\n\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>الضرر: </color><color=#4B0082>50 (غير عض)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>\n<color=black>السمات: </color><color=#4B0082>يرث سمات الآلي التائه، يطلق كرات ثلج مجمدة وكل ثالث طلقة حمراء بضرر 2× لا تعكسها المظلات (تعكسها فطريات الدرع). صد الإشارة يصعقه 4ث ويعطل رميه.</color>\n<color=red>*الطلقات المعكوسة تبطل الإشارات المماثلة في 3×3.</color>"
+    },
+    {
+      "theZombieType": 100,
+      "name": "زومبي مطلق البازلاء",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق البازلاء لمهاجمة نباتاتك.\n\n<color=black>الضرر: </color><color=#4B0082>20/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>270</color>"
+    },
+    {
+      "theZombieType": 101,
+      "name": "زومبي مطلق الكرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق طلقات الكرز لمهاجمة نباتاتك.\n\n<color=black>الضرر: </color><color=#4B0082>40/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>500</color>"
+    },
+    {
+      "theZombieType": 102,
+      "name": "زومبي المطلق المتفجر",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق كرزاً متفجراً لمهاجمة نباتاتك.\n\n<color=black>الضرر: </color><color=#4B0082>1000/6ث</color>\n<color=black>المتانة: </color><color=#4B0082>720</color>"
+    },
+    {
+      "theZombieType": 103,
+      "name": "زومبي جوزة الجدار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>جوزة متحركة.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>"
+    },
+    {
+      "theZombieType": 104,
+      "name": "جريدة مطلق الكرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق وابلاً من الكرز المتفجر عند تمزق صحيفته.\n\n<color=black>الضرر: </color><color=#4B0082>1000 (كرز متفجر)</color>\n<color=black>المتانة: </color><color=#4B0082>1500 + 200 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>مناعة مؤقتة بعد تمزق الصحيفة ثم يطلق كرزاً متفجراً كل 0.75ث.</color>\n<color=black>نطاق الانفجار: </color><color=#4B0082>رذاذ متقاطع تمتصه الجوزات واليقطين حتى الصعوبة 4.</color>"
+    },
+    {
+      "theZombieType": 105,
+      "name": "الصندوق الغامض",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>لا أحد يعلم ما يختبئ داخل الصندوق.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 370 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> بعد سقوط الصندوق يظهر زومبي عشوائي (غير أوديسي) بمتانة 20..120%.\n<color=black>•</color> فرصة 1% لفتح معدّل أوديسي (بحد 1/دقيقة).</color>"
+    },
+    {
+      "theZombieType": 106,
+      "name": "زومبي جوزة الدلو",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>جوزة دلو متحركة.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 2200 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يسقط دلواً عند قتله بالمقذوفات.</color>"
+    },
+    {
+      "theZombieType": 107,
+      "name": "زومبي جوزة الكرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يمتلك مقاومة طفيفة للطلقات المتفجرة.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>أقصى ضرر من قنبلة الكرز 150 ويتلقى نصف ضرر مقذوفات الكرز المتفجر.</color>"
+    },
+    {
+      "theZombieType": 108,
+      "name": "زومبي مطلق الخردق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق رصاصات عالية الضرر.\n\n<color=black>الضرر: </color><color=#4B0082>80/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>يطلق بازلاء حديدية تدفع الزومبي المنوّمين للخلف، ويسقط دلواً عند قتله بالمقذوفات.</color>"
+    },
+    {
+      "theZombieType": 109,
+      "name": "زومبي جوزة كرة القدم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي عالي الدروع يركض بسرعة كبيرة.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 4400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يسقط خوذة كرة قدم عند قتله بالمقذوفات.</color>"
+    },
+    {
+      "theZombieType": 110,
+      "name": "الصندوق الغامض الذهبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>صندوق ذهبي غامض!\n\n<color=black>المتانة: </color><color=#4B0082>270 + 720 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>بعد سقوط الصندوق يخرج زومبي عشوائياً (غير أوديسي) بمتانة كاملة مع فرصة لفتح معدّل أوديسي (بحد 1/دقيقة).</color>"
+    },
+    {
+      "theZombieType": 111,
+      "name": "زومبي الجوزة الصقيعية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي متين يبطل التجميد الجزئي.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 2200 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي والتجميد؛ يتلقى ضرراً حقيقياً يعادل 1/3 صحته القصوى من الفلفل الحار.</color>"
+    },
+    {
+      "theZombieType": 112,
+      "name": "منجنيق الانفجار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقذف كرات سلة متفجرة لتدمير دفاعاتك!\n\n<color=black>الضرر: </color><color=#4B0082>60/3ث (عادية)، 1000/3ث (كرز متفجر)</color>\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>يرمي 5 كرات سلة ثم كرات كرز متفجرة (إجمالي 20). تسبب الانفجارات 100 ضرر للمظلات.</color>"
+    },
+    {
+      "theZombieType": 113,
+      "name": "يتي راكب البازلاء",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>نسخة من يتي راكب الحوت الأبيض!\n\n<color=black>الضرر: </color><color=#4B0082>20/0.75ث</color>\n<color=black>المتانة: </color><color=#4B0082>720</color>\n<color=black>السمات: </color><color=#4B0082>يطلق البازلاء على نباتاتك قبل القفز وبعده.</color>"
+    },
+    {
+      "theZombieType": 114,
+      "name": "مطلق الخردق بالباب الشبكي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي خردق مجهز بدلو وباب شبكي!\n\n<color=black>الضرر: </color><color=#4B0082>80/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>1350 + 1100 (النوع 1) + 1100 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يطلق بازلاء حديدية باستمرار مع دفاع قوي، وتدفع المنوّمين للخلف.</color>"
+    },
+    {
+      "theZombieType": 115,
+      "name": "زومبي القرع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يسحق أول نبتة قريبة ويموت.\n\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>السمات: </color><color=#4B0082>يسحق أول نبتة غير طائرة، ويتحول لزومبي القرع الحار عند تأثره بانفجار فلفل حار.</color>"
+    },
+    {
+      "theZombieType": 116,
+      "name": "زومبي القرع الحار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقفز ويدمر مساراً كاملاً من النباتات!\n\n<color=black>المتانة: </color><color=#4B0082>1500</color>\n<color=black>السمات: </color><color=#4B0082>يسحق أول نبتة غير طائرة ويشعل المسار كله (لا يشعل إذا كان متجمداً جزئياً، ولا يضر المنوّمين أو الجليد).</color>"
+    },
+    {
+      "theZombieType": 117,
+      "name": "زومبي الفلفل الحار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ينفجر ويدمر مساراً كاملاً من النباتات.\n\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>السمات: </color><color=#4B0082>ينفجر بعد فترة مدمراً المسار (1 مليون ضرر) دون إيذاء المنوّمين أو مسح الجليد.</color>"
+    },
+    {
+      "theZombieType": 118,
+      "name": "كوماندوز البازلاء",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق وابلاً لا يتوقف من البازلاء على دفاعاتك!\n\n<color=black>الضرر: </color><color=#4B0082>20/0.1ث</color>\n<color=black>المتانة: </color><color=#4B0082>270 + 1400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يطلق زخات متواصلة من البازلاء.</color>"
+    },
+    {
+      "theZombieType": 119,
+      "name": "مروحية مطلق الخردق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مطلق خردق متدلٍ من مروحة.\n\n<color=black>الضرر: </color><color=#4B0082>80/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>1350 + 500 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصنة ضد نفل الرياح، وتطلق بازلاء حديدية تدفع المنوّمين للخلف.</color>"
+    },
+    {
+      "theZombieType": 120,
+      "name": "زومبي فطر الدمار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي فطر الدمار؟ يا أسطوري!\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>السمات: </color><color=#4B0082>ينفجر ذاتياً مسبباً 1800 ضرر للنباتات في نطاق 3×3.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>جوزة الدمار</color>"
+    },
+    {
+      "theZombieType": 121,
+      "name": "العملاق الغامض",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>من يدري ما تحت القناع الورقي؟\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>عملاق يسحق النباتات ويتحول لعملاق عشوائي عند تحطم قناعه.</color>"
+    },
+    {
+      "theZombieType": 122,
+      "name": "العملاق التوربيني",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عملاق سريع الحركة.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>عملاق يملك ×2 سرعة الهجوم والحركة والرمي مقارنة بالعملاق العادي.</color>"
+    },
+    {
+      "theZombieType": 123,
+      "name": "العملاق الراعي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عملاق يستدعي قزماً مع كل ضربة.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>عملاق يستدعي قزماً في كل مرة يسحق فيها نبتة بنجاح.</color>"
+    },
+    {
+      "theZombieType": 124,
+      "name": "عملاق الوابل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عملاق يحمل المزيد من الأقزام على ظهره.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>عملاق يرمي 5 أقزام دفعة واحدة.</color>"
+    },
+    {
+      "theZombieType": 125,
+      "name": "زومبي الباركور",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>متحمس باركور صلب وسريع الانعطاف.\n\n<color=blue>زومبي تعاون Xiaoxiaosu، حصري لكاسر المزهريات والغاتشا</color>\n<color=black>المتانة: </color><color=#4B0082>9527</color>\n<color=black>السمات: </color><color=#4B0082>يبدل المسار وتزيد سرعته ×3 عند هبوط صحته إلى 2/3.</color>"
+    },
+    {
+      "theZombieType": 126,
+      "name": "زومبي الجوزة اللهبية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>لا يخشى النار لكنه حساس للبرد.\n\n<color=black>الضرر: </color><color=#4B0082>100</color>\n<color=black>المتانة: </color><color=#4B0082>270 + 2200 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الاحتراق والفلفل الحار، ويتلقى ضرراً حقيقياً 1/3 صحته القصوى من فطر الجليد. تتضاعف سرعته تدريجياً حتى 2×.</color>"
+    },
+    {
+      "theZombieType": 127,
+      "name": "زومبي جوزة السبج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مصوغ من الجليد والنار بصلابة قصوى.\n\n<color=black>الضرر: </color><color=#4B0082>200</color>\n<color=black>المتانة: </color><color=#4B0082>1500 + 4500 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد والاحتراق بقيمة 900 DR؛ يتلقى 1/3 صحته القصوى ضرراً حقيقياً من فطر الجليد والفلفل الحار، وينتج عن اندماج الجوزة الصقيعية واللهبية.</color>"
+    },
+    {
+      "theZombieType": 128,
+      "name": "زومبي الجوزة الشمسية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستنزف شمسك دورياً.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يستنزف 25 شمساً كل 15ث ما لم يكن مصعوقاً أو متجمداً.</color>"
+    },
+    {
+      "theZombieType": 129,
+      "name": "زومبي توأم الجوزة الشمسية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستهلك شمسك لتقليل الضرر الوارد.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يستنزف 25 شمساً كل 15ث؛ وعند تلقي ضرر يثبّته عند 20 مقابل 5 شمس. ينتج عن دمج زومبي جوزة الجدار والجوزة الشمسية.</color>"
+    },
+    {
+      "theZombieType": 130,
+      "name": "زومبي رشاش البازلاء",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق عدة حبات بازلاء على نباتاتك.\n\n<color=black>الضرر: </color><color=#4B0082>20×4/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>500</color>"
+    },
+    {
+      "theZombieType": 131,
+      "name": "زومبي رشاش الثلج",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق بازلاء ثلجية ويجمد نباتاتك.\n\n<color=black>الضرر: </color><color=#4B0082>20×4/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>السمات: </color><color=#4B0082>فرصة لتجميد النباتات ويسبب ضرراً 4× للنباتات المتجمدة.</color>"
+    },
+    {
+      "theZombieType": 132,
+      "name": "يتي جوزة الصخر الأساسي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتجول بدفاع مطلق ويترك هدية عند رحيله.\n\n<color=black>المتانة: </color><color=#4B0082>160000</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الضرر ويهرب عند النصف الأيسر؛ عند تنويمه يتضاعف ضرره ×10 وتنخفض صحته لـ 1%، ويسقط صندوق نبات (75%) أو مقلّداً (25%).</color>"
+    },
+    {
+      "theZombieType": 133,
+      "name": "زومبي قرع نيان",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تستدعي زومبي القرع حسب عدد النباتات المسحوقة.\n\n<color=black>المتانة: </color><color=#4B0082>1500</color>\n<color=black>السمات: </color><color=#4B0082>تسحق النباتات غير الطائرة وتستدعي زومبي قرع بعددها (حتى 3 + قرع حار عند 3+)؛ وإن أخفقت تُبعث بصحة كاملة.</color>"
+    },
+    {
+      "theZombieType": 134,
+      "name": "جوزة الدولفين العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتنقل ذهاباً وإياباً لإرباك دفاعاتك.\n\n<color=black>الضرر: </color><color=#4B0082>100</color>\n<color=black>المتانة: </color><color=#4B0082>3000+12000 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الصعق والإرجاع، يعكس اتجاهه عند الحواف ويبلل النباتات، ويتجاهلها فوق 2/3 درع النوع 1.</color>"
+    },
+    {
+      "theZombieType": 135,
+      "name": "زومبيزيلا",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يعزز بنيته باستمرار عبر التمزيق والعض.\n\n<color=black>الضرر: </color><color=#4B0082>1000/1.5ث (قضم)</color>\n<color=black>المتانة: </color><color=#4B0082>2200</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع، يضرب مدى 1.5 خانة أمامه، يتعالج [10×50] ويبصق كرزاً متفجراً، وأول 132 قضمة ترفع متانته.</color>"
+    },
+    {
+      "theZombieType": 136,
+      "name": "قفاز الزانة بالدلو",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عصاه الطويلة تتجاوز حتى الجدران العالية.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 1100 (النوع 1)</color>\n<color=black>السرعة: </color><color=#4B0082>متوسطة، وتصبح بطيئة جداً بعد القفز</color>\n<color=black>السمات: </color><color=#4B0082>يقفز فوق أول نبتة (لا تصده الطويلة) ثم يفقد عصاه.</color>"
+    },
+    {
+      "theZombieType": 200,
+      "name": "غواصة القرش",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تفتخر فيلق أسماك الزومبي بتقديمها...\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>تندفع بسرعة بالمسبح ساحقة النباتات (500 ضرر للمقاومات للسحق).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. تتضاعف سرعة غواصات الزومبي والقرش\n2. تنال 50% تقليل ضرر</color>"
+    },
+    {
+      "theZombieType": 201,
+      "name": "جرافة مايكل زومبوني",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>دفاع عالٍ ومناعة ضد التباطؤ.\n\n<color=black>المتانة: </color><color=#4B0082>12000</color>\n<color=black>السمات: </color><color=#4B0082>تخرج زومبي مايكل وزومبوني وزلاجة زومبوني عند موتها.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. تظهر بكل موجة وتخرج نجماً خارقاً إضافياً عند الموت\n2. سرعة مايكل زومبوني وجاكسون العالمي ×5</color>"
+    },
+    {
+      "theZombieType": 202,
+      "name": "جوزة الرمح الثلاثي العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يرمي عدداً كبيراً من الرماح دفعة واحدة.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 7500 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>كل 6-9ث يرمي 4 رماح على هدف فتبلله وتسبب 20% ضرر (أدنى 60) من صحته.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يرمي رماحاً إضافية أمامه بـ 3 و5 خانات | بوزيدون يرمي 3 رماح عملاقة\n2. يستهدف الأقرب ثم الأعلى صحة ثم الأقل</color>"
+    },
+    {
+      "theZombieType": 203,
+      "name": "جريدة رشاش الكرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يسبب ضرراً هائلاً.\n\n<color=black>الضرر: </color><color=#4B0082>400 (عض) 1000 (كرز)</color>\n<color=black>المتانة: </color><color=#4B0082>1500 + 1500 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>منيع حتى تمزق صحيفته، ثم ينال مناعة مؤقتة ويطلق 4 كرزات متفجرة كل 0.5ث.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتجاهل النباتات عند الغضب\n2. محصن ضد الحالات السلبية</color>"
+    },
+    {
+      "theZombieType": 204,
+      "name": "جوزة كرة القدم العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>صديق قديم؟ ربما التقيناه من قبل.\n\n<color=black>الضرر: </color><color=#4B0082>100</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 12000 (النوع 1)</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. تمنع عضاته ومهاجم كرة القدم شفاء النباتات لـ 1ث\n2. تتلقى النباتات المعضوضة 3× ضرراً لـ 1ث</color>"
+    },
+    {
+      "theZombieType": 205,
+      "name": "منطاد كيروف",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>حاملة طائرات متطورة.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>يستدعي طائرة كيروف كل 3ث، ويسقط بعد 20 إصابة من الصبار المغناطيسي أو الماجنيتار.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. سرعة المناطيد ×5 ومناعة ضد نفل الرياح\n2. تزيد متانة كل طائرة كيروف إلى 25k</color>"
+    },
+    {
+      "theZombieType": 206,
+      "name": "طائرة كيروف",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تحلق أسرع وتلقي القنابل فوق النباتات.\n\n<color=black>ضرر القنبلة: </color><color=#4B0082>500</color>\n<color=black>المتانة: </color><color=#4B0082>500</color>\n<color=black>السمات: </color><color=#4B0082>محصنة ضد التجميد الجزئي ونفل الرياح؛ تسقط قنابل كل 3ث وتسقط بعد 3 إصابات مغناطيسية.</color>"
+    },
+    {
+      "theZombieType": 207,
+      "name": "النجم الخارق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي سريع ينزلق نحو دفاعاتك.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>ينزلق بـ 90% تقليل ضرر ثم يستدعي 4 راقصي قفز بالزانة.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. مايكل والنجم الخارق يتجاهلون النباتات عند الدخول\n2. يستدعي 4 راقصين خارقين بالزانة</color>"
+    },
+    {
+      "theZombieType": 208,
+      "name": "الشبح الخالد",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>شبح من ألف عام بقوة هائلة.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>الضرر: </color><color=#4B0082>500</color>\n<color=black>السمات: </color><color=#4B0082>يندفع خانتين كل 8~14ث بضرر 500، وعند موته ينفجر بضرر 500 في 3×3 (لا يؤذي المحمية باليقطين).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. انفجار الموت يسبب ضرراً فيزيائياً\n2. تبريد الاندفاع للثلث وضرره الأساسي ×3</color>"
+    },
+    {
+      "theZombieType": 209,
+      "name": "المهرج النطاط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>القنبلة مخبأة في عصاه النطاطة.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 4400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يرث سمات البطيخ النطاط؛ إن مات ومعه العصا ينفجر ويتحول لملك صندوق المهرج.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. انفجار الموت مؤكد وتقليص الشحن لـ 0.5ث\n2. المتأثرون بالانفجار يتحولون لمهرج نطاط</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>دمجات المظلة</color>"
+    },
+    {
+      "theZombieType": 210,
+      "name": "الجوزة الآلية العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>آلة سحق كهربائية حديثة.\n\n<color=black>المتانة: </color><color=#4B0082>1350</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>فائقة السرعة</color>\n<color=black>السمات: </color><color=#4B0082>يرث سمات جوزة الزومبي الآلية ويسقط شظية ميكا-نت عند هزيمته.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. أول 50 ضربة على الزومبي تسبب 1 ضرر فقط\n2. مناعة 0.2ث بعد كل ضربة ضد أي ضرر مماثل أو أقل (حتى 100 مرة)</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>دمجات المظلة</color>"
+    },
+    {
+      "theZombieType": 211,
+      "name": "غواصة القرش الأرضية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>نسخة أرضية ثابتة من غواصة القرش.\n\n<color=black>الضرر: </color><color=#4B0082>20/0.02ث</color>\n<color=black>المتانة: </color><color=#4B0082>1% من صحة الجوزة الآلية العملاقة</color>\n<color=black>السمات: </color><color=#4B0082>ثابتة بـ 900 DR؛ استخدام بطاقة جوزة الجدار على جوزة آلية عملاقة يستدعي نسخة منوّمة.</color>"
+    },
+    {
+      "theZombieType": 212,
+      "name": "عملاق الهاوية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تهديد قديم وغامض وشديد المكر.\n\n<color=black>المتانة: </color><color=#4B0082>32000 + 32000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم وعملاق يمنح +500 DR لكل الزومبي، يستدعي 1-3 أقزام هاوية بكل ضربة (مدى 2.5 خانة، 7200 ضرر للمنوّمين)، ويرمي ميكا-نت عند نصف صحته.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يستدعي د. زومبوس عند موته</color>"
+    },
+    {
+      "theZombieType": 213,
+      "name": "قزم الهاوية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتسلل داخل دفاعاتك بسهولة.\n\n<color=black>الضرر: </color><color=#4B0082>200</color>\n<color=black>المتانة: </color><color=#4B0082>1500</color>\n<color=black>السمات: </color><color=#4B0082>يندفع 2.7 خانة عند الظهور ولا يُستهدف أثناء الاندفاع لكن المظلات تقذفه بعيداً.</color>"
+    },
+    {
+      "theZombieType": 214,
+      "name": "راكب رشاش الانفجار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقفز خلف دفاعاتك مطلقاً كرزاً متفجراً!\n\n<color=black>الضرر: </color><color=#4B0082>1000</color>\n<color=black>المتانة: </color><color=#4B0082>1500</color>\n<color=black>السمات: </color><color=#4B0082>بعد 3ث من الدخول يبدأ بإطلاق 4 كرزات متفجرة كل 1.5ث.</color>"
+    },
+    {
+      "theZombieType": 215,
+      "name": "الصندوق الغامض الماسي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يخرج عشوائياً أسوأ كوابيسك... أو منحة!\n\n<color=black>المتانة: </color><color=#4B0082>20000 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>بعد سقوط الصندوق يظهر زومبي أوديسي عشوائي بمتانة 80..120% مع فرصة فتح معدّل أوديسي (1/دقيقة).</color>"
+    },
+    {
+      "theZombieType": 216,
+      "name": "هواشا الرمح الثلاثي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق وابلاً من الرماح في كل رشقة!\n\n<color=black>المتانة: </color><color=#4B0082>1350 + 4400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يطلق رشقتين من 4 رماح بزاوية وسرعة ثابتتين تصيب أي نبتة بطريقها.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. مناعة ضد الحالات وعدد الرماح ×5\n2. يطلق الرماح من خارج الشاشة</color>"
+    },
+    {
+      "theZombieType": 217,
+      "name": "الراقص الخارق بالزانة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقفز فوق خانتين، وتصده النباتات الطويلة.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>يرث جميع سمات زومبي مايكل الأخرى.</color>"
+    },
+    {
+      "theZombieType": 218,
+      "name": "بوزيدون",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ملك الغرقى.\n\n<color=black>المتانة: </color><color=#4B0082>24000 + 24000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> شبه زعيم محصن ضد الإرجاع، يسبب البلل، ويستدعي عموداً من جوزات الرمح العملاقة وتتجدد باستمرار.\n<color=black>•</color> يرمي رمحه العملاق الذي يخترق النباتات بـ 1 مليون ضرر ويولد دوامة تبلل وتمتص الطلقات كل 10ث؛ وبوجوده أو رمحه يتضاعف ضرر الرماح ×3.</color>"
+    },
+    {
+      "theZombieType": 219,
+      "name": "الجوزة الآلية الفائقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>أثر سري لفيلق أسماك الزومبي.\n\n<color=black>المتانة: </color><color=#4B0082>300000</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>فائقة السرعة</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> شبه زعيم يرث سمات الجوزة الآلية العملاقة.\n<color=black>•</color> أقصى ضرر يتلقاه 300 للضربة، ويخفض ضرر بقية الزومبي إلى 1 ممتصاً الضرر الأصلي عنهم.</color>"
+    },
+    {
+      "theZombieType": 220,
+      "name": "مهاجم كرة القدم العملاق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يمزق دفاعاتك بسهولة!\n\n<color=black>الضرر: </color><color=#4B0082>200</color>\n<color=black>المتانة: </color><color=#4B0082>24000 + 24000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> شبه زعيم يعطل شفاء النباتات ويحوله لضرر ضده.\n<color=black>•</color> يقتل غير الدفاعية فوراً ويحولها لجوزات كرة قدم عملاقة؛ وكل 3ث يتضاعف ضرره ×2، يستعيد 6000 درع ويسرع +30%.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يكتسب التعزيزات بسرعة ×2</color>"
+    },
+    {
+      "theZombieType": 221,
+      "name": "الآلي عابر السماء",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>إقلاع! لدينا إقلاع!\n\n<color=black>المتانة: </color><color=#4B0082>15000</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> شبه زعيم محصن ضد الإرجاع والإسقاط بالصبار المغناطيسي.\n<color=black>•</color> عند 2/3 متانة يقلع مستدعياً أسطول مناطيد كيروف كل 3ث ويسقط قنابل.</color>"
+    },
+    {
+      "theZombieType": 222,
+      "name": "جاكسون العالمي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مكرس حياته لجولاته الاستعراضية.\n\n<color=black>المتانة: </color><color=#4B0082>48000</color>\n<color=black>السمات: </color><color=#4B0082>\n<color=black>•</color> شبه زعيم محصن ضد كل الحالات، يسحق النباتات (حد 480 من الأشواك)، ويمنح المحيطين مناعة برد.\n<color=black>•</color> يستدعي النجوم الخارقين والراقصين، وعند موته يخرج 2 مايكل زومبوني ونجماً خارقاً.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. ينال 50% تقليل ضرر</color>"
+    },
+    {
+      "theZombieType": 223,
+      "name": "البروفيسور كرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>باحث هادئ، لكن عند استفزازه يلقنك درساً بطلابه الكرزيين.\n\n<color=black>الضرر: </color><color=#4B0082>1000</color>\n<color=black>المتانة: </color><color=#4B0082>6000 + 15000 (النوع 1) + 3000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم منيع حتى تمزق صحيفته؛ بعدها يحوّل حتى 30 زومبي لجرائد رشاش الكرز الغاضبة ويطلق وابلاً متفجراً. يحمل صحيفة احتياطية تزداد مع عدم اختيار تعديلاته.</color>"
+    },
+    {
+      "theZombieType": 224,
+      "name": "الملكة جيل في الصندوق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>شغوفة بصنع \"مشاهد متفجرة\".\n\n<color=black>المتانة: </color><color=#4B0082>48000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم محصن ضد التجمد والصعق؛ تسحق النباتات، تنفجر بضرر فيزيائي عند الموت، وتستدعي مهرجي الصندوق أو النطاطين من العمود 5 يميناً أو تفجر عمودها.</color>"
+    },
+    {
+      "theZombieType": 225,
+      "name": "كوماندوز الطلقات",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>محارب لا يُوقف ولا يُقهر.\n\n<color=black>الضرر: </color><color=#4B0082>80/0.1ث؛ 100 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع ويطلق بازلاء حديدية بسرعة جنونية تدفع المنوّمين.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتجاهل النباتات أثناء الحركة\n2. يطلق بازلاء حديدية محظورة</color>"
+    },
+    {
+      "theZombieType": 226,
+      "name": "فرقة الاغتيال ألفا",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يعملون في أزواج أو كفرقة نخبة كاملة.\n\n<color=black>الضرر: </color><color=#4B0082>500 × 2 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>6000 + 6000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>محصنون ضد التنويم؛ عند تلقي ضرر قاتل مع بقاء رفيق يدخلون العجز 10ث ثم يندفعون 2.5 خانة وينفجرون (حتى مرتين).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. مناعة دائمة أثناء العجز\n2. يظهر كشبه زعيم: فرقة أوميغا</color>"
+    },
+    {
+      "theZombieType": 227,
+      "name": "مخلب جوزة الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مجهز بمخالب جليدية شديدة الضرر.\n\n<color=black>المتانة: </color><color=#4B0082>270 + 1100 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يرث سمات الجوزة الصقيعية، ويتحول إليه الزومبي العاديون بفعل دوميناتور وثورن ميناتور.</color>"
+    },
+    {
+      "theZombieType": 228,
+      "name": "الآلية الجليدية ألفا",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>سيّدة التندرا المتجمدة.\n\n<color=black>الضرر: </color><color=#4B0082>1000</color>\n<color=black>المتانة: </color><color=#4B0082>64000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم محصن ضد التجمد والصعق والإرجاع؛ كل ضررها يفرض تجميد هجوم 5ث، تقطع عمودها وتقذف سيوفاً وكرات ثلج، وتستدعي عاصفة ثلجية في خرائط الثلج.</color>"
+    },
+    {
+      "theZombieType": 229,
+      "name": "الأرشيدوق فارس الموت",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقود غضب الفرسان المحظورين.\n\n<color=black>الضرر: </color><color=#4B0082>80/0.1ث</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة؛ فائقة عند الاندفاع</color>\n<color=black>المتانة: </color><color=#4B0082>36000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم يتعافى 200 كل 0.1ث، يفرض تكدسات العائق باستمرار وبالاصطدام. ومع تعديل أوديسي يحول حصانه لمنجل يقلص متانة النباتات ويدمرها بالانفجارات.</color>"
+    },
+    {
+      "theZombieType": 230,
+      "name": "الأرشيدوق المترجل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>قائد ساقط ترجّل عن جواده.\n\n<color=black>الضرر: </color><color=#4B0082>100/0.1ث؛ 500 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>18000 + 18000 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع والتجمد والصعق؛ يطلق طلقة كل 0.1ث تفرض العائق والإرجاع.</color>"
+    },
+    {
+      "theZombieType": 231,
+      "name": "الأرشيدوق المنتقم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>\"أقبلوا يا محاربي الساقطين — احصدوا أرواحهم!\"\n\n<color=black>الضرر: </color><color=#4B0082>500 (ضربة سيف)</color>\n<color=black>المتانة: </color><color=#4B0082>90000</color>\n<color=black>السمات: </color><color=#4B0082>زعيم يسحق النباتات ويقضي على المنوّمين؛ يستدعي زومبي وأرشيدوق شبحاً بكل مسار، ويطلق ضربات سيف واسعة ويقفز ليسحق الوسط واليسار.</color>"
+    },
+    {
+      "theZombieType": 232,
+      "name": "الأرشيدوق الشبح",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>جيش من الأطياف يمزق الدفاعات رغم كونه انعكاساً.\n\n<color=black>المتانة: </color><color=#4B0082>15000</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجمد والصعق والإرجاع، يتجاهل النباتات مسبباً 1000 ضرر لكل ما يعبره دون تفعيل الجزازات.</color>"
+    },
+    {
+      "theZombieType": 233,
+      "name": "العملاق المشبع بالعناصر",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عملاق مدجج يشير لون عينيه لعنصره.\n\n<color=black>المتانة: </color><color=#4B0082>16000 + 16000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>عملاق يكتسب سمة عنصرية: نار (+200 DR ومناعة احتراق)، مدّ (سرعة ×2 وضربة ×5)، ريح (قفز وضربة إضافية)، تراب (علاج 10%).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يجمع قدرات العناصر الأربعة معاً\n2. يستدعي أقزاماً عنصريين عند الضرب</color>"
+    },
+    {
+      "theZombieType": 234,
+      "name": "سفينة بطة الإمبراطور",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>القزم الأخير بنهاية أوديسي يقود سفينة البطة الفاخرة.\n\n<color=black>المتانة: </color><color=#4B0082>48000</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>متوسطة؛ فائقة على اليابسة</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم يمنح +400 DR وسرعة +20% وفرصة 33% لخفض الضرر إلى 1 لكل الزومبي، ويقذف الإمبراطور عند التدمير.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتعافى 500 صحة كل مرة يراوغ هجوماً</color>"
+    },
+    {
+      "theZombieType": 235,
+      "name": "الإمبراطور القزم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>إمبراطور منسحب، وما إن يهرب حتى يعود مجدداً.\n\n<color=black>الضرر: </color><color=#4B0082>80/0.1ث؛ 100 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>18000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم ينال 20% تقليل ضرر لكل شبه زعيم آخر؛ يتراجع متجاهلاً النباتات ويعود بسفينة جديدة.</color>"
+    },
+    {
+      "theZombieType": 236,
+      "name": "قرص الاشتباك فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مزود بسلاحَي خيال علمي كلاسيكيين.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>كل 2ث يطلق شعاع تفكيك بضرر 300 ضمن 2.5 خانة، وفوق النبتة يمتص 10 ضرر كل 0.02ث (أو يعالج إذا نُوّم).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. الشعاع يستهدف أبعد نبتة بالمدى\n2. نطاق الامتصاص يصبح 3×3</color>"
+    },
+    {
+      "theZombieType": 237,
+      "name": "غواصة الحوت المتفجر",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تسخّر انفجارات كرز الزومبي لتقوية نفسها.\n\n<color=black>المتانة: </color><color=#4B0082>9000</color>\n<color=black>السمات: </color><color=#4B0082>تغرق النباتات؛ كل رذاذ انفجار كرز زومبي يعالجها 150 ويزيد سرعتها +0.3× (حتى 8×)، وحد التشابك عليها 10.</color>"
+    },
+    {
+      "theZombieType": 238,
+      "name": "سيد وحوش فيلق الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يمتطي فرو الثلج ليدفع دفاعاتك للخلف.\n\n<color=black>المتانة: </color><color=#4B0082>9000</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد ويتأثر بالعميق؛ يدفع النباتات المتصلة خانة لليسار (أو يقتل اليسرى)، وتحت نصف الصحة يقفز 2.2 خانة.</color>"
+    },
+    {
+      "theZombieType": 239,
+      "name": "مهرج الدراجة المائية",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ينطلق بالماء سريعاً ويبعثر قنابل المهرج.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>يموت عند التوقف وينثر قنابل بضرر 500 ضمن 3.5 خانة وينفجر عند الموت.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. ضرر القنبلة +500\n2. ضرر القنبلة +500</color>"
+    },
+    {
+      "theZombieType": 240,
+      "name": "عملاق الرمح والجوزة المدرعة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يزداد دفاعه كلما تنوعت العمالقة في الساحة.\n\n<color=black>المتانة: </color><color=#4B0082>18000</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>بطيئة</color>\n<color=black>السمات: </color><color=#4B0082>عملاق يقل ضرره 10% لكل نوع عملاق أو شبه زعيم؛ يخزن حتى 7 رماح ويرميها كلها عند امتلائها.</color>\n<color=black>معدّل أوديسي:\n</color><color=#4B0082>1. سرعة إعادة التلقيم ×3\n2. يتعافى 10% عند الرمي</color>"
+    },
+    {
+      "theZombieType": 241,
+      "name": "العملاق الفائق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عند جرحه يستدعي نسخاً عنصرية ويكتسب قوة ساحقة.\n\n<color=black>الضرر: </color><color=#4B0082>4800 (سحق)</color>\n<color=black>المتانة: </color><color=#4B0082>18000 + 18000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>عملاق عند 50% صحة يزيل الحالات ويتحصن ضدها، ويستدعي عملاقاً عنصرياً بكل صف؛ إذا بقيت بعد 15ث يمتصها ويتضاعف حجمه ومتانته وهجومه.</color>"
+    },
+    {
+      "theZombieType": 242,
+      "name": "جريدة رشاش الدمار",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق قذائف مشعة صعبة الإخماد ويتعافى على حساب عمره.\n\n<color=black>الضرر: </color><color=#4B0082>400 (عض) 1000 (قذيفة دمار)</color>\n<color=black>المتانة: </color><color=#4B0082>1500 + 1500 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يرث سمات الباحث؛ بعد فقدان الصحيفتين يطلق 4 قذائف مشعة كل 0.5ث تصيب 5 مرات، ويعوض الضرر بالشفاء مع فقدان 1% من أقصى صحته.</color>"
+    },
+    {
+      "theZombieType": 243,
+      "name": "فرقة الاغتيال أوميغا",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>نخبة مغتالين ينتشرون كوحدة منسقة.\n\n<color=black>الضرر: </color><color=#4B0082>500 × 2 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>30000 + 30000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>يأتي 5 بكل مسار؛ عند الضرر القاتل بوجود رفيق يدخل العجز 10ث ثم يندفع 2.5 خانة وينفجر (حتى مرتين).</color>"
+    },
+    {
+      "theZombieType": 244,
+      "name": "تنين الألفية والحارس",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>\"قيّد الجسد، أطلق الروح؛ أمرُك بالخلود لألف عام.\"\n\n<color=black>المتانة: </color><color=#4B0082>15000 × 4</color>\n<color=black>السمات: </color><color=#4B0082>يمر بـ 4 مراحل (المطرقة، القفاز، المجرفة، التنين)؛ يسرق أدوات اللاعب ويشن هجمات شاملة، وعند هزيمته يسقط بذور النباتات التي جرفها.</color>"
+    },
+    {
+      "theZombieType": 245,
+      "name": "قرص D.A.M.P.",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يبعث مجالاً مغناطيسياً يعطل امتصاص الضرر ويقوي الزومبي تحته.\n\n<color=black>المتانة: </color><color=#4B0082>4500</color>\n<color=black>السمات: </color><color=#4B0082>يمنع امتصاص ضرر النباتات أسفله لمدة 1ث ويمنح الزومبي تحته +100 DR.</color>"
+    },
+    {
+      "theZombieType": 246,
+      "name": "قاتل فرقة ألفا",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يرصد أهدافه عن بُعد ويقضي عليها حتماً بالطلقة السادسة.\n\n<color=black>الضرر: </color><color=#4B0082>500 (قنص)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>كل 2ث يقنص أقصى نبتة يساراً (اليقطين ← النبتة ← المسيّرة)، والطلقة السادسة تقتل فوراً متجاهلة الدروع وتقليل الضرر.</color>"
+    },
+    {
+      "theZombieType": 247,
+      "name": "روح الزومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>لا توجد معلومات إضافية."
+    },
+    {
+      "theZombieType": 248,
+      "name": "مخلب جوزة السبج الجليدي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يمتلك مخالب سبج جليدية حادة تسبب ضرراً هائلاً.\n\n<color=black>الضرر: </color><color=#4B0082>1000</color>\n<color=black>المتانة: </color><color=#4B0082>720 + 4400 (النوع 1)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد التجميد الجزئي والتجميد ويتأثر بالتجميد العميق.</color>"
+    },
+    {
+      "theZombieType": 249,
+      "name": "راكب الحوت المقذوف",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستغل غضب الحوت القديم للقفز نحو الخط الأمامي.\n\n<color=black>ضرر المقذوف: </color><color=#4B0082>300 (كرز) / 1000 (كرز متفجر)</color>\n<color=black>الضرر: </color><color=#4B0082>300 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>48000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم يتبدل بين الهدوء والغضب كل 10ث؛ عند الغضب يقفز 3 خانات، تتضاعف سرعته ويطلق 4 كرزات متفجرة كل 1ث تضعف النباتات.</color>"
+    },
+    {
+      "theZombieType": 250,
+      "name": "مروحية جوزة الفضاء",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يستدعي نسخة بديلة لجذب النيران بينما يتسلل جواً.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد نفل الرياح، يخفض هجوم النباتات بـ 3×3 بنسبة 90% أثناء الطيران، وعند سقوطه ينتقل لـ 3×3 بدرع 2000. نسخته البديلة منيعة وتختفي عند العمود 2.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>جوزة الأشواك، مظلة الأشواك، جوزة السبج</color>"
+    },
+    {
+      "theZombieType": 251,
+      "name": "الفارس الأسود",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ينقض على النباتات ممتطياً جواداً محظوراً بدرع حديدي.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 2)</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة متوسطة؛ فائقة عند الاندفاع</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع، يفرض تكدسات العائق عند الاندفاع والسحق، وعند موت الحصان يتحول لزومبي كرة قدم عملاق.</color>\n<color=black>نقطة الضعف: </color><color=#4B0082>انفجار 3×3 / تقليل ارتداد 50%</color>"
+    },
+    {
+      "theZombieType": 252,
+      "name": "قائد فرسان الخردق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتقدم ممتطياً جواداً محظوراً ويستدعي أتباعه عند الخطر.\n\n<color=black>الضرر: </color><color=#4B0082>80×6/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>4500 + 9000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع، يفرض العائق عند السحق، تحت 50% صحة يستدعي عمود فرسان سود، وعند موت حصانه يترجل ككوماندوز طلقات.</color>"
+    },
+    {
+      "theZombieType": 253,
+      "name": "وحش الصندوق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تقذف صناديق مهرج محظورة عن بُعد.\n\n<color=black>المتانة: </color><color=#4B0082>720 + 4400 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>صندوقها لا يجذبه المغناطيس؛ تقذفه غالباً للعمود الأخير بضرر 1000 وفرض 10% عائق (أو تنفجر ذاتياً).</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. العائق ×2 وتجديد الصندوق كل 6ث\n2. مناعة من صد المظلات</color>"
+    },
+    {
+      "theZombieType": 254,
+      "name": "فيل الحرب",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحرس الجنرال والقائد حتى الموت.\n\n<color=black>المتانة: </color><color=#4B0082>18000</color>\n<color=black>الضرر: </color><color=#4B0082>1800</color>\n<color=black>السمات: </color><color=#4B0082>عملاق يظهر بموجات الراية ويتحمل الضرر نيابة عن مهاجم كرة القدم والأرشيدوق، وكل 12 هجوم يدفع الزومبي للأمام.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يظهر بمجموعات من 3\n2. يمنح كل شبه زعيم +100 DR</color>"
+    },
+    {
+      "theZombieType": 255,
+      "name": "كتيبة زلاجة الخردق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تنقل فرقة من 4 كوماندوز طلقات للميدان.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>تتجاهل النباتات وتفقد 1% صحة كل 0.1ث وتموت عند العمود 4 لتنزل 4 كوماندوز طلقات.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. مناعة ضد التجميد والزبدة\n2. دخول سريع يتباطأ تدريجياً</color>"
+    },
+    {
+      "theZombieType": 256,
+      "name": "بهلوان كرة القدم العملاق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يتدحرج عبر الثغرات ويمزق النباتات بمخالبه.\n\n<color=black>الضرر: </color><color=#4B0082>100 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>مقاومة إرجاع 80%، عضاته تفرض العائق، وبعد أول عضة يتدحرج 2.7 خانة.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتدحرج فور الظهور\n2. ضرر ×2 بعد التدحرج</color>"
+    },
+    {
+      "theZombieType": 257,
+      "name": "بهلوان جوزة كرة القدم العملاق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحشد قواته ويهجم بالتدحرج.\n\n<color=black>الضرر: </color><color=#4B0082>200 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 12000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>مقاومة إرجاع 80%، يتدحرج 2.9 خانة بعد أول عضة ويستدعي عموداً من بهلوانيي كرة القدم.</color>\n<color=black>معدّلات أوديسي:\n</color><color=#4B0082>1. يتدحرج فور الظهور\n2. ضرر ×2 بعد التدحرج</color>"
+    },
+    {
+      "theZombieType": 258,
+      "name": "القزم المشبع بالعناصر",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يكتسب قدرات حسب عنصر العملاق المستدعي.\n\n<color=black>الضرر: </color><color=#4B0082>200 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>1500</color>\n<color=black>السمات: </color><color=#4B0082>ناري (متانة ×2)، مدّي (سرعة ×2)، ريحي (ضرر ×2)، ترابي (يأتي في زوج).</color>"
+    },
+    {
+      "theZombieType": 259,
+      "name": "ملك لهب الموتى",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقترب كبرعم ثم يكشف طبيعته المميتة عند التفتح.\n\n<color=black>الضرر: </color><color=#4B0082>100 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>48000</color>\n<color=black>السمات: </color><color=#4B0082>شبه زعيم يعطل إنتاج سماد النباتات ويتبدل بين البرعم (15ث منيع ويصنع سماد نباتات مقابل طلقات) والتفتح (30ث يولد سماد زومبي ويبعث لهباً 6 خانات).</color>"
+    },
+    {
+      "theZombieType": 260,
+      "name": "المهاجم الأخير",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36><color=red>جدرانكم الشاهقة ليست سوى أوهام عابرة.</color>\n\n<color=black>المتانة: </color><color=#4B0082>90000</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة</color>\n<color=black>السمات: </color><color=#4B0082>زعيم يتبدل بين تشكيلة الهجوم (يزرع 3 رايات ويحول النباتات لقادة كرة قدم) وتشكيلة البهلوان (يتدحرج ويحول النباتات لمهاجمي كرة قدم).</color>"
+    },
+    {
+      "theZombieType": 261,
+      "name": "جاكسون الكوني",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36><color=red>جولة استعراضية لا تنحني أبداً للختام.</color>\n\n<color=black>المتانة: </color><color=#4B0082>90000</color>\n<color=black>سرعة الحركة: </color><color=#4B0082>سريعة</color>\n<color=black>السمات: </color><color=#4B0082>زعيم محصن ضد التجمد والصعق وثقب الإطارات؛ يقتل النباتات والمنوّمين بالتلامس ويستدعي النجوم الخارقين والراقصين كل ~10ث.</color>"
+    },
+    {
+      "theZombieType": 262,
+      "name": "رامي حراب جوزة الصقيع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يرمي حراباً ثلجية ثم يطعن عن قرب.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>يرمي 3 حراب ثلجية تسبب 20% ضرر وتجلّد النباتات، ويضرب عن قرب مسبباً 1ث تجميد و10 نقاط برودة.</color>\n<color=black>معدّل أوديسي:\n</color><color=#4B0082>1. يرمي حربة إضافيتين كل هجوم</color>"
+    },
+    {
+      "theZombieType": 300,
+      "name": "باحث رشاش الكرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق وابلاً سريعاً من الكرز المتفجر عند غضبه.\n\n<color=black>الضرر: </color><color=#4B0082>400 (عض) 1000 (كرز متفجر)</color>\n<color=black>المتانة: </color><color=#4B0082>1500 + 1500 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ بعد فقدان صحيفته يطلق 4 كرزات متفجرة كل 0.5ث.</color>"
+    },
+    {
+      "theZombieType": 301,
+      "name": "خريج رشاش الكرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يطلق كرزاً متفجراً حتى قبل غضبه.\n\n<color=black>الضرر: </color><color=#4B0082>400 (عض) 1000 (كرز متفجر)</color>\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يطلق 4 كرزات متفجرة كل 1.5ث حتى قبل تمزق صحيفته.</color>"
+    },
+    {
+      "theZombieType": 302,
+      "name": "دكتور رشاش الكرز",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تخرج بامتياز في التفجير.\n\n<color=black>الضرر: </color><color=#4B0082>400 (عض) 1000 (كرز متفجر)</color>\n<color=black>المتانة: </color><color=#4B0082>6000 + 6000 (النوع 2)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ عند غضبه يطلق كرزة إضافية كل 0.5ث.</color>"
+    },
+    {
+      "theZombieType": 303,
+      "name": "زومبي كرة القدم العملاق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ظهير مجهز للتسلل.\n\n<color=black>المتانة: </color><color=#4B0082>6000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1.</color>"
+    },
+    {
+      "theZombieType": 304,
+      "name": "نخبة جوزة كرة القدم العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>محارب متمرس لا يهاب الظلام.\n\n<color=black>المتانة: </color><color=#4B0082>12000 + 12000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يستعيد 5% من أقصى صحته كل 3ث.</color>"
+    },
+    {
+      "theZombieType": 305,
+      "name": "قائد جوزة كرة القدم العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يمزق الصفوف الأمامية بقوة قاسية.\n\n<color=black>الضرر: </color><color=#4B0082>200 (عض)</color>\n<color=black>المتانة: </color><color=#4B0082>24000 + 24000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ محصن ضد الإرجاع والتجميد والزبدة، وعضاته تمنع الشفاء وتضاعف الضرر ×3 لـ 1ث.</color>"
+    },
+    {
+      "theZombieType": 306,
+      "name": "قائد الخردق العملاق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>نيران قمع لا تتوقف.\n\n<color=black>الضرر: </color><color=#4B0082>200 (عض) 80/0.1ث (بازلاء حديدية)</color>\n<color=black>المتانة: </color><color=#4B0082>24000 + 24000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ محصن ضد الإرجاع والتجميد والزبدة.</color>"
+    },
+    {
+      "theZombieType": 307,
+      "name": "الرقيب مايكل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يدخل بالانزلاق القمري مع راقصين.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ ينزلق 3ث ثم يستدعي 4 راقصين خارقين بالزانة.</color>"
+    },
+    {
+      "theZombieType": 308,
+      "name": "القائد مايكل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>ينزلق بأناقة ثم يحشد الراقصين.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ ينزلق 3ث حتى العمود 4 أو التوقف ثم يستدعي 4 راقصين خارقين بالزانة.</color>"
+    },
+    {
+      "theZombieType": 309,
+      "name": "الجنرال مايكل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>وصول أنيق وحشد مزدوج.\n\n<color=black>المتانة: </color><color=#4B0082>12000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ يتجاهل النباتات 3ث أثناء الانزلاق للعمود 4 ثم يستدعي 8 راقصين خارقين بالزانة.</color>"
+    },
+    {
+      "theZombieType": 310,
+      "name": "غواصة القرش X",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>أحدث وحدة غواصات إنتاجية.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ تتحرك بسرعة في الماء ساحقة النباتات (500 لمقاومات السحق).</color>"
+    },
+    {
+      "theZombieType": 311,
+      "name": "المدمرة غواصة القرش",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تقذف قنابل بلا توقف على الخط الأمامي.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ تطلق قنبلة كل 1.5ث قبلها بخانتين (تُسقط جواً بـ 1000 ضرر).</color>"
+    },
+    {
+      "theZombieType": 312,
+      "name": "المهاجمة غواصة القرش",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تجتاح مسارات الماء بسرعة متهورة.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ تندفع بسرعة قصوى لتدمير نباتات الماء.</color>"
+    },
+    {
+      "theZombieType": 313,
+      "name": "المتفجرة غواصة القرش",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تطفو لقصف الخط الخلفي بالصواريخ.\n\n<color=black>المتانة: </color><color=#4B0082>12000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ تغوص ثم تطفو عند وجود نباتات وتطلق صاروخين كل 1.5ث على العمود الأخير.</color>"
+    },
+    {
+      "theZombieType": 314,
+      "name": "غواصة الحوت المرقط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>الرمح الفولاذي لمسارات الماء.\n\n<color=black>المتانة: </color><color=#4B0082>12000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ تندفع بسرعة قصوى وتضاعف سرعة الزومبي في نطاق 3×3 (تتراكم مرتين).</color>"
+    },
+    {
+      "theZombieType": 315,
+      "name": "الرمح الثلاثي العملاق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يرمي الرماح نحو خطك الخلفي.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ يرمي 4 رماح للعمود الأخير كل 6-9ث تسبب 20% من المتانة الحالية (أدنى 60).</color>"
+    },
+    {
+      "theZombieType": 316,
+      "name": "نائب قبطان جوزة الرمح العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>لا يمكنك تفادي استهدافه.\n\n<color=black>المتانة: </color><color=#4B0082>6000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يرمي 8 رماح (+100 ضرر أساسي) على نباتات تبعد 4 خانات دون تأثر بالمظلات.</color>"
+    },
+    {
+      "theZombieType": 317,
+      "name": "قبطان جوزة الرمح العملاقة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تمطر رماحه متفرقة.\n\n<color=black>المتانة: </color><color=#4B0082>12000 + 12000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ يرمي 12 رمحاً عنقودياً (+300 ضرر أساسي) وتنقسم لرمح إضافي لكل نبتة قبل 4 خانات.</color>"
+    },
+    {
+      "theZombieType": 318,
+      "name": "منقّب النيذرايت",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>أسرع حفّار في مناجم النيذر.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ كل ضربة تضيف 2000 تقدم تنقيب يقتل النبتة فوراً عند تجاوز صحتها.</color>"
+    },
+    {
+      "theZombieType": 319,
+      "name": "حفّار النيذرايت",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يحفر أنفاقاً لكنه يتوه بسهولة.\n\n<color=black>المتانة: </color><color=#4B0082>6000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يضيف 4000 تقدم تنقيب ويخرج عشوائياً بين الأعمدة 2-8.</color>"
+    },
+    {
+      "theZombieType": 320,
+      "name": "جرافة النيذرايت",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يقود زومبي آخرين تحت الأرض بحفرة كبيرة.\n\n<color=black>المتانة: </color><color=#4B0082>12000 + 12000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ يضيف 8000 تقدم تنقيب ويغوص تحت الأرض مع الزومبي القريبين ليظهروا معاً.</color>"
+    },
+    {
+      "theZombieType": 321,
+      "name": "زومبوني مايكل المصفح",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>زومبي ديسكو يقود مركبة معززة.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ يسحق النباتات، يملك +100 DR، ويخرج زومبي مايكل عند موته.</color>"
+    },
+    {
+      "theZombieType": 322,
+      "name": "زومبوني مايكل المدرع",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تملك مركبته طبقة إضافية من الدروع.\n\n<color=black>المتانة: </color><color=#4B0082>12000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يسحق النباتات، يملك +200 DR، ويخرج مايكل المصفح عند موته.</color>"
+    },
+    {
+      "theZombieType": 323,
+      "name": "زومبوني مايكل العملاق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تملك مركبته طبقتين من الفولاذ الثقيل.\n\n<color=black>المتانة: </color><color=#4B0082>24000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ يسحق النباتات، يملك +300 DR، ويخرج مايكل المدرع عند موته.</color>"
+    },
+    {
+      "theZombieType": 324,
+      "name": "فارس المهرج النطاط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عصا نطاطة حديثة محشوة بالمتفجرات.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ لا يفقد عصاه بدفع المظلات وينفجر كصندوق المهرج عند موته معها.</color>"
+    },
+    {
+      "theZombieType": 325,
+      "name": "ملك المهرج النطاط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مزود بشاحن لمرة واحدة لعصاه المتفجرة.\n\n<color=black>المتانة: </color><color=#4B0082>6000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يشحن 5ث في النصف الأيمن ليقفز قفزة طويلة نحو 4 خانات.</color>"
+    },
+    {
+      "theZombieType": 326,
+      "name": "إمبراطور المهرج النطاط",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>شحن مطور وقدرة على تفادي الموت.\n\n<color=black>المتانة: </color><color=#4B0082>12000 + 12000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ شحن 0.5ث فقط ويمكنه تفادي الموت حتى 3 مرات أثناء حمله العصا.</color>"
+    },
+    {
+      "theZombieType": 327,
+      "name": "قاذفة كيروف",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>منطاد كيروف يسقط قنابل دورياً.\n\n<color=black>الضرر: </color><color=#4B0082>500/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ يسقط بعد 20 إصابة من الصبار المغناطيسي أو الماجنيتار.</color>"
+    },
+    {
+      "theZombieType": 328,
+      "name": "سفينة كيروف الأم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>سفينة أم جوية تنشر طائرات كيروف.\n\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يستدعي طائرة كيروف بـ 0.1× صحته كل 3ث ويسقط بعد 30 إصابة مغناطيسية.</color>"
+    },
+    {
+      "theZombieType": 329,
+      "name": "سفينة قيادة كيروف",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>سيادة جوية تنشر قاذفات سريعة.\n\n<color=black>الضرر: </color><color=#4B0082>300/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>12000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ يستدعي قاذفتين فوق صوتيتين كل 3ث ويسقط بعد 40 إصابة مغناطيسية.</color>"
+    },
+    {
+      "theZombieType": 330,
+      "name": "الشبح القلق",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>روح منفجرة تضر كل حياة خضراء عند موتها.\n\n<color=black>الضرر: </color><color=#4B0082>250 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ يسبب 125 ضرر في 3×3 عند موته.</color>"
+    },
+    {
+      "theZombieType": 331,
+      "name": "الشبح الدائم",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>طيف يندفع عابراً الحواجز بقوة شبحية.\n\n<color=black>الضرر: </color><color=#4B0082>500 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>6000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ يندفع حتى خانتين كل 4-8ث متجاهلاً النباتات ويسبب 250 ضرر عند موته في 3×3.</color>"
+    },
+    {
+      "theZombieType": 332,
+      "name": "الشبح الأبدي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>شبح يخترق النباتات ويضرب بغضب إمبراطوري.\n\n<color=black>الضرر: </color><color=#4B0082>300/1.5ث</color>\n<color=black>المتانة: </color><color=#4B0082>12000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ يعبر حتى 4 خانات يميناً كل 4-8ث، ويسبب 500 ضرر في 3×3 عند موته.</color>"
+    },
+    {
+      "theZombieType": 333,
+      "name": "هواشا الرمح الخفيفة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تطلق موجة صغيرة من الرماح الثلاثية.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ تطلق رشقتين من 4 رماح (أمامها بـ 5-7 خانات) ثم تتقدم ساحقة النباتات.</color>"
+    },
+    {
+      "theZombieType": 334,
+      "name": "هواشا الرمح المتوسطة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تطلق موجة أكبر من الرماح الثلاثية.\n\n<color=black>المتانة: </color><color=#4B0082>3000 + 3000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ ترث سمات الخفيفة وتطلق 14 رمحاً في كل رشقة.</color>"
+    },
+    {
+      "theZombieType": 335,
+      "name": "هواشا الرمح الثقيلة",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>تبعثر رماحها عند الموت.\n\n<color=black>المتانة: </color><color=#4B0082>6000 + 6000 (النوع 1)</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ ترث سمات المتوسطة وتبعثر الرماح غير المستخدمة ضمن 3.5 خانة عند الموت.</color>"
+    },
+    {
+      "theZombieType": 336,
+      "name": "فيل الظل",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يسحق النباتات بأنيابه بسرعة.\n\n<color=black>الضرر: </color><color=#4B0082>1800 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>18000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 1؛ عملاق محصن ضد الإرجاع والتنويم.</color>"
+    },
+    {
+      "theZombieType": 337,
+      "name": "فيل الرعب",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يدوس النباتات ويدفع الزومبي للأمام.\n\n<color=black>الضرر: </color><color=#4B0082>3600 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>36000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 2؛ عملاق محصن ضد الإرجاع والتنويم، وكل 12 هجوم يدفع الزومبي أمامه 0.74 خانة.</color>"
+    },
+    {
+      "theZombieType": 338,
+      "name": "الفيل القرمزي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يشن هجوماً مدمراً بموجة صدمة قوية.\n\n<color=black>الضرر: </color><color=#4B0082>7200 (غير عض)</color>\n<color=black>المتانة: </color><color=#4B0082>72000</color>\n<color=black>السمات: </color><color=#4B0082>زومبي متطور فئة 3؛ عملاق محصن ضد الإرجاع والتنويم، وكل 5 هجمات يدفع الزومبي 0.74 خانة بضرر نطاق 1.5 خانة.</color>"
+    },
+    {
+      "theZombieType": 339,
+      "name": "بوزيدون المستحضر",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36><color=red>ينزل وسط العاصفة ليغرق كل شيء في الهاوية.</color>\n\n<color=black>المتانة: </color><color=#4B0082>90000</color>\n<color=black>السمات: </color><color=#4B0082>زعيم محصن ضد التجمد والصعق والإرجاع؛ يتبدل بين الاستحضار (رمي رمحه واستدعاء قباطنة جوزة الرمح 9ث) وإطلاق البرق (120×12 أو كرة برق تجول الساحة).</color>"
+    },
+    {
+      "theZombieType": 340,
+      "name": "عربة الاستعراض",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>مركبة استعراض غير مأهولة.\n\n<color=black>المتانة: </color><color=#4B0082>300000</color>\n<color=black>السرعة: </color><color=#4B0082>سريعة متوسطة</color>\n<color=black>السمات: </color><color=#4B0082>تسحق النباتات، محصنة ضد الإرجاع والتجمد والتثبيت، ولا تفعل الجزازات؛ وفوق 1/3 صحة تتلقى 1/3 متانتها من تأثيرات ثقب الإطارات.</color>"
+    },
+    {
+      "theZombieType": 400,
+      "name": "عملاق الدولفين",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>يهجم مع راكب الدولفين ويتراجع عند إصابته البليغة.\n\n<color=black>المتانة: </color><color=#4B0082>3000</color>\n<color=black>السمات: </color><color=#4B0082>عملاق؛ عند نصف صحته يقذف دولفين زومبي بـ 600 صحة ثم يتراجع ويعود بصحة كاملة ودولفين جديد.</color>"
+    },
+    {
+      "theZombieType": 401,
+      "name": "دولفين الزومبي",
+      "introduce": "<align=right><size=36><color=black>زومبي في PvZ: Fusion.</color>",
+      "info": "<size=36>عالق في الأرض لكن هالته الرطبة لا تزال نشطة.\n\n<color=black>المتانة: </color><color=#4B0082>600</color>\n<color=black>السرعة: </color><color=#4B0082>ثابت</color>\n<color=black>السمات: </color><color=#4B0082>محصن ضد الإرجاع ويفرض حالة البلل على النباتات ضمن نطاق خانة واحدة.</color>"
+    }
+  ]
+}

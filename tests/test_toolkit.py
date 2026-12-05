@@ -35,7 +35,7 @@ from lib.il2cpp_metadata import (  # noqa: E402
     build_metadata,
     parse_metadata,
 )
-from lib.rtl_shaping import reshape_arabic_text, shape_rtl_for_unity  # noqa: E402
+from lib.rtl_shaping import align_right_rtl, reshape_arabic_text, shape_rtl_for_unity  # noqa: E402
 from lib.unity_binary import (  # noqa: E402
     TEXT_OFFSET,
     UI_TEXT_OFFSET,
@@ -379,6 +379,13 @@ class TestMetadataRoundTripAndRules(unittest.TestCase):
         for line in lines:
             visible = re.sub(r"<[^>]+>", "", line)
             self.assertLessEqual(len(visible), 22)
+
+        # Single-line and multi-line Arabic text right-alignment, preserving <align=center>
+        single_ar = shape_rtl_for_unity("الضرر: 20")
+        self.assertTrue(align_right_rtl(single_ar).startswith("<align=right>"))
+        self.assertEqual(align_right_rtl("Peashooter"), "Peashooter")
+        self.assertTrue(align_right_rtl("<align=left>" + single_ar).startswith("<align=right>"))
+        self.assertTrue(align_right_rtl("<align=center>" + single_ar).startswith("<align=center>"))
 
 
 

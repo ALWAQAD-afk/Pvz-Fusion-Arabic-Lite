@@ -38,7 +38,7 @@ from lib.common import (  # noqa: E402
     translate_regex_group,
     write_json_atomic,
 )
-from lib.rtl_shaping import shape_rtl_for_unity  # noqa: E402
+from lib.rtl_shaping import align_right_rtl, shape_rtl_for_unity  # noqa: E402
 from lib.il2cpp_metadata import (  # noqa: E402
     MAGIC,
     DefinitionLayout,
@@ -1042,6 +1042,8 @@ def main() -> int:
         translated_text = shape_rtl_for_unity(
             translated_text.replace("\u2014", "-"), wrap_width=meta_wrap
         )
+        if is_long_buff or "\n" in translated_text or "\\n" in translated_text:
+            translated_text = align_right_rtl(translated_text)
         final_methods.append(method)
         if CJK_RE.search(translated_text):
             cjk_after += 1

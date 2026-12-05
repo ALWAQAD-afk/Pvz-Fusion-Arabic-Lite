@@ -1,1737 +1,1737 @@
 {
   "topics": [
     {
-      "title": "إنشاء مرحلتك الأولى",
-      "body": "<b>ابدأ بمرحلة أساسية قابلة للعب أولاً، ثم أضف القواعد الخاصة.</b>\n\n1. في الإعدادات الأساسية، املأ اسم المرحلة ورقمها، واختر خريطة، وحدد الشمس الابتدائية وإجمالي الموجات (النطاق: 10–100 موجة؛ ابدأ بـ 10 للاختبار).\n2. في «إعدادات الظهور»، اختر أنواع الزومبي المتاحة، ثم انتقل لصفحة موجات الظهور لضبط الموجات الثابتة.\n3. في صفحة البطاقات، اضبط النباتات المتاحة وخانات البذور، واضغط حفظ التغييرات بعد تعديل التكاليف والتبريد.\n4. حدد شرط الفوز القياسي مبدئياً مع تعطيل الأوضاع الخاصة الآن.\n5. اضغط «حفظ وتوليد المرحلة» بالأسفل ثم ابدأ الاختبار.\n6. بعد نجاح المرحلة الأساسية، انتقل لصفحة الأحداث لإضافة التلميحات والشمس الدورية والمكافآت والقواعد.\n\n<b>عُقد الأحداث اختيارية</b>\nلا تحتاج المراحل الأساسية لعُقد؛ استخدمها فقط لحدوث شيء عند شروط معينة.\n\n<b>أول تمرين مقترح</b>\nمن صفحة الأحداث اضغط «إضافة قالب قاعدة» واختر «كسب شمس كل 5ث»، ثم احفظ واختبر."
+      "title": "إنشاء مستواك الأول",
+      "body": "<b>ابدأ بمستوى أساسي قابل للعب، ثم أضف القواعد الخاصة.</b>\n\n1. في الإعدادات الأساسية، أدخل اسم المستوى ورقمه، واختر الخريطة، وحدد الشمس الابتدائية وعدد الموجات (النطاق: 10–100 موجة؛ ابدأ بـ 10 للاختبار).\n2. في «إعدادات الظهور»، اختر أنواع الزومبي المتاحة، ثم انتقل لصفحة «موجات الظهور» لضبط موجات الأعداء الثابتة.\n3. في صفحة البطاقات، اضبط النباتات المتاحة وخانات البذور. بعد تعديل التكلفة والتهدئة، اضغط «حفظ التغييرات» في الصفحة.\n4. حدد شرط الفوز. لمستواك الأول، اختر الفوز القياسي وعطّل الأوضاع الخاصة مؤقتاً.\n5. اضغط «حفظ وإنشاء المستوى» في الأسفل، ثم ابدأ اللعب لاختبار الزراعة وظهور الزومبي وإنهاء المستوى.\n6. بعد التأكد من عمل المستوى الأساسي، انتقل لصفحة الأحداث لإضافة التنبيهات، والشمس المؤقتة، وخيارات المكافآت، والقواعد المخصصة.\n\n<b>عقد الأحداث اختيارية</b>\nالمستويات الأساسية لا تحتاج لعقد. استخدم قواعد الأحداث فقط عندما تريد «حدوث شيء بشروط محددة».\n\n<b>تمرين أول مقترح</b>\nفي صفحة الأحداث، اضغط «إضافة قالب قاعدة» واختر «كسب شمس كل 5 ثوانٍ». حدد العقد لعرض وصفها وتعديل قيمها، ثم احفظ وجرّب."
     },
     {
       "title": "الخريطة والقواعد وشروط الفوز",
-      "body": "<b>الخريطة تحدد ساحة المعركة؛ والقواعد تحدد أسلوب اللعب.</b>\n\nالإعدادات الأساسية: الاسم والرقم والخريطة والشمس الابتدائية والموجات.\nصفحة الأوضاع: تعطيل الظهور التلقائي أو شمس السماء أو جزازات العشب، أو تفعيل الناقل أو مطر البذور أو أنا الزومبي.\nصفحة الفوز: اختر الفوز القياسي أو فوز أنا الزومبي.\n\n<b>نصائح للمبتدئين:</b>\nابدأ بتعديل الشمس والظهور فقط واختبر بعد كل تغيير. «تعطيل الظهور التلقائي» يوقف موجات الأعداء العادية ما لم تبرمجها يدوياً."
+      "body": "<b>الخريطة تحدد ساحة المعركة، والقواعد تحدد أسلوب اللعب.</b>\n\nالإعدادات الأساسية: اسم المستوى، الرقم، الخريطة، الشمس الابتدائية، وإجمالي الموجات.\nصفحة الأوضاع: تعطيل الظهور التلقائي، شمس السماء، جزازات العشب، أو تفعيل أوضاع خاصة مثل السير الناقل، مطر البذور، أنا الزومبي، وغيرها.\nصفحة الفوز: اختر الفوز القياسي أو فوز «أنا الزومبي».\n\n<b>نصائح للمبتدئين:</b>\nابدأ بتعديل الشمس الابتدائية والظهور فقط. جرّب بعد تبديل كل خيار وضع لترى تأثيره على اللعب.\n«تعطيل الظهور التلقائي» يوقف أعداء الموجات العادية؛ وعند تفعيله يجب برمجة ظهور الأعداء يدوياً."
     },
     {
       "title": "البطاقات وظهور الزومبي",
-      "body": "<b>إعدادات البطاقات</b>\nاضبط البطاقات المختارة مسبقاً وخانات البذور والتكاليف/التبريد المخصص. اضغط حفظ التغييرات في الصفحة قبل حفظ المرحلة بالكامل.\n\n<b>إعدادان للظهور</b>\n«إعدادات الظهور» يحدد الزومبي المرشحين للظهور العشوائي.\n«موجات الظهور» يبرمج أعداء ومسارات محددة لكل موجة.\nإذا ظهر أعداء غير متوقعين فتحقق من القائمتين ومشغلات الأحداث."
+      "body": "<b>إعدادات البطاقات</b>\nاضبط البطاقات المحددة مسبقاً، وخانات البذور، والتكلفة والتهدئة المخصصة. اضغط «حفظ التغييرات» في الصفحة بعد التعديل وقبل حفظ المستوى بالكامل؛ فلن تُحفظ تعديلات الحقول غير المحفوظة.\n\n<b>نوعان لإعدادات الظهور</b>\n«إعدادات الظهور» تحدد أنواع الزومبي للظهور العشوائي.\n«موجات الظهور» تبرمج أعداء ومسارات محددة لكل موجة.\nلكل منهما غرض مختلف. إذا ظهر أعداء غير متوقعين، راجع قائمة الظهور العشوائي وموجات الظهور ومحفزات الأحداث."
     },
     {
-      "title": "النباتات الموضوعة مسبقاً والإعداد",
-      "body": "<b>النباتات والمزهريات المسبقة</b>\nادخل ساحة الإعداد لوضع النباتات أو المزهريات ثم اخرج لتطبيقها على المسودة واحفظ المرحلة. النباتات المسبقة تسبق بدء مخطط الأحداث لذا لا تفعل «عند الزراعة»؛ ولمعالجتها استخدم «بدء المرحلة ← جلب كل النباتات ← تكرار القائمة».\n\n<b>قواعد الزراعة تظل سارية</b>\nالماء والسطح والحوامل والخانات المشغولة تؤثر في الإنشاء؛ تتحقق «إنشاء نبتة» من القواعد القياسية افتراضياً."
+      "title": "النباتات المسبقة والإعداد",
+      "body": "<b>النباتات والمزهريات الموضوعة مسبقاً</b>\nادخل ساحة الإعداد لوضع النباتات أو المزهريات. اخرج لتطبيق التغييرات على المسودة، ثم احفظ المستوى. النباتات الموضوعة مسبقاً تكون موجودة قبل بدء مخطط الأحداث، لذا لن يتفعّل حدث «عند الزراعة» لها. لمعالجتها، استخدم «بدء المستوى ← جلب كل النباتات في الحديقة ← تكرار قائمة النباتات».\n\n<b>قواعد الزراعة تبقى سارية</b>\nتؤثر المياه وبلاط السطح وحوامل النباتات والبلاط المشغول على الإنشاء. يتحقق «إنشاء نبات» من القواعد القياسية افتراضياً؛ صل فروع معالجة الأخطاء في حال فشل الإنشاء."
     },
     {
-      "title": "كيفية توصيل العُقد",
-      "body": "<b>القاعدة = متى (مشغّل) ← شرط (تحقق) ← إجراء (تنفيذ)</b>\n\nمثال: «عرض تلميح عند بدء الموجة 5»:\nتقدم الموجة ← تفرّع ← عرض نص يحدد تسلسل التنفيذ.\nعدد الموجات ← مقارنة أعداد صحيحة (= 5) ← شرط التفرع يمرر البيانات.\n\n<b>نوعا الأسلاك</b>\nأسلاك التنفيذ: تربط مخارج المشغل بمداخل التنفيذ.\nأسلاك البيانات: تمرر الأرقام والنصوص والكائنات دون تشغيل الإجراء وحدها.\nاسحب من المخارج اليمنى إلى المداخل اليسرى."
+      "title": "كيفية توصيل العقد",
+      "body": "<b>القاعدة = متى (محفّز) ← شرط (تحقق) ← إجراء (تنفيذ)</b>\n\nمثال: «عرض تلميح عند بدء الموجة 5».\nتقدّم موجة المستوى ← تفريع ← عرض نص يحدد ترتيب التنفيذ.\nرقم الموجة ← مقارنة أعداد صحيحة (= 5) ← شرط التفريع يزوّد البيانات.\n\n<b>نوعان من الأسلاك</b>\nتدفق التنفيذ: يصل مخارج المحفزات بمداخلها. بدونه لن تعمل الإجراءات.\nأسلاك البيانات: تنقل الأرقام والنصوص وكائنات النباتات وغيرها. توصيل البيانات وحدها لا يشغّل الإجراءات.\nاسحب من المخارج على اليمين إلى المداخل على اليسار."
     },
     {
       "title": "تطبيق عملي: الشمس المؤقتة",
-      "body": "<b>الهدف: بعد بدء المرحلة، اكسب 25 شمساً كل 5 ثوانٍ.</b>\n\nالطريقة 1: صفحة الأحداث ← إضافة قالب قاعدة ← «كسب شمس كل 5ث».\n\nالطريقة 2: الإعداد اليدوي:\n1. انقر يميناً لإضافة «بدء اللعب رسمياً» و«مفتاح مؤقت» و«إضافة شمس».\n2. وصّل مشغّل بدء اللعب بمشغّل المؤقت.\n3. وصّل حدث المؤقت الدوري بمشغّل إضافة شمس.\n4. اضبط فاصل المؤقت على 5، ومقدار الشمس على 25.\n5. اضغط «التحقق من التوصيلات» ثم احفظ واختبر."
+      "body": "<b>الهدف: بعد بدء المستوى، احصل على 25 شمساً كل 5 ثوانٍ.</b>\n\nالطريقة 1: صفحة الأحداث ← إضافة قالب قاعدة ← «كسب شمس كل 5 ثوانٍ». سيضع القالب عقداً موصلة جاهزة تلقائياً.\n\nالطريقة 2: الإعداد اليدوي.\n1. انقر بالزر الأيمن لإضافة «بدء المستوى رسمياً» و«مفتاح المؤقت» و«إضافة شمس».\n2. صل «محفّز» بدء المستوى بـ «محفّز» مفتاح المؤقت.\n3. صل «حدث دوري» في مفتاح المؤقت بـ «محفّز» إضافة شمس.\n4. حدد مفتاح المؤقت، واضغط «إدخال قيمة المدخل»، واضبط الفاصل على 5.\n5. حدد إضافة شمس، واضبط كمية الشمس على 25.\n6. اضغط «التحقق من التوصيلات»، وتأكد من خلوها من الأخطاء، ثم احفظ وجرّب."
     },
     {
-      "title": "كيفية استخدام شريط الأدوات",
-      "body": "<b>الشريط العلوي يحتوي أدوات قواعد الأحداث.</b>\nيساعدك في بناء القواعد وتعديلها وفحصها.\n\n<b>الإجراءات الشائعة:</b>\nإضافة قالب قاعدة: يدرج قواعد جاهزة التوصيل.\nوصف العقدة: يعرض وظيفة العقدة ومنافذها وأمثلتها.\nإدخال قيمة: لإدخال قيم المدخلات غير الموصلة مباشرة.\nالتحقق من التوصيلات: يفحص العقد المفقودة وتضارب الأنواع والحلقات اللانهائية.\nتراجع / إعادة: للتراجع أو إعادة التعديلات."
+      "title": "استخدام شريط الأدوات",
+      "body": "<b>يحتوي الشريط العلوي على أدوات قواعد الأحداث.</b>\nيساعدك على بناء القواعد وتعديلها وفحصها، ولا يضيف تأثيرات للمستوى بمفرده.\n\n<b>الإجراءات الشائعة:</b>\nإضافة قالب قاعدة: يدرج مقاطع قواعد موصلة مسبقاً في لوحة العمل.\nوصف العقدة: حدد عقدة لعرض وظيفتها ومواصفات منافذها وأمثلة عليها.\nإدخال قيمة المدخل: أدخل قيم المداخل غير الموصلة مباشرة (ثواني التأخير، كمية الشمس، إلخ).\nالتحقق من التوصيلات: يفحص العقد المفقودة، وتعارض الأنواع، والحلقات اللانهائية.\nتراجع / إعادة: التراجع عن الأخطاء أو إعادة تطبيق التعديلات."
     },
     {
-      "title": "الحفظ والاختبار والتنقيح",
-      "body": "<b>ثلاثة أنواع للحفظ:</b>\n«حفظ التغييرات» بالصفحة: يحفظ تعديلات تلك الصفحة فقط.\n«حفظ مسودة العقد»: ينسخ مخطط الأحداث احتياطياً.\n«حفظ وتوليد المرحلة» بالأسفل: يصدر المرحلة كاملة مع المخطط.\n\n<b>قائمة الفحص:</b>\nهل تعمل البطاقات والزراعة والموجات؟ هل تتفعل شروط الفوز/الخسارة والأحداث في وقتها؟ اخرج وأعد الدخول مرة للتأكد من تصفير العدادات."
+      "title": "الحفظ والاختبار وتصحيح الأخطاء",
+      "body": "<b>ثلاثة أنواع للحفظ:</b>\n«حفظ التغييرات» في الصفحة: يثبّت التعديلات المحلية لتلك الصفحة (البطاقات، الظهور، إلخ).\n«حفظ مسودة العقد»: يحفظ نسخة احتياطية لمخطط الأحداث لاستعادتها عند التعديل.\n«حفظ وإنشاء المستوى» في الأسفل: يصدّر المستوى كاملاً مع مخطط الأحداث وجميع إعدادات الصفحات.\n\n<b>قائمة التحقق للاختبار:</b>\nهل يمكنك اختيار البطاقات والزراعة ومواجهة الزومبي؟ هل تتقدم الموجات؟ هل تعمل محفزات الفوز والخسارة؟ هل تنطلق الأحداث في وقتها؟ هل تتكرر المكافآت الفردية؟ إذا ماتت النباتات المستهدفة المؤجلة، هل يتعامل المنطق معها بسلاسة؟ اخرج وأعد الدخول مرة للتأكد من تصفير العدادات."
     },
     {
       "title": "الجديد في هذا التحديث",
-      "body": "<b>إمكانات جديدة:</b>\n\n1. إدراج القوالب مباشرة لتوفير الوقت.\n2. استخدام عُقد المراحل لتنظيم تدفق القتال والمكافآت وعقدة «التنفيذ مرة واحدة».\n3. تسمية الأهداف في المرج (مثل «Boss») للإشارة إليها لاحقاً.\n4. عُقد اختيار المكافآت المخصصة لقوائم من 3 خيارات.\n5. التراجع/الإعادة ووصف العُقد وفحص التوصيلات لتنقيح أسهل."
+      "body": "<b>إمكانيات جديدة:</b>\n\n1. إدراج قوالب مباشرة («تلميح الموجة 5»، «شمس مؤقتة كل 5 ثوانٍ»، «اختر 1 من 3 مكافآت») لتجنب تكرار توصيل العقد.\n2. استخدم عقد المراحل لتنظيم تدفق القتال والمكافآت، واستخدم «تشغيل مرة واحدة» لمنع تكرار المكافآت.\n3. سمِّ الأهداف في الحديقة (مثل «الزعيم») للإشارة إليها لاحقاً؛ وراقب عمليات الدمج، أو نسب صحة الزعيم، أو تحقق من طبقات النباتات.\n4. استخدم عقد اختيار المكافآت المخصصة لقوائم الاختيار الثلاثية لتفادي أخطاء التوصيل.\n5. التراجع/الإعادة، وإدخال قيم المداخل، ووصف العقد، وفحص التوصيلات تسهل تصحيح الأخطاء كثيراً."
     },
     {
       "title": "النصوص والقوائم والكائنات",
-      "body": "تشمل متغيرات المرحلة الآن «+ نص» و«+ قائمة» حتى 512 عنصراً (8 بالصفحة، مفهرسة من 0) للأعداد والمنطقيات والنصوص وأنواع النباتات والزومبي والكائنات.\nاستخدم عُقد الإضافة والإدراج والاستبدال والجلب والبحث المطابقة.\nربط الكائنات يمنح كيانات المرج أسماءً قابلة للاستعلام، وإذا مات الكائن تصبح الاستدعاءات التالية غير صالحة."
+      "body": "تتضمن متغيرات المستوى الآن «+ نص» و«+ قائمة». تدعم النصوص القراءة والكتابة والتحويل. وتدعم القوائم تعديل القيم الابتدائية للأعداد الصحيحة والعشرية والقيم المنطقية والنصوص وأنواع النباتات وأنواع الزومبي والكائنات. بحد أقصى 512 عنصراً لكل قائمة (8 لكل صفحة، الفهرسة تبدأ من 0).\n\nاستخدم عقد القوائم المناسبة للإلحاق، والإدراج، والاستبدال، والجلب، والبحث. يعيد البحث أول فهرس وقيمة منطقية للوجود (-1 عند عدم العثور). الحذف يزيح العناصر لليسار، والنسخ ينشئ عناصر مستقلة.\n\nربط الكائنات يمنح عناصر الحديقة أسماءً قابلة للاستعلام. تطابق النصوص الاسم المربوط؛ وتُكتسب الكائنات عند إنشاء العنصر. إذا مات العنصر المستهدف أو اقتُلع، تعيد الاستدعاءات اللاحقة هدفاً غير صالح."
     },
     {
       "title": "قيود قواعد القتال",
-      "body": "تشمل إعدادات الوضع «هزيمة دخول الزومبي للمنزل» (مفعّل افتراضياً)، وتعطيله يترك شروط الفوز/الخسارة للأحداث.\nالوضع المتقدم للبطاقات ← الإحصائيات الكاملة لتخصيص الصحة والضرر والفواصل.\nيدعم ظهور وحركة الزومبي أعمدة كسرية (مثل 2.5 بين العمودين 3 و4).\nعُقد انتظار الشرط والتكرار حتى الشرط تعيد التقييم كل 0.1ث افتراضياً ولا تجمد الإطارات."
+      "body": "تشمل إعدادات النمط الآن «الهزيمة بدخول الزومبي للمنزل» (مفعّل افتراضياً؛ وتحتفظ المستويات القديمة بالقواعد الافتراضية). يتيح تعطيله للأحداث التحكم بشروط الفوز والخسارة، مع بقاء شروط الهزيمة الأخرى (مثل حماية الهدف) نشطة.\\n\\nالوضع المتقدم للبطاقة ← الإحصائيات الكاملة: خصص الصحة والضرر والفترات الزمنية والعتاد وغيرها (يسري على المستوى الحالي فقط ويلزم حفظ المستوى).\\n\\nيدعم ظهور الزومبي وحركته الأعمدة الكسرية (مثلاً 2.5 بين العمودين 3 و4). وعند تركه فارغاً، يعود افتراضياً إلى مسارات بأعداد صحيحة.\\n\\nيعيد «شرط الانتظار» و«التكرار حتى الشرط» التقييم دورياً (الافتراضي 0.1 ثانية)؛ ولا تجمّد الحلقات الإطارات وتنتهي بسلاسة عند تغير المرحلة أو الخروج من المستوى."
     }
   ],
   "nodes": [
     {
       "type": "OnBoardStartNode",
-      "purpose": "ينفذ قواعد التهيئة عند جاهزية لوحة المرج.",
-      "usage": "وصّل مخرج المشغل بإجراءات التهيئة؛ النباتات المسبقة تكون موضوعة بالفعل.",
-      "example": "بدء اللوحة ← عرض نص لإظهار رسالة ترحيب.",
-      "warning": "يتفعل قبل بدء اللعب رسمياً؛ للتوقيت من القتال الفعلي استخدم On Game Start."
+      "purpose": "Executes initialization rules when the lawn board is ready.",
+      "usage": "Connect trigger output to initialization actions; pre-placed plants are already placed.",
+      "example": "Board Start → Display Text to show a welcome message.",
+      "warning": "Triggers before the game officially starts. To time from active combat, use 'On Game Start'."
     },
     {
       "type": "OnGameStartNode",
-      "purpose": "ينفذ القواعد بعد بدء اللعب رسمياً.",
-      "usage": "وصّل مخرج المشغل بالمؤقتات أو التلميحات أو المكافآت الأولية.",
-      "example": "بدء اللعب ← مؤقت دوري ← كسب شمس.",
-      "warning": "يتفعل أيضاً عند تخطي المقدمة، وأول حدث للمؤقت يقع بعد فاصل واحد."
+      "purpose": "Executes rules after the game officially starts.",
+      "usage": "Connect trigger output to timers, prompts, or initial rewards.",
+      "example": "Game Start → Periodic Timer → Gain Sun.",
+      "warning": "Also triggers when skipping the intro. The timer's first action occurs after one interval."
     },
     {
       "type": "WaveEventNode",
-      "purpose": "ينفذ القواعد كلما زادت الموجة مع توفير رقم الموجة الحالية.",
-      "usage": "وصّل المشغل بالإجراءات أو التفرعات وبيانات الموجة بمقارنة الأعداد.",
-      "example": "الموجة ← مقارنة (= 5) ← تفرع ← عرض نص.",
-      "warning": "يتفعل في كل موجة ولا يصفّي لموجة محددة تلقائياً."
+      "purpose": "Executes rules whenever the wave increases, providing the current wave number.",
+      "usage": "Connect trigger output to actions or branches, and wave data to Integer Compare.",
+      "example": "Wave → Value A of Integer Compare (Value B = 5); Equal → Branch Condition; True → Display Text.",
+      "warning": "Triggers on every wave; does not automatically filter for a specific wave."
     },
     {
       "type": "OnMouseClickNode",
-      "purpose": "يقرأ الخانة المنقورة والعنصر الممسوك وزر الفأرة (أيسر/أيمن).",
-      "usage": "مخرج التنفيذ يبدأ القواعد ومخرجا الصف/العمود لعُقد التوليد أو الاستعلام.",
-      "example": "نقر ← تفرع (هل نقر أيسر؟) ← عرض تلميح.",
-      "warning": "يتفعل بالزرين الأيسر والأيمن؛ الصفوف والأعمدة تبدأ من 0."
+      "purpose": "Reads clicked grid tile, held item, and mouse button (left/right).",
+      "usage": "Execution output starts rules; row/column outputs connect to spawn or query nodes.",
+      "example": "Click → Branch; 'Is Left Click' → Condition; True → Display Prompt.",
+      "warning": "Can trigger on both left and right clicks. Rows and columns are 0-indexed."
     },
     {
       "type": "OnKeyPressNode",
-      "purpose": "ينفذ القواعد عند الضغط على مفتاح محدد.",
-      "usage": "عيّن مفتاحاً في العقدة ثم وصّل مخرج المشغل.",
-      "example": "اختيار مفتاح ← عرض نص لتلميحات تفاعلية داخل المرحلة.",
-      "warning": "لن يتفعل دون تعيين مفتاح؛ تجنب تعارض اختصارات اللعبة."
+      "purpose": "Executes rules when a specified key is pressed.",
+      "usage": "Assign a key in the node, then connect the trigger output.",
+      "example": "Select Key → Display Text for in-level interactive prompts.",
+      "warning": "Will not trigger if no key is assigned. Avoid conflicting with existing game hotkeys."
     },
     {
       "type": "OnPlantCreateNode",
-      "purpose": "ينفذ القواعد عند زراعة نبتة مع تمرير كائنها.",
-      "usage": "مخرج المشغل يبدأ الإجراءات ومخرج النبتة لقراءة سماتها أو تعديلها.",
-      "example": "حدث ← كسب 25 شمس؛ وصفِّ النوع بتفكيك النبتة ومقارنة النوع.",
-      "warning": "لا يتفعل للنباتات الموضوعة مسبقاً عند بدء المرحلة."
+      "purpose": "Executes rules when a plant is planted, providing that plant.",
+      "usage": "Trigger output starts actions; plant output reads attributes or modifies that target.",
+      "example": "Event Trigger → Gain Sun (Amount = 25); filter types with Plant Split and Type Compare.",
+      "warning": "Does not trigger for pre-placed plants at the start of the level."
     },
     {
       "type": "OnPlantClickNode",
-      "purpose": "ينفذ القواعد عند نقر اللاعب على نبتة مع تمريرها.",
-      "usage": "مخرج المشغل يبدأ الإجراءات ومخرج النبتة لقراءة سماتها أو تعديلها.",
-      "example": "حدث ← كسب 25 شمس مع تصفية النوع.",
-      "warning": "يختلف عن نقر الفأرة على خانات المرج الفارغة."
+      "purpose": "Executes rules when the player clicks a plant, providing that plant.",
+      "usage": "Trigger output starts actions; plant output reads attributes or modifies that target.",
+      "example": "Event Trigger → Gain Sun (Amount = 25); filter types with Plant Split and Type Compare.",
+      "warning": "Different from mouse click events on empty lawn tiles."
     },
     {
       "type": "OnPlantDieNode",
-      "purpose": "ينفذ القواعد عند وصول صحة النبتة إلى الصفر.",
-      "usage": "مخرج المشغل يبدأ الإجراءات ومخرج النبتة لقراءة سماتها.",
-      "example": "حدث ← كسب 25 شمس مع تصفية النوع.",
-      "warning": "لا يشمل جميع أسباب الإزالة مثل الدمج أو الحفر بالمجرفة."
+      "purpose": "Executes rules when a plant's health reaches zero, providing that plant.",
+      "usage": "Trigger output starts actions; plant output reads attributes or modifies that target.",
+      "example": "Event Trigger → Gain Sun (Amount = 25); filter types with Plant Split and Type Compare.",
+      "warning": "Does not cover all removal causes like fusions or manual shoveling."
     },
     {
       "type": "OnPlantDeathCompleteNode",
-      "purpose": "ينفذ القواعد عند إتمام النبتة تسلسل موتها.",
-      "usage": "مخرج المشغل للإجراءات ومخرج النبتة للقراءة.",
-      "example": "حدث ← كسب 25 شمس مع تصفية النوع.",
-      "warning": "قد يُدمّر الكائن بعده بقليل؛ تحقق من وجوده بعد أي تأخير."
+      "purpose": "Executes rules when a plant finishes its death sequence, providing that plant.",
+      "usage": "Trigger output starts actions; plant output reads attributes or modifies that target.",
+      "example": "Event Trigger → Gain Sun (Amount = 25); filter types with Plant Split and Type Compare.",
+      "warning": "Object may be destroyed shortly after; verify existence after waiting. Death cause output is an integer."
     },
     {
       "type": "OnPlantMixedNode",
-      "purpose": "ينفذ القواعد عند اكتمال دمج نبتة مع تمرير الناتج.",
-      "usage": "مخرج المشغل للإجراءات ومخرج النبتة للقراءة أو التعديل.",
-      "example": "حدث ← كسب 25 شمس مع تصفية النوع.",
-      "warning": "يستمع لأحداث الدمج فقط ولا يتفعل بالزراعة العادية."
+      "purpose": "Executes rules when plant fusion completes, providing the resulting plant.",
+      "usage": "Trigger output starts actions; plant output reads attributes or modifies that target.",
+      "example": "Event Trigger → Gain Sun (Amount = 25); filter types with Plant Split and Type Compare.",
+      "warning": "Only listens to fusion events; regular planting will not trigger this."
     },
     {
       "type": "OnZombieSpawnNode",
-      "purpose": "ينفذ القواعد عند ظهور زومبي مع تمريره.",
-      "usage": "وصّل المشغل بالإجراءات وكائن الزومبي بتفكيك السمات.",
-      "example": "حدث ← عرض نص؛ تفكيك الزومبي ← مقارنة نوع ← تفرع.",
-      "warning": "يتفعل للظهور العادي والمنوّم أيضاً."
+      "purpose": "Executes rules when a zombie spawns, providing that zombie.",
+      "usage": "Trigger output connects to actions; zombie output connects to split attributes or target processing.",
+      "example": "Event → Display Text; Zombie Split → Type Compare → Branch to filter specific types.",
+      "warning": "Triggers for both normal spawns and hypnotized spawns; filter targets as needed."
     },
     {
       "type": "OnZombieDieNode",
-      "purpose": "ينفذ القواعد عند موت زومبي مع تمريره.",
-      "usage": "وصّل المشغل بالإجراءات وكائن الزومبي للمعالجة.",
-      "example": "حدث ← عرض نص أو تصفية نوع الزومبي.",
-      "warning": "قد يُدمّر الهدف بعده بقليل؛ لا تفترض بقاءه حياً بعد تأخير."
+      "purpose": "Executes rules when a zombie dies, providing that zombie.",
+      "usage": "Trigger output connects to actions; zombie output connects to split attributes or target processing.",
+      "example": "Event → Display Text; Zombie Split → Type Compare → Branch to filter specific types.",
+      "warning": "Target may be destroyed shortly after; actions after a delay should not assume target is alive."
     },
     {
       "type": "OnWaveClearedNode",
-      "purpose": "ينفذ القواعد مرة واحدة عند القضاء على كل أعداء موجة عادية.",
-      "usage": "يُمرّر رقم الموجة الممسوحة لمنح المكافآت أو تبديل المراحل.",
-      "example": "تصفية أعداء الموجة 1 أثناء الموجة 2 تعيد 1.",
-      "warning": "مرة واحدة كحد أقصى لكل موجة؛ يعتمد على الظهور العادي."
+      "purpose": "Executes rules once when all enemies from a normal wave are cleared.",
+      "usage": "Recorded per wave; trigger output grants rewards or switches stages; wave output gives the cleared wave.",
+      "example": "Clearing Wave 1 enemies during Wave 2 still outputs Wave 1; Wave 2 enemies don't need to be cleared together.",
+      "warning": "Spawned/summoned enemies belong to current wave; death/exit/hypnosis unblocks. Max once per wave. Depends on normal spawn completion; special spawn modes might not trigger; final victory may end combat first."
     },
     {
       "type": "OnZombieHealthBelowNode",
-      "purpose": "يتفعل عند بلوغ الصحة الأساسية لزومبي محدد عتبة معينة.",
-      "usage": "وصّل كائن الزعيم واضبط نسبة الصحة (0.5 = نصف الصحة).",
-      "example": "إنشاء زعيم ← ربط زومبي ← حدث انخفاض الصحة ← تغيير المرحلة.",
-      "warning": "لا يحسب الدرع؛ يتفعل مرة واحدة لنفس الهدف."
+      "purpose": "Triggers when specified zombie's base HP reaches a threshold.",
+      "usage": "Zombie input connects to boss object; HP ratio 0.5 represents half health.",
+      "example": "Create Boss → Bind Zombie; Get Bound Zombie → HP Below Threshold Event → Change Stage.",
+      "warning": "Does not count armor. Monitoring the same target only triggers once; switching targets resets check; dead targets do not trigger."
     },
     {
       "type": "OnStageEnterNode",
-      "purpose": "ينفذ القواعد عند دخول مرحلة لعب مسماة.",
-      "usage": "أدخل اسم المرحلة مطابقاً للاسم في تغيير المرحلة.",
-      "example": "تغيير إلى Reward؛ دخول Reward ← عرض اختيار المكافأة.",
-      "warning": "المرحلة الأولية فارغة ولا يتكرر التفعيل لنفس المرحلة متتالياً."
+      "purpose": "Executes rules when entering a specified gameplay stage.",
+      "usage": "Enter stage name in node, matching the name used in Change Stage.",
+      "example": "Change Stage to 'Reward'; Enter Stage 'Reward' → Show Reward Selection.",
+      "warning": "Initial stage is empty; consecutively switching to the same stage will not trigger repeatedly; names must match exactly."
     },
     {
       "type": "ChangeStageNode",
-      "purpose": "يحوّل مخطط أحداث المرحلة إلى مرحلة لعب مسماة.",
-      "usage": "وصّل المشغل وأدخل اسم المرحلة.",
-      "example": "نصف صحة الزعيم ← تغيير المرحلة إلى Phase 2.",
-      "warning": "يلغي الانتظارات والمؤقتات من المرحلة السابقة."
+      "purpose": "Switches current level event graph to specified gameplay stage.",
+      "usage": "Connect trigger input and enter stage name; completion output continues follow-up actions.",
+      "example": "Boss Half HP → Change Stage, name 'Phase 2'.",
+      "warning": "Cancels waits and timers from the previous stage; stage name does not automatically change zombie spawns or pause the game."
     },
     {
       "type": "GetStageNode",
-      "purpose": "يقرأ اسم مرحلة اللعب الحالية.",
-      "usage": "وصّل مخرج النص بمدخل عرض النص.",
-      "example": "جلب المرحلة الحالية ← عرض النص.",
-      "warning": "عقدة استعلام بلا مشغل ولا تغير المرحلة."
+      "purpose": "Reads current gameplay stage name.",
+      "usage": "Connect text output to text inputs requiring stage name.",
+      "example": "Get Current Stage → Text input of Display Text; trigger with key press.",
+      "warning": "This is a query node without execution trigger; will not switch stages by itself."
     },
     {
       "type": "DoOnceNode",
-      "purpose": "يضمن تنفيذ الإجراء أو المكافأة في أول إشارة فقط.",
-      "usage": "وصّل المخرج الأول بالإجراء، وفعّل مع Reset=true لإعادة التمكين.",
-      "example": "حدث متكرر ← نفّذ مرة واحدة ← كسب شمس.",
-      "warning": "الاستدعاء مع Reset=true يصفر الحالة فقط دون تنفيذ الإجراء."
+      "purpose": "Ensures an action or reward executes only the first time a signal is received.",
+      "usage": "First trigger output connects to one-time action; trigger again with Reset=true to re-enable.",
+      "example": "Repeated Event → Do Once → Gain Sun.",
+      "warning": "Calling with Reset=true only resets state without executing action; must be triggered again afterward."
     },
     {
       "type": "BindPlantNode",
-      "purpose": "يمنح اسماً مخصصاً لنبتة في المرج لسهولة الوصول إليها.",
-      "usage": "مرر كائن النبتة والاسم والمشغل.",
-      "example": "نجاح الإنشاء ← ربط النبتة باسم Target.",
-      "warning": "تكرار الاسم يستبدل الهدف السابق؛ صالح للمباراة الحالية فقط."
+      "purpose": "Assigns a custom name to a plant on the lawn for easy lookup elsewhere.",
+      "usage": "Input plant object, enter name, and connect trigger signal.",
+      "example": "Create Plant Success → Bind Plant, name 'Target'; connect object output to Bind Plant.",
+      "warning": "Binding same name replaces previous target; valid only within current match's event graph."
     },
     {
       "type": "GetBoundPlantNode",
-      "purpose": "يجلب نبتة مربوطة مسبقاً بالاسم.",
-      "usage": "أدخل الاسم الدقيق واستخدم مخرجي Object وExists.",
-      "example": "Exists ← تفرع ← العمل على Object.",
-      "warning": "يعيد null إذا فُقدت أو دُمرت؛ افحص Exists دائماً."
+      "purpose": "Finds previously bound plant by name.",
+      "usage": "Enter exact name used in Bind Plant; use Object and Exists outputs.",
+      "example": "Get Bound Plant 'Exists' → Branch Condition; True branch operates on Object output.",
+      "warning": "Returns null if not found or destroyed; always check 'Exists' first."
     },
     {
       "type": "BindZombieNode",
-      "purpose": "يمنح اسماً مخصصاً لزومبي في المرج لسهولة الوصول إليه.",
-      "usage": "مرر كائن الزومبي والاسم والمشغل.",
-      "example": "إنشاء زومبي ← ربط الزومبي باسم Boss.",
-      "warning": "تكرار الاسم يستبدل الهدف السابق؛ صالح للمباراة الحالية فقط."
+      "purpose": "Assigns a custom name to a zombie on the lawn for easy lookup elsewhere.",
+      "usage": "Input zombie object, enter name, and connect trigger signal.",
+      "example": "Create Zombie Success → Bind Zombie, name 'Boss'; connect object output to Bind Zombie.",
+      "warning": "Binding same name replaces previous target; valid only within current match's event graph."
     },
     {
       "type": "GetBoundZombieNode",
-      "purpose": "يجلب زومبي مربوطاً مسبقاً بالاسم.",
-      "usage": "أدخل الاسم الدقيق واستخدم مخرجي Object وExists.",
-      "example": "Exists ← تفرع ← العمل على Object.",
-      "warning": "يعيد null إذا فُقد أو مات؛ افحص Exists دائماً."
+      "purpose": "Finds previously bound zombie by name.",
+      "usage": "Enter exact name used in Bind Zombie; use Object and Exists outputs.",
+      "example": "Get Bound Zombie 'Exists' → Branch Condition; True branch operates on Object output.",
+      "warning": "Returns null if not found or destroyed; always check 'Exists' first."
     },
     {
       "type": "SetPlantNode",
-      "purpose": "يزرع نبتة في خانة شبكة محددة.",
-      "usage": "حدد النوع والصف والعمود والمشغل.",
-      "example": "بدء اللعب ← إنشاء قاذف بازلاء في (0, 0).",
-      "warning": "يحترم القواعد (الماء/السطح/الحامل/الإشغال)؛ الفهرسة من 0."
+      "purpose": "Spawns a plant on a specified grid tile.",
+      "usage": "Provide plant type, row, and column; connect trigger; Success output connects to follow-up actions.",
+      "example": "Game Start → Set Plant: Row 0, Col 0, Peashooter; Failure output connects to Display Text.",
+      "warning": "Non-forced by default; water, roof, carrier, or existing plants may cause failure; rows and cols are 0-indexed."
     },
     {
       "type": "CreateZombieNode",
-      "purpose": "يولّد نوع زومبي محدداً في موقع معين.",
-      "usage": "حدد الصف والعمود والنوع والتنويم ثم شغّل.",
-      "example": "ضغط مفتاح ← إنشاء زومبي ← ربط زومبي.",
-      "warning": "يتطلب إشارة تنفيذ ولا يعمل بالبيانات فقط."
+      "purpose": "Spawns a specified zombie type at a given location.",
+      "usage": "Set row, col, zombie type, and hypnotized; use spawned zombie object after triggering.",
+      "example": "Key Press → Create Zombie; Success output passes object to Bind Zombie.",
+      "warning": "Data outputs do not spawn entities on their own; must execute the trigger; verify spawn position."
     },
     {
       "type": "MovePlantNode",
-      "purpose": "ينقل نبتة موجودة إلى خانة أخرى.",
-      "usage": "وصّل كائن النبتة والإحداثيات المستهدفة والمشغل.",
-      "example": "إنشاء نبتة ← نقل النبتة لخانة أخرى.",
-      "warning": "يتطلب كائن نبتة وليس نوعاً؛ عالج فرع الفشل."
+      "purpose": "Moves an existing plant to a specified grid tile.",
+      "usage": "Connect lawn plant object and target coordinates, then connect trigger.",
+      "example": "Create Plant → Move Plant to shift target column to another tile.",
+      "warning": "Plant Type cannot substitute for Object; out-of-bounds, occupied, or invalid targets may fail; handle failure branch."
     },
     {
       "type": "MoveZombieNode",
-      "purpose": "ينقل زومبي موجوداً إلى خانة أخرى.",
-      "usage": "وصّل كائن الزومبي والإحداثيات والمشغل.",
-      "example": "إنشاء زومبي ← نقل الزومبي لخانة أخرى.",
-      "warning": "يتطلب كائن زومبي وليس نوعاً؛ عالج فرع الفشل."
+      "purpose": "Moves an existing zombie to a specified grid tile.",
+      "usage": "Connect lawn zombie object and target coordinates, then connect trigger.",
+      "example": "Create Zombie → Move Zombie to shift target column to another tile.",
+      "warning": "Zombie Type cannot substitute for Object; out-of-bounds, occupied, or invalid targets may fail; handle failure branch."
     },
     {
       "type": "CreatePlantCardNode",
-      "purpose": "يولّد بطاقة نبتة قابلة للالتقاط على المرج.",
-      "usage": "حدد نوع النبتة والإحداثيات والمشغل.",
-      "example": "موت زومبي ← إسقاط بطاقة نبتة.",
-      "warning": "يضعها على المرج لا في شريط البذور."
+      "purpose": "Spawns a collectible plant card on the lawn.",
+      "usage": "Specify plant type and spawn coordinates, then connect trigger.",
+      "example": "Zombie Dies → Create Plant Card, select dropped plant type.",
+      "warning": "Spawns card on lawn, does not add directly to seed bank; use 'Add Plant Card' for seed bank."
     },
     {
       "type": "AddPlantCardNode",
-      "purpose": "يضيف بطاقة نبتة إلى شريط البذور.",
-      "usage": "اختر نوع النبتة ويمكن تخصيص التكلفة والتبريد.",
-      "example": "اختيار مكافأة ← إضافة بطاقة قاذف البازلاء.",
-      "warning": "قد يفشل إذا امتلأ شريط البذور."
+      "purpose": "Adds a plant card to player's seed bank.",
+      "usage": "Choose plant type; toggle default data off to customize cost and cooldown.",
+      "example": "Reward Clicked → Add Plant Card, select Peashooter.",
+      "warning": "May fail if seed bank is full; Planted trigger output tracks the plant placed from this card."
     },
     {
       "type": "DeleteCardByTypeNode",
-      "purpose": "يزيل بطاقات نوع محدد من شريط البذور.",
-      "usage": "وصّل المشغل ونوع النبتة.",
-      "example": "دخول مرحلة ← حذف بطاقة ثم إضافة بطاقات جديدة.",
-      "warning": "لا يزيل النباتات المزروعة على المرج."
+      "purpose": "Removes plant cards of a specified type from seed bank.",
+      "usage": "Connect trigger and provide plant type.",
+      "example": "Enter Stage → Remove Plant Card from seed bank, then add new cards.",
+      "warning": "Only removes cards from seed bank; does not remove plants already planted on lawn."
     },
     {
       "type": "HealPlantNode",
-      "purpose": "يستعيد صحة نبتة محددة.",
-      "usage": "وصّل كائن النبتة ومقدار الشفاء والمشغل.",
-      "example": "حدث نبتة ← شفاء بمقدار محدد.",
-      "warning": "تحقق من صلاحية الهدف؛ لا يرفع أقصى صحة."
+      "purpose": "Restores health to specified plant.",
+      "usage": "Connect plant object, enter heal amount, and connect trigger.",
+      "example": "Plant Event Output → Object; Trigger Event → Heal Plant, enter desired amount.",
+      "warning": "Verify target validity; healing and shields do not modify maximum health."
     },
     {
       "type": "DamagePlantNode",
-      "purpose": "يلحق ضرراً بنبتة محددة.",
-      "usage": "وصّل كائن النبتة ومقدار الضرر والمشغل.",
-      "example": "حدث نبتة ← إلحاق ضرر.",
-      "warning": "تحقق من صلاحية الهدف؛ لا يتجاوز المناعة افتراضياً."
+      "purpose": "Inflicts damage on specified plant.",
+      "usage": "Connect plant object, enter damage amount, and connect trigger.",
+      "example": "Plant Event Output → Object; Trigger Event → Damage Plant, enter desired amount.",
+      "warning": "Verify target validity; does not bypass invulnerability unless specified."
     },
     {
       "type": "DamageZombieNode",
-      "purpose": "يلحق ضرراً بزومبي محدد.",
-      "usage": "وصّل كائن الزومبي ومقدار الضرر والمشغل.",
-      "example": "حدث زومبي ← إلحاق ضرر.",
-      "warning": "يخضع لقواعد دروع الزومبي."
+      "purpose": "Inflicts damage on specified zombie.",
+      "usage": "Connect zombie object, enter damage amount, and connect trigger.",
+      "example": "Zombie Event Output → Object; Trigger Event → Damage Zombie, enter desired amount.",
+      "warning": "Verify target validity; damage respects zombie armor rules."
     },
     {
       "type": "GivePlantShieldNode",
-      "purpose": "يمنح درعاً واقياً لنبتة محددة.",
-      "usage": "وصّل كائن النبتة وقيمة الدرع والمشغل.",
-      "example": "حدث نبتة ← منح درع.",
-      "warning": "الدرع يمتص الضرر قبل صحة النبتة."
+      "purpose": "Adds a protective shield to specified plant.",
+      "usage": "Connect plant object, enter shield amount, and connect trigger.",
+      "example": "Plant Event Output → Object; Trigger Event → Give Shield, enter desired amount.",
+      "warning": "Verify target validity; shields absorb damage before plant health."
     },
     {
       "type": "DiePlantNode",
-      "purpose": "يزيل نبتة محددة مباشرة وينفذ إجراءات الموت.",
-      "usage": "وصّل كائن النبتة والمشغل.",
-      "example": "نقر نبتة ← شرط ← قتل النبتة.",
-      "warning": "قد يتجاوز أحداث خفض الصحة."
+      "purpose": "Directly removes specified plant and executes death handling.",
+      "usage": "Connect plant object and trigger signal.",
+      "example": "Click Plant → Condition Branch → Kill Plant, passing clicked plant object.",
+      "warning": "Unlike dealing damage, may bypass HP reduction events; avoid connecting to all planting events."
     },
     {
       "type": "SetZombieMindControlledNode",
-      "purpose": "ينوّم زومبي محدداً ليقاتل بصف اللاعب.",
-      "usage": "وصّل كائن الزومبي والمشغل.",
-      "example": "ظهور زومبي ← تنويم الزومبي.",
-      "warning": "يتطلب كائن زومبي وليس نوعاً."
+      "purpose": "Hypnotizes specified zombie to fight for the player.",
+      "usage": "Connect zombie object and trigger signal.",
+      "example": "Zombie Spawned → Set Zombie Mind Controlled, passing spawned zombie object.",
+      "warning": "Requires a specific zombie object, not a zombie type; ensure target is valid."
     },
     {
       "type": "ModifyPlantAttackNode",
-      "purpose": "يعدّل معامل زيادة هجوم نبتة محددة.",
-      "usage": "وصّل النبتة والمشغل واضبط المعامل العشري.",
-      "example": "إنشاء نبتة ← تعديل الهجوم.",
-      "warning": "معامل زيادة (افتراضي 1.0) لا قيمة ثابتة، ولا يتضاعف بالتكرار."
+      "purpose": "Modifies attack bonus multiplier of specified plant.",
+      "usage": "Connect plant object and trigger; set desired multiplier in float input.",
+      "example": "Create Plant Success → Modify Plant Attack; pass object and observe values.",
+      "warning": "Input is a bonus multiplier (default 1.0), not a flat stat override; setting repeatedly does not compound."
     },
     {
       "type": "ModifyPlantHealthNode",
-      "purpose": "يعدّل معامل زيادة صحة نبتة محددة.",
-      "usage": "وصّل النبتة والمشغل واضبط المعامل العشري.",
-      "example": "إنشاء نبتة ← تعديل الصحة.",
-      "warning": "معامل زيادة (افتراضي 1.0) لا قيمة ثابتة، ولا يتضاعف بالتكرار."
+      "purpose": "Modifies health bonus multiplier of specified plant.",
+      "usage": "Connect plant object and trigger; set desired multiplier in float input.",
+      "example": "Create Plant Success → Modify Plant Health; pass object and observe values.",
+      "warning": "Input is a bonus multiplier (default 1.0), not a flat stat override; setting repeatedly does not compound."
     },
     {
       "type": "ModifyZombieHealthNode",
-      "purpose": "يعدّل معامل صحة زومبي محدد.",
-      "usage": "وصّل الزومبي والمشغل واضبط المعامل.",
-      "example": "إنشاء زومبي ← تعديل صحة الزومبي.",
-      "warning": "معامل (افتراضي 1.0) لا قيمة ثابتة، ولا يتضاعف بالتكرار."
+      "purpose": "Modifies health multiplier of specified zombie.",
+      "usage": "Connect zombie object and trigger; set desired multiplier in float input.",
+      "example": "Create Zombie Success → Modify Zombie Health; pass object and observe values.",
+      "warning": "Input is a multiplier (default 1.0), not a flat stat override; setting repeatedly does not compound."
     },
     {
       "type": "PlantSplitNode",
-      "purpose": "يقرأ الصف والعمود والنوع من نبتة محددة.",
-      "usage": "أدخل كائن النبتة ووصّل المخارج بعقد المقارنة.",
-      "example": "حدث نبتة ← تفكيك النبتة ← مقارنة النوع ← تفرع.",
-      "warning": "لا يشغّل إجراءات وحده."
+      "purpose": "Reads row, column, and plant type from a specific plant.",
+      "usage": "Input plant object; connect coordinate or type outputs to query/compare nodes.",
+      "example": "Plant Event → Plant Split → Plant Type Compare → Condition Branch.",
+      "warning": "Does not trigger actions on its own; if object is null, default coordinates should not be treated as actual position."
     },
     {
       "type": "ZombieSplitNode",
-      "purpose": "يقرأ الصف والعمود والنوع من زومبي محدد.",
-      "usage": "أدخل كائن الزومبي ووصّل المخارج بعقد المقارنة.",
-      "example": "حدث زومبي ← تفكيك الزومبي ← مقارنة النوع ← تفرع.",
-      "warning": "لا يشغّل إجراءات وحده."
+      "purpose": "Reads row, column, and zombie type from a specific zombie.",
+      "usage": "Input zombie object; connect coordinate or type outputs to query/compare nodes.",
+      "example": "Zombie Event → Zombie Split → Zombie Type Compare → Condition Branch.",
+      "warning": "Does not trigger actions on its own; if object is null, default coordinates should not be treated as actual position."
     },
     {
       "type": "GetPlantsInCellNode",
-      "purpose": "يجلب كل النباتات المسجلة في خانة محددة.",
-      "usage": "أدخل الصف والعمود ووصّل القائمة بتكرار لكل نبتة.",
-      "example": "موضع الفأرة ← جلب نباتات الخانة ← تكرار.",
-      "warning": "يشمل جميع الطبقات (زنبق، أصيص، طائر، قوقعة)."
+      "purpose": "Retrieves all registered plants in a specified grid tile.",
+      "usage": "Enter row and col; connect list output to For Each Plant.",
+      "example": "Mouse Row/Col → Get Plants in Cell → For Each Plant; Mouse Click triggers loop.",
+      "warning": "Includes all layers (Lily Pad, Flower Pot, Flying, Shell), not just main plant."
     },
     {
       "type": "GetPlantsOnLayerNode",
-      "purpose": "يستعلم عن النباتات في طبقة محددة من الخانة.",
-      "usage": "أدخل الصف والعمود واختر الطبقة (رئيسية/أصيص/زنبق/يقطين/طائر).",
-      "example": "موضع الفأرة ← جلب طبقة رئيسية ← تكرار.",
-      "warning": "طبقة الموضع ليست فئة القتال؛ يعيد قائمة فارغة خارج الحدود."
+      "purpose": "Queries plants on a specific layer in a grid tile.",
+      "usage": "Enter row and col; choose layer: Main, Flower Pot, Lily Pad, Pumpkin, or Flying.",
+      "example": "Mouse Row/Col → Get Plants on Layer (Main) → For Each Plant.",
+      "warning": "Position layer is not combat class; returns empty list if out of bounds or empty."
     },
     {
       "type": "GetAllPlantsNode",
-      "purpose": "يجلب قائمة بجميع النباتات المسجلة على المرج.",
-      "usage": "وصّل القائمة بتكرار لكل نبتة.",
-      "example": "بدء المرحلة ← تكرار لكل نبتة.",
-      "warning": "توصيل القائمة وحده لا ينفذ الحلقة."
+      "purpose": "Retrieves list of all registered plants on the lawn.",
+      "usage": "Connect list output to For Each Plant; start loop from another event.",
+      "example": "Level Start → For Each Plant; connect list from GetAllPlants.",
+      "warning": "Connecting list alone does not execute loop; targets may die during subsequent actions."
     },
     {
       "type": "GetNearestZombieNode",
-      "purpose": "يجد أقرب زومبي لإحداثيات محددة.",
-      "usage": "مرر الإحداثيات واستخدم مخرج الكائن.",
-      "example": "ضغط مفتاح ← إلحاق ضرر بأقرب زومبي.",
-      "warning": "يعيد null إذا خلا المرج؛ الاستعلام لا يضر وحده."
+      "purpose": "Finds zombie closest to specified coordinates.",
+      "usage": "Provide coordinates; connect object output to damage, hypnotize, or split nodes.",
+      "example": "Key Press → Damage Zombie; connect nearest zombie output to target.",
+      "warning": "Returns null if no valid targets on lawn; query itself does not inflict damage."
     },
     {
       "type": "GetEventPositionNode",
-      "purpose": "يقرأ أحدث موضع فأرة أو كيان مسجل في سلسلة التنفيذ.",
-      "usage": "فعّل الاحتفاظ بالبيانات وافحص Has Position قبل القراءة.",
-      "example": "نقر ← انتظار 1ث ← زراعة في نفس الخانة.",
-      "warning": "تبقى الإحداثيات حتى بعد موت الكيان؛ يعيد (0,0) إن لم يُسجل موضع."
+      "purpose": "Reads most recent mouse or entity position recorded in execution chain.",
+      "usage": "Enable retain trigger data; check Has Position before using row/column outputs. Coordinates persist after delays.",
+      "example": "Click Lawn → Wait 1s → Spawn Plant at original clicked tile using row/column outputs.",
+      "warning": "Coordinates remain readable after entity dies, but entity may no longer exist; returns false and (0,0) if no position recorded."
     },
     {
       "type": "ForEachPlantNode",
-      "purpose": "يعالج كل نبتة في قائمة بالتتابع.",
-      "usage": "وصّل القائمة والمشغل وجسم الحلقة.",
-      "example": "جلب كل النباتات ← تكرار لكل نبتة.",
-      "warning": "ينفذ تزامنياً في نفس الإطار ولا ينتظر عُقد الانتظار."
+      "purpose": "Processes each plant in a list sequentially.",
+      "usage": "Connect list to input and event to trigger; loop body connects to actions using current item.",
+      "example": "Get All Plants → For Each Plant; loop body performs action on each plant.",
+      "warning": "Executes synchronously in the same frame; does not wait for Wait nodes inside loop body."
     },
     {
       "type": "ForEachPlantTypeNode",
-      "purpose": "يعالج كل نوع نبتة في قائمة بالتتابع.",
-      "usage": "وصّل القائمة والمشغل وجسم الحلقة.",
-      "example": "قائمة أنواع ← تكرار لكل نوع.",
-      "warning": "ينفذ تزامنياً في نفس الإطار."
+      "purpose": "Processes each plant type in a list sequentially.",
+      "usage": "Connect list to input and event to trigger; loop body connects to actions using current item.",
+      "example": "Get Plant Type List → For Each Plant Type; loop body performs action for each type.",
+      "warning": "Executes synchronously in the same frame; does not wait for Wait nodes inside loop body."
     },
     {
       "type": "PlantTypeValueNode",
-      "purpose": "يوفر نوع نبتة ثابت.",
-      "usage": "اختر النوع ووصّله بعقد الإنشاء أو المقارنة.",
-      "example": "نوع نبتة ← إنشاء نبتة.",
-      "warning": "قيمة نوع وليس كائناً حياً."
+      "purpose": "Provides a constant plant type.",
+      "usage": "Select plant type in node; connect output to spawn or type comparison nodes.",
+      "example": "Plant Type → Set Plant Type input; Game Start triggers spawn.",
+      "warning": "Type is not an active entity on lawn; does not require trigger signal."
     },
     {
       "type": "ZombieTypeValueNode",
-      "purpose": "يوفر نوع زومبي ثابت.",
-      "usage": "اختر النوع ووصّله بعقد التوليد أو المقارنة.",
-      "example": "نوع زومبي ← إنشاء زومبي.",
-      "warning": "قيمة نوع وليس كائناً حياً."
+      "purpose": "Provides a constant zombie type.",
+      "usage": "Select zombie type in node; connect output to spawn or type comparison nodes.",
+      "example": "Zombie Type → Create Zombie Type input; Game Start triggers spawn.",
+      "warning": "Type is not an active entity on lawn; does not require trigger signal."
     },
     {
       "type": "ComparePlantTypeNode",
-      "purpose": "يتحقق من تطابق نوعَي نبتتين.",
-      "usage": "وصّل النوعين والمخرج بشرط التفرع.",
-      "example": "نوع النبتة == نوع ثابت ← تفرع.",
-      "warning": "يخرج قيمة منطقية فقط ولا يشغل التفرع وحده."
+      "purpose": "Checks if two plant types are identical.",
+      "usage": "Connect two plant types to inputs; connect comparison result to branch condition.",
+      "example": "Plant Split Type vs Constant Plant Type; Event triggers branch.",
+      "warning": "Outputs a boolean value only; does not execute True branch on its own."
     },
     {
       "type": "CompareZombieTypeNode",
-      "purpose": "يتحقق من تطابق نوعَي زومبي.",
-      "usage": "وصّل النوعين والمخرج بشرط التفرع.",
-      "example": "نوع الزومبي == نوع ثابت ← تفرع.",
-      "warning": "يخرج قيمة منطقية فقط."
+      "purpose": "Checks if two zombie types are identical.",
+      "usage": "Connect two zombie types to inputs; connect comparison result to branch condition.",
+      "example": "Zombie Split Type vs Constant Zombie Type; Event triggers branch.",
+      "warning": "Outputs a boolean value only; does not execute True branch on its own."
     },
     {
       "type": "SinglePlantTypeListNode",
-      "purpose": "يغلف نوع نبتة واحداً داخل قائمة.",
-      "usage": "أدخل نوع النبتة للدمج أو السحب العشوائي.",
-      "example": "نوع نبتة ← قائمة مفردة ← دمج القوائم.",
-      "warning": "ينتج قائمة أنواع لا كائنات حية."
+      "purpose": "Wraps a single plant type into a list.",
+      "usage": "Connect plant type to input; use list output for merging, random selection, or iteration.",
+      "example": "Plant Type → Single Plant Type List → Merge Plant Type Lists.",
+      "warning": "Produces a list of plant types, not active plant entities on the lawn."
     },
     {
       "type": "MultiPlantTypeListNode",
-      "purpose": "يضبط عدة أنواع نباتات داخل عقدة واحدة.",
-      "usage": "عدّل القائمة ووصّلها بالسحب العشوائي أو التكرار.",
-      "example": "قائمة متعددة ← نوع عشوائي ← إضافة بطاقة.",
-      "warning": "إذا كانت فارغة فلن يعيد السحب العشوائي نوعاً صالحاً."
+      "purpose": "Configures multiple plant types within a single node.",
+      "usage": "Edit list within node; connect output to random selector or iteration loop.",
+      "example": "Multi Plant Type List → Get Random Plant Type → Add Plant Card.",
+      "warning": "If list is empty, subsequent random selection will not return a valid type."
     },
     {
       "type": "MergePlantTypeListsNode",
-      "purpose": "يدمج قائمتي أنواع نباتات في قائمة واحدة.",
-      "usage": "وصّل القائمتين لدمجهما.",
-      "example": "قائمتان ← دمج ← سحب عشوائي.",
-      "warning": "الدمج لا ينفذ إجراءات تلقائياً."
+      "purpose": "Combines two plant type lists into one.",
+      "usage": "Connect two lists to inputs; use merged result list or length output.",
+      "example": "Two Single Plant Type Lists → Merge → Get Random Plant Type.",
+      "warning": "Merging does not execute actions automatically; check for duplicate types if needed."
     },
     {
       "type": "PlantTypeListStorageNode",
-      "purpose": "يحفظ ويعدل قائمة أنواع نباتات أثناء المباراة.",
-      "usage": "اختر العملية (ضبط/إضافة/إزالة) والمشغل.",
-      "example": "ضبط قائمة المكافآت ثم إزالة المختار.",
-      "warning": "التعديلات أثناء التشغيل لا تغير قوائم المحرر الأصلية."
+      "purpose": "Saves and modifies a plant type list within the current match.",
+      "usage": "Send list to storage node; select action (Set, Add, Remove) and trigger.",
+      "example": "Set reward pool at start; remove chosen type after reward selection, then read remaining list.",
+      "warning": "Unlike primitive variables, runtime modifications do not write back to initial editor lists."
     },
     {
       "type": "GetRandomPlantTypeNode",
-      "purpose": "يسحب نوع نبتة عشوائياً من قائمة.",
-      "usage": "أدخل قائمة غير فارغة واستخدم المخرج.",
-      "example": "قائمة ← نوع عشوائي ← توليد بطاقة.",
-      "warning": "يعيد سحباً مختلفاً مع تعدد القراءات؛ تجنب القوائم الفارغة."
+      "purpose": "Draws a random plant type from an input list.",
+      "usage": "Provide non-empty type list; connect output to card or plant spawn type input.",
+      "example": "Multi Plant Type List → Get Random Plant Type → Create Plant Card; trigger spawn on event.",
+      "warning": "Draws randomly on read; multiple reads may return different types; avoid empty lists."
     },
     {
       "type": "RemovePlantTypeNode",
-      "purpose": "يزيل نوع نبتة محدداً من قائمة أنواع.",
-      "usage": "وصّل القائمة والنوع واستخدم قائمة الناتج.",
-      "example": "قائمة المكافآت - النوع المختار.",
-      "warning": "لا يزيل النباتات على المرج أو البطاقات."
+      "purpose": "Removes a specified plant type from a plant type list.",
+      "usage": "Connect source list and target type; use result list and success output.",
+      "example": "Reward Pool List + Selected Type → Remove Plant Type → Follow-up list processing.",
+      "warning": "Must use result list output; does not remove plants on lawn or cards in seed bank."
     },
     {
       "type": "ShowTextNode",
-      "purpose": "يعرض رسالة تنبيه على شاشة اللعب.",
-      "usage": "أدخل النص والمدة بالثواني والمشغل.",
-      "example": "الموجة 5 ← عرض نص «وصل الزعيم!».",
-      "warning": "توصيل النص وحده لا يعرضه."
+      "purpose": "Displays a prompt message on the game screen.",
+      "usage": "Enter text and duration (seconds); connect execution trigger.",
+      "example": "Wave 5 True Branch → Show Text: 'The Boss has arrived!'.",
+      "warning": "Connecting text alone does not display it; duration is specified in seconds."
     },
     {
       "type": "PlaySoundNode",
-      "purpose": "يشغّل مؤثراً صوتياً موجوداً في اللعبة.",
-      "usage": "أدخل معرّف صوت صالحاً والمشغل.",
-      "example": "نقر مكافأة ← تشغيل صوت.",
-      "warning": "المعرّفات تخص أصول اللعبة لا مسارات الملفات."
+      "purpose": "Plays an existing game sound effect.",
+      "usage": "Select or enter valid SFX ID; connect execution trigger.",
+      "example": "Reward Option Clicked → Play Sound.",
+      "warning": "Sound IDs correspond to game assets, not local file paths; invalid IDs produce no sound."
     },
     {
       "type": "PlayZombieAnimNode",
-      "purpose": "يغيّر حركة رسوم زومبي محدد.",
-      "usage": "وصّل الزومبي وأدخل اسم حالة الحركة.",
-      "example": "إنشاء زومبي ← تشغيل حركة walk.",
-      "warning": "مظهر بصري فقط ولا يلحق ضرراً."
+      "purpose": "Switches the animation of a specified zombie.",
+      "usage": "Connect zombie object; enter valid animation state name on that entity.",
+      "example": "Create Zombie Success → Play Zombie Animation: 'walk'.",
+      "warning": "Animation names must match entity assets; visual only, does not deal attack damage."
     },
     {
       "type": "GetSunNode",
-      "purpose": "يمنح اللاعب مقداراً محدداً من الشمس.",
-      "usage": "أدخل عدداً صحيحاً والمشغل.",
-      "example": "اختيار مكافأة ← كسب 50 شمساً.",
-      "warning": "يتكرر عند تعدد الاستدعاءات؛ استخدم Do Once للمكافأة الواحدة."
+      "purpose": "Grants a specified amount of Sun to the player.",
+      "usage": "Enter integer amount; connect execution trigger.",
+      "example": "Reward Option Clicked → Gain Sun (Amount = 50).",
+      "warning": "Amount is an integer; triggers repeatedly if called multiple times; precede with 'Do Once' for one-time rewards."
     },
     {
       "type": "GetMoneyNode",
-      "purpose": "يمنح اللاعب مقداراً محدداً من العملات.",
-      "usage": "أدخل عدداً صحيحاً والمشغل.",
-      "example": "اختيار مكافأة ← كسب 50 عملة.",
-      "warning": "يتكرر عند تعدد الاستدعاءات؛ استخدم Do Once للمكافأة الواحدة."
+      "purpose": "Grants a specified amount of Coins to the player.",
+      "usage": "Enter integer amount; connect execution trigger.",
+      "example": "Reward Option Clicked → Gain Coins (Amount = 50).",
+      "warning": "Amount is an integer; triggers repeatedly if called multiple times; precede with 'Do Once' for one-time rewards."
     },
     {
       "type": "UseSunNode",
-      "purpose": "يحاول خصم مقدار محدد من شمس اللاعب.",
-      "usage": "أدخل التكلفة ووصّل Success بالنتيجة وFailure بالتنبيه.",
-      "example": "تفاعل ← إنفاق شمس ← منح مكافأة عند النجاح.",
-      "warning": "لا توصل المكافأة بالتوازي كي لا تُمنح عند الفشل."
+      "purpose": "Attempts to deduct a specified amount of Sun from the player.",
+      "usage": "Enter cost; Success output connects to purchased effect, Failure output connects to insufficient sun prompt.",
+      "example": "Interact Event → Use Sun; Success grants reward, Failure shows insufficient warning.",
+      "warning": "Do not connect rewards parallel to this node, otherwise reward may be granted even if deduction fails."
     },
     {
       "type": "UseMoneyNode",
-      "purpose": "يحاول خصم مقدار محدد من عملات اللاعب.",
-      "usage": "أدخل التكلفة ووصّل Success بالنتيجة وFailure بالتنبيه.",
-      "example": "تفاعل ← إنفاق عملات ← منح مكافأة عند النجاح.",
-      "warning": "لا توصل المكافأة بالتوازي كي لا تُمنح عند الفشل."
+      "purpose": "Attempts to deduct a specified amount of Coins from the player.",
+      "usage": "Enter cost; Success output connects to purchased effect, Failure output connects to insufficient coins prompt.",
+      "example": "Interact Event → Use Coins; Success grants reward, Failure shows insufficient warning.",
+      "warning": "Do not connect rewards parallel to this node, otherwise reward may be granted even if deduction fails."
     },
     {
       "type": "GetSunAmountNode",
-      "purpose": "يقرأ رصيد الشمس الحالي للاعب.",
-      "usage": "وصّل المخرج بعُقد المقارنة أو الحساب.",
-      "example": "الشمس الحالية ≥ 100 ← تفرع.",
-      "warning": "للاستعلام فقط ولا يضيف أو يخصم."
+      "purpose": "Reads player's current Sun count.",
+      "usage": "Connect integer output to comparison or arithmetic nodes.",
+      "example": "Current Sun Compare (≥ 100) → Branch Condition; interact event triggers branch.",
+      "warning": "Query only; does not add or deduct Sun; use 'Use Sun' for transactions."
     },
     {
       "type": "GetTravelBuffNode",
-      "purpose": "يمنح تعزيز أوديسة محدداً للمباراة.",
-      "usage": "اختر الفئة والتعزيز ثم شغّل.",
-      "example": "مكافأة ← منح تعزيز أوديسة.",
-      "warning": "عقدة قديمة للتوافق؛ يُفضل Gain Travel Entry."
+      "purpose": "Grants a specified Odyssey Modifier to the match.",
+      "usage": "Select modifier category and entry in node; connect trigger to apply.",
+      "example": "Reward Choice → Gain Odyssey Modifier, select desired buff.",
+      "warning": "Legacy node kept for backwards compatibility; prefer 'Gain Travel Entry' in newer rules."
     },
     {
       "type": "GetTravelEntryNode",
-      "purpose": "يمنح تعزيز أوديسة محدداً للمباراة.",
-      "usage": "اختر الفئة والتعزيز ثم شغّل.",
-      "example": "مكافأة ← منح تعزيز أوديسة.",
-      "warning": "عقدة قديمة للتوافق؛ يُفضل Gain Travel Entry."
+      "purpose": "Grants a specified Odyssey Modifier to the match.",
+      "usage": "Select modifier category and entry in node; connect trigger to apply.",
+      "example": "Reward Choice → Gain Odyssey Modifier, select desired buff.",
+      "warning": "Legacy node kept for backwards compatibility; prefer 'Gain Travel Entry' in newer rules."
     },
     {
       "type": "GameOverNode",
-      "purpose": "يفعّل خسارة المباراة يدوياً.",
-      "usage": "وصّل المشغل بشرط الهزيمة وأدخل السبب.",
-      "example": "تدمير الهدف ← انتهاء اللعبة.",
-      "warning": "لا توصله بأحداث البدء غير المشروطة."
+      "purpose": "Manually triggers a Game Over defeat for this match.",
+      "usage": "Connect trigger to defeat condition branch; enter defeat reason.",
+      "example": "Defense Objective Destroyed → Game Over (Reason: 'Target Destroyed').",
+      "warning": "Do not connect to unconditional start events; defeat sequence terminates current combat."
     },
     {
       "type": "GameWinNode",
-      "purpose": "يفعّل إتمام النصر للمباراة يدوياً.",
-      "usage": "وصّل المشغل بفرع اكتمال المهمة.",
-      "example": "بلوغ الهدف ← تفرع صحيح ← فوز.",
-      "warning": "نتيجة المقارنة وحدها لا تنهي المرحلة دون مشغل."
+      "purpose": "Manually triggers victory settlement for this match.",
+      "usage": "Connect trigger to mission completed branch.",
+      "example": "Target Count Reached → Branch True → Game Win.",
+      "warning": "Comparison result alone will not finish level; requires execution trigger signal."
     },
     {
       "type": "CreateGraveNode",
-      "purpose": "يولّد شاهدة قبر في خانة محددة.",
-      "usage": "أدخل الصف والعمود والمشغل.",
-      "example": "موجة محددة ← إنشاء قبر.",
-      "warning": "الصفوف والأعمدة من 0؛ العوائق تغير مساحات الزراعة."
+      "purpose": "Spawns a tombstone at the specified grid tile.",
+      "usage": "Enter row and col along with optional parameters; connect trigger.",
+      "example": "Target Wave → Create Grave at specified tile.",
+      "warning": "Rows and cols are 0-indexed; obstacles alter plantable space."
     },
     {
       "type": "CreateParticleNode",
-      "purpose": "يولّد مؤثر دخان أبيض بصري في خانة محددة.",
-      "usage": "أدخل الصف والعمود والمشغل.",
-      "example": "موجة محددة ← إنشاء مؤثر دخان.",
-      "warning": "بصري فقط ولا يؤثر في آليات اللعب."
+      "purpose": "Spawns white smoke visual particle effect at specified grid tile.",
+      "usage": "Enter row and col along with optional parameters; connect trigger.",
+      "example": "Target Wave → Create Particle Effect at specified tile.",
+      "warning": "Rows and cols are 0-indexed; smoke is visual only and does not affect gameplay mechanics."
     },
     {
       "type": "CreateLadderNode",
-      "purpose": "يولّد عائق سلم في خانة محددة.",
-      "usage": "أدخل الصف والعمود والمشغل.",
-      "example": "موجة محددة ← إنشاء سلم.",
-      "warning": "الصفوف والأعمدة من 0؛ العوائق تغير مساحات الزراعة."
+      "purpose": "Spawns a ladder obstacle at the specified grid tile.",
+      "usage": "Enter row and col along with optional parameters; connect trigger.",
+      "example": "Target Wave → Create Ladder at specified tile.",
+      "warning": "Rows and cols are 0-indexed; obstacles alter plantable space."
     },
     {
       "type": "CreateCraterNode",
-      "purpose": "يولّد عائق حفرة في خانة محددة.",
-      "usage": "أدخل الصف والعمود والمشغل.",
-      "example": "موجة محددة ← إنشاء حفرة.",
-      "warning": "تمنع الحفر الزراعة مؤقتاً."
+      "purpose": "Spawns a crater obstacle at the specified grid tile.",
+      "usage": "Enter row and col along with optional parameters; connect trigger.",
+      "example": "Target Wave → Create Crater at specified tile.",
+      "warning": "Rows and cols are 0-indexed; craters temporarily prevent planting."
     },
     {
       "type": "CreateIceBlockNode",
-      "purpose": "يولّد عائق كتلة جليد في خانة محددة.",
-      "usage": "أدخل الصف والعمود والمشغل.",
-      "example": "موجة محددة ← إنشاء كتلة جليد.",
-      "warning": "النباتات المحبوسة تُضبط بشكل منفصل."
+      "purpose": "Spawns an ice block obstacle at the specified grid tile.",
+      "usage": "Enter row and col along with optional parameters; connect trigger.",
+      "example": "Target Wave → Create Ice Block at specified tile.",
+      "warning": "Rows and cols are 0-indexed; encased plants must be configured separately."
     },
     {
       "type": "CreateIceShroomEffectNode",
-      "purpose": "يفعّل تأثير تجميد فطر الجليد عبر كامل المرج مباشرة.",
-      "usage": "اضبط المدة والضرر والمشغل.",
-      "example": "ضغط مفتاح ← تأثير فطر الجليد.",
-      "warning": "تأثير مباشر لا يزرع كياناً."
+      "purpose": "Directly triggers Ice-shroom freeze effect across the entire lawn.",
+      "usage": "Configure duration/damage parameters; triggers screen-wide freeze.",
+      "example": "Skill Key Event → Ice-shroom Freeze Effect.",
+      "warning": "Direct effect that does not plant an entity; test freeze duration in sandbox first."
     },
     {
       "type": "CreateJalapenoEffectNode",
-      "purpose": "يفعّل تأثير نار الهالابينو على طول مسار محدد.",
-      "usage": "اضبط الصف المستهدف والضرر والمشغل.",
-      "example": "ضغط مفتاح ← تأثير الهالابينو.",
-      "warning": "تأثير مباشر لا يزرع كياناً."
+      "purpose": "Directly triggers Jalapeño fire effect along a specified lane.",
+      "usage": "Configure target row and damage parameters; triggers lane-wide burn.",
+      "example": "Skill Key Event → Jalapeño Fire Effect.",
+      "warning": "Direct effect that does not plant an entity; verifies target row before dealing damage."
     },
     {
       "type": "CreateDoomShroomEffectNode",
-      "purpose": "يفعّل تأثير انفجار فطر الدمار حول خانة محددة.",
-      "usage": "اضبط الصف والعمود والضرر والمشغل.",
-      "example": "ضغط مفتاح ← تأثير فطر الدمار.",
-      "warning": "تأثير مباشر؛ تحقق من إعداد ترك الحفرة."
+      "purpose": "Directly triggers Doom-shroom explosion effect around specified tile.",
+      "usage": "Configure row, column, and damage parameters; triggers 3x3 blast.",
+      "example": "Skill Key Event → Doom-shroom Explosion Effect.",
+      "warning": "Direct effect that does not plant an entity; check crater creation settings."
     },
     {
       "type": "CreateCherryExplodeNode",
-      "purpose": "يفعّل تأثير انفجار قنبلة الكرز حول خانة محددة.",
-      "usage": "اضبط الصف والعمود والضرر والمشغل.",
-      "example": "ضغط مفتاح ← انفجار قنبلة الكرز.",
-      "warning": "تأثير مباشر بضرر انفجار قياسي."
+      "purpose": "Directly triggers Cherry Bomb explosion effect around specified tile.",
+      "usage": "Configure row, column, and damage parameters; triggers 3x3 blast.",
+      "example": "Skill Key Event → Cherry Bomb Explosion Effect.",
+      "warning": "Direct effect that does not plant an entity; deals standard explosive damage."
     },
     {
       "type": "CreateZombieExplodeNode",
-      "purpose": "يفعّل تأثير انفجار زومبي صندوق المفاجآت بموقع محدد.",
-      "usage": "اضبط الصف والعمود والضرر والمشغل.",
-      "example": "ضغط مفتاح ← انفجار صندوق المفاجآت.",
-      "warning": "تأثير مباشر يضر النباتات المحيطة دون توليد زومبي."
+      "purpose": "Directly triggers Jack-in-the-Box zombie explosion effect at specified location.",
+      "usage": "Configure row, column, and damage parameters; triggers explosion.",
+      "example": "Skill Key Event → Jack-in-the-Box Explosion Effect.",
+      "warning": "Direct effect that does not spawn a zombie entity; damages surrounding plants."
     },
     {
       "type": "TypedChoiceOptionNode",
-      "purpose": "يضيف بطاقة خيار قابلة للتحديد لقائمة اختيار المكافآت.",
-      "usage": "أدخل العنوان والوصف والمحتوى وسلسل المخرج للقائمة.",
-      "example": "سلسلة 3 خيارات ← عرض قائمة الاختيار.",
-      "warning": "تُبنى الخيارات عند قراءة القائمة مع Typed Choice Menu."
+      "purpose": "Adds a selectable card option to a reward choice menu.",
+      "usage": "Enter title, description, and display content; chain list output to next option or menu; Click output triggers reward.",
+      "example": "Chain three options into Show Menu; Click outputs connect to Sun, Coins, and Cards respectively.",
+      "warning": "Options are constructed when menu reads the list; use with 'Typed Choice Menu'."
     },
     {
       "type": "AddMultipleChoiceOptionNode",
-      "purpose": "يضيف بطاقة خيار قابلة للتحديد لقائمة المكافآت.",
-      "usage": "أدخل العنوان والوصف وسلسل القائمة.",
-      "example": "سلسلة 3 خيارات ← عرض القائمة.",
-      "warning": "منفذ قديم يُقرن مع Multi-Choice Menu القديم."
+      "purpose": "Adds a selectable card option to a reward choice menu.",
+      "usage": "Enter title, description, and display content; chain list output to next option or menu; Click output triggers reward.",
+      "example": "Chain three options into Show Menu; Click outputs connect to Sun, Coins, and Cards respectively.",
+      "warning": "Legacy GameObject option port; pair with legacy Multi-Choice Menu."
     },
     {
       "type": "TypedChoiceMenuNode",
-      "purpose": "يفتح قائمة خيارات متعددة للاعب لاختيار مكافأة.",
-      "usage": "وصّل قائمة الخيارات وشغّل واضبط عدد العرض وإعادة التدوير والإلغاء.",
-      "example": "انتهاء الموجة ← عرض قائمة من 3 خيارات.",
-      "warning": "العدد من 1 إلى 5؛ يوقف اللعب مؤقتاً حتى الاختيار أو الإلغاء."
+      "purpose": "Opens a multi-choice menu letting player choose a reward.",
+      "usage": "Connect option list input; trigger with event signal; configure display count, reroll, and cancel options.",
+      "example": "Wave Cleared → Show Choice Menu; connect 3 chained options, set window count to 3.",
+      "warning": "Window count limited to 1-5; pauses game while active; resumes on select or cancel."
     },
     {
       "type": "ShowMultipleChoiceMenuNode",
-      "purpose": "يفتح قائمة خيارات متعددة للاعب لاختيار مكافأة.",
-      "usage": "وصّل قائمة الخيارات وشغّل واضبط الإعدادات.",
-      "example": "انتهاء الموجة ← عرض قائمة من 3 خيارات.",
-      "warning": "العدد من 1 إلى 5؛ يوقف اللعب مؤقتاً."
+      "purpose": "Opens a multi-choice menu letting player choose a reward.",
+      "usage": "Connect option list input; trigger with event signal; configure display count, reroll, and cancel options.",
+      "example": "Wave Cleared → Show Choice Menu; connect 3 chained options, set window count to 3.",
+      "warning": "Window count limited to 1-5; pauses game while active; resumes on select or cancel."
     },
     {
       "type": "TypedChoiceMergeNode",
-      "purpose": "يدمج قائمتي خيارات مكافآت في قائمة واحدة.",
-      "usage": "وصّل القائمتين أ وب.",
-      "example": "قائمتان ← دمج الخيارات ← عرض القائمة.",
-      "warning": "لا تخلط الخيارات الحديثة والقديمة."
+      "purpose": "Merges two reward option lists into a single list.",
+      "usage": "Connect lists A and B to inputs; use output for menu or further merging.",
+      "example": "Two independent option lists → Merge Options → Show Choice Menu.",
+      "warning": "Do not mix typed options with legacy GameObject options; merging does not open the menu by itself."
     },
     {
       "type": "MergeMultipleChoiceOptionListsNode",
-      "purpose": "يدمج قائمتي خيارات مكافآت في قائمة واحدة.",
-      "usage": "وصّل القائمتين أ وب.",
-      "example": "قائمتان ← دمج الخيارات ← عرض القائمة.",
-      "warning": "لا تخلط الخيارات الحديثة والقديمة."
+      "purpose": "Merges two reward option lists into a single list.",
+      "usage": "Connect lists A and B to inputs; use output for menu or further merging.",
+      "example": "Two independent option lists → Merge Options → Show Choice Menu.",
+      "warning": "Do not mix typed options with legacy GameObject options; merging does not open the menu by itself."
     },
     {
       "type": "CreateInfoCardNode",
-      "purpose": "ينشئ بطاقة معلومات في شريط البذور تستجيب للنقر.",
-      "usage": "اضبط المحتوى والمشغل ومخرج النقر.",
-      "example": "بدء اللعب ← بطاقة معلومات ← عرض أهداف المهمة.",
-      "warning": "للإعلام فقط وليست قابلة للزراعة."
+      "purpose": "Creates an information card in seed bank that responds to player clicks.",
+      "usage": "Configure display contents; connect trigger; Click output connects to interactive actions.",
+      "example": "Game Start → Create Info Card; Card Clicked → Show Mission Objectives.",
+      "warning": "Used for informational prompts, not plantable cards; click callback expires when event graph terminates."
     },
     {
       "type": "BranchNode",
-      "purpose": "يوجه مسار التنفيذ إلى True أو False حسب الشرط.",
-      "usage": "وصّل المشغل ونتيجة المقارنة بـ Condition.",
-      "example": "الشمس ≥ 100 ← تفرع ← عرض نص.",
-      "warning": "يفترض False إذا لم يوصل الشرط."
+      "purpose": "Directs execution flow along True or False path based on condition.",
+      "usage": "Connect execution trigger; connect comparison result to Condition; True and False outputs connect to follow-up actions.",
+      "example": "Current Sun ≥ 100 → Condition; Key Press triggers Branch; True and False display different text.",
+      "warning": "Defaults to False if Condition is unconnected. 'False (Stop)' still executes False branch."
     },
     {
       "type": "WaitNode",
-      "purpose": "يؤخر التنفيذ لعدد محدد من الثواني قبل المتابعة.",
-      "usage": "أدخل المدة بالثواني والمشغل.",
-      "example": "بدء اللعب ← انتظار 5ث ← عرض نص.",
-      "warning": "يتوقف أثناء إيقاف اللعبة ويُلغى عند الخروج."
+      "purpose": "Delays execution by specified number of seconds before continuing.",
+      "usage": "Enter delay duration (seconds); connect execution trigger; output connects to follow-up actions.",
+      "example": "Game Start → Wait (5s) → Display Text.",
+      "warning": "Each trigger instance waits independently; timer pauses during game pause; exiting match cancels waiting."
     },
     {
       "type": "ForLoopNode",
-      "purpose": "يكرر تنفيذ جسم الحلقة تزامنياً في نفس الإطار.",
-      "usage": "حدد عدد التكرارات؛ الفهرس يبدأ من 0.",
-      "example": "تكرار 3 مرات ← زراعة في الأعمدة (0, 1, 2).",
-      "warning": "لا ينتظر العُقد غير المتزامنة، والعدد المفرط يوقفه الأمان."
+      "purpose": "Repeats execution of loop body synchronously within the same frame.",
+      "usage": "Specify loop count; Loop Body connects to actions; Index output is 0-indexed.",
+      "example": "Loop 3 Times → Create Plant; Index connects to Column (0, 1, 2).",
+      "warning": "Executes synchronously in one frame, does not wait for asynchronous tasks; excessive counts trigger safety limit."
     },
     {
       "type": "ToggleCycleNode",
-      "purpose": "يشغّل ويوقف مؤقتاً دورياً متكرراً.",
-      "usage": "التشغيل الأول يبدأه والثاني يوقفه.",
-      "example": "بدء اللعب ← دورة كل 5ث ← كسب 25 شمساً.",
-      "warning": "أقل فاصل 0.1ث ويتوقف عند إيقاف اللعبة."
+      "purpose": "Toggles a periodic repeating timer on and off.",
+      "usage": "First trigger turns on, second trigger turns off; Cycle Event output triggers periodic action.",
+      "example": "Game Start → Toggle Cycle (Interval = 5s) → Gain 25 Sun.",
+      "warning": "First cycle executes after one full interval; minimum interval is 0.1s; timer pauses during game pause."
     },
     {
       "type": "RandomTriggerNode",
-      "purpose": "يشغّل عدداً محدداً من الإجراءات التالية عشوائياً.",
-      "usage": "وصّل المرشحين وحدد عدد الاختيارات والتكرار.",
-      "example": "ضغط مفتاح ← تشغيل عشوائي ← أحد 3 تلميحات.",
-      "warning": "دون تكرار لا يتجاوز عدد الاختيارات عدد المرشحين."
+      "purpose": "Randomly triggers a specified number of downstream actions from candidates.",
+      "usage": "Connect candidate actions to output; configure pick count and allow repeats.",
+      "example": "Key Press → Random Trigger → Three different prompt nodes.",
+      "warning": "Without repeats, pick count cannot exceed number of candidates; selects execution branches, not random numbers."
     },
     {
       "type": "CounterNode",
-      "purpose": "يتتبع عدد التفعيلات لتقدم الأهداف وفحص الشروط.",
-      "usage": "وصّل الحدث وقارن Count؛ واضبط القيمة الأولية والتصفير.",
-      "example": "موت زومبي ← عداد == 10 ← اكتمال المهمة.",
-      "warning": "Reset يعيد العداد إلى 0 لا القيمة الأولية."
+      "purpose": "Tracks trigger counts for objective progress and condition checks.",
+      "usage": "Connect event to trigger; Count output connects to Integer Compare; configure initial value and reset input.",
+      "example": "Zombie Dies → Counter; Count == 10 → Branch → Mission Complete.",
+      "warning": "First execution loads initial value before incrementing; Reset sets count to 0, not initial value."
     },
     {
       "type": "ToggleNode",
-      "purpose": "يبدل حالة منطقية بين ON وOFF مع كل تفعيل.",
-      "usage": "المدخل يقلب الحالة ومخرج State يعطي القيمة.",
-      "example": "ضغط مفتاح ← تبديل ← تفرع.",
-      "warning": "قراءة الحالة لا تقلبها."
+      "purpose": "Toggles boolean state between ON and OFF on each trigger.",
+      "usage": "Trigger input flips state; State output provides boolean; State Changed output triggers follow-up actions.",
+      "example": "Key Press → Toggle; State connects to Branch Condition, State Changed triggers branch.",
+      "warning": "Reading state does not toggle it; runtime state resets each match."
     },
     {
       "type": "PulseNode",
-      "purpose": "يخرج True فقط أثناء التنفيذ المتزامن للعُقد التالية.",
-      "usage": "وصّل مخرج التنفيذ والمنطقي بشرط متزامن.",
-      "example": "حدث ← نبضة ← تفرع.",
-      "warning": "يُصفّر فوراً في نفس الإطار لا الإطار التالي."
+      "purpose": "Outputs True only during synchronous execution of downstream nodes.",
+      "usage": "Trigger pulse, passing boolean output to synchronous downstream conditions.",
+      "example": "Event → Pulse; Execution connects to Branch, Boolean output connects to Condition.",
+      "warning": "Resets immediately after synchronous execution in the same frame, not on next frame."
     },
     {
       "type": "NotNode",
-      "purpose": "يعكس القيمة المنطقية (نفي NOT).",
-      "usage": "أدخل قيمة منطقية ووصّل العكس بالشرط.",
-      "example": "True يخرج False.",
-      "warning": "عملية منطقية فقط بلا مشغل."
+      "purpose": "Inverts a boolean value (NOT logic).",
+      "usage": "Connect boolean input; connect inverted output to condition branch.",
+      "example": "True input outputs False; use separate event signal to trigger branch.",
+      "warning": "Logical operation only; does not trigger actions on its own."
     },
     {
       "type": "AndNode",
-      "purpose": "يتحقق مما إذا كان الشرطان المنطقيان صحيحين معاً (منطق AND).",
-      "usage": "وصّل مدخلين منطقيين والمخرج بشرط التفرع.",
-      "example": "شمس كافية AND بلوغ الموجة ← شرط التفرع.",
-      "warning": "عملية منطقية فقط بلا مشغل."
+      "purpose": "Checks if both boolean conditions are true (AND logic).",
+      "usage": "Connect two boolean inputs; connect result output to condition branch.",
+      "example": "Has Enough Sun AND Target Wave Reached → Branch Condition.",
+      "warning": "Logical operation only; does not trigger actions on its own."
     },
     {
       "type": "OrNode",
-      "purpose": "يتحقق مما إذا كان أحد الشرطين صحيحاً على الأقل (منطق OR).",
-      "usage": "وصّل مدخلين منطقيين والمخرج بشرط التفرع.",
-      "example": "هزيمة الزعيم OR بلوغ العدد ← شرط التفرع.",
-      "warning": "عملية منطقية فقط بلا مشغل."
+      "purpose": "Checks if at least one boolean condition is true (OR logic).",
+      "usage": "Connect two boolean inputs; connect result output to condition branch.",
+      "example": "Boss Defeated OR Target Count Reached → Branch Condition.",
+      "warning": "Logical operation only; does not trigger actions on its own."
     },
     {
       "type": "CompareIntNode",
-      "purpose": "يقارن بين عددين صحيحين ويخرج نتائج منطقية.",
-      "usage": "وصّل عددين صحيحين ومخرج المقارنة المطلوب بالتفرع.",
-      "example": "الموجة == 5 ← شرط التفرع.",
-      "warning": "يجب تطابق النوع الصحيح."
+      "purpose": "Compares two integers and outputs boolean comparison results.",
+      "usage": "Connect two integer values; connect desired comparison output (Equal, Greater, etc.) to condition branch.",
+      "example": "Compare Wave and 5; connect Equal output to Branch Condition.",
+      "warning": "Types must match; inputs require integer values."
     },
     {
       "type": "CompareFloatNode",
-      "purpose": "يقارن بين عددين عشريين ويخرج نتائج منطقية.",
-      "usage": "وصّل عددين عشريين ومخرج المقارنة بالتفرع.",
-      "example": "نسبة الصحة < 0.5 ← شرط التفرع.",
-      "warning": "يجب تطابق النوع العشري."
+      "purpose": "Compares two floating-point numbers and outputs boolean comparison results.",
+      "usage": "Connect two float values; connect desired comparison output (Equal, Greater, etc.) to condition branch.",
+      "example": "Compare HP Ratio and 0.5; connect Less Than output to Branch Condition.",
+      "warning": "Types must match; inputs require float values."
     },
     {
       "type": "CompareGameObjectNode",
-      "purpose": "يقارن كائنين للتحقق من إشارتهما لنفس الكيان.",
-      "usage": "وصّل كائنين ومخرج Equal بشرط التفرع.",
-      "example": "العنصر الممسوك == الهدف ← شرط.",
-      "warning": "يقارن المراجع الفعلية لا الأسماء."
+      "purpose": "Compares two game objects to check if they refer to the exact same instance.",
+      "usage": "Connect two object inputs; connect Equal output to condition branch.",
+      "example": "Compare Held Item with Target Object; connect Equal to Condition.",
+      "warning": "Compares instance references, not matching names or entity types."
     },
     {
       "type": "IntValueNode",
-      "purpose": "يوفر عدداً صحيحاً ثابتاً لعدة عُقد.",
-      "usage": "أدخل القيمة ووصّل المخرج بمداخل من نفس النوع.",
-      "example": "أدخل 25 ووصّله بمقدار الشمس.",
-      "warning": "الثوابت لا تتطلب مشغلاً."
+      "purpose": "Provides a constant integer to multiple nodes.",
+      "usage": "Enter the value in the node, then connect the output to inputs of the same type.",
+      "example": "Enter 25, connect to an action input requiring this value; use an event to trigger the action.",
+      "warning": "Constants do not require a trigger. If only setting an unconnected input, you can also use 'Set Input Value' on the toolbar directly."
     },
     {
       "type": "FloatValueNode",
-      "purpose": "يوفر عدداً عشرياً ثابتاً لعدة عُقد.",
-      "usage": "أدخل القيمة ووصّل المخرج.",
-      "example": "أدخل 0.5 ووصّله بمدخل عشري.",
-      "warning": "الثوابت لا تتطلب مشغلاً."
+      "purpose": "Provides a constant float to multiple nodes.",
+      "usage": "Enter the value in the node, then connect the output to inputs of the same type.",
+      "example": "Enter 0.5, connect to an action input requiring this value; use an event to trigger the action.",
+      "warning": "Constants do not require a trigger. If only setting an unconnected input, you can also use 'Set Input Value' on the toolbar directly."
     },
     {
       "type": "BoolValueNode",
-      "purpose": "يوفر قيمة منطقية ثابتة لعدة عُقد.",
-      "usage": "اختر true أو false ووصّل المخرج.",
-      "example": "true ← مدخل شرطي.",
-      "warning": "الثوابت لا تتطلب مشغلاً."
+      "purpose": "Provides a constant boolean to multiple nodes.",
+      "usage": "Enter the value in the node, then connect the output to inputs of the same type.",
+      "example": "Enter true, connect to an action input requiring this value; use an event to trigger the action.",
+      "warning": "Constants do not require a trigger. If only setting an unconnected input, you can also use 'Set Input Value' on the toolbar directly."
     },
     {
       "type": "StringValueNode",
-      "purpose": "يوفر نصاً ثابتاً لعدة عُقد.",
-      "usage": "أدخل النص ووصّل المخرج.",
-      "example": "«الزعيم قادم!» ← عرض النص.",
-      "warning": "الثوابت لا تتطلب مشغلاً."
+      "purpose": "Provides a constant string to multiple nodes.",
+      "usage": "Enter the value in the node, then connect the output to inputs of the same type.",
+      "example": "Enter 'Boss Incoming!', connect to an action input requiring this value; use an event to trigger the action.",
+      "warning": "Constants do not require a trigger. If only setting an unconnected input, you can also use 'Set Input Value' on the toolbar directly."
     },
     {
       "type": "AddNode",
-      "purpose": "يحسب جمع عددين.",
-      "usage": "وصّل عددين من نفس النوع والنتيجة بالإجراء أو المقارنة.",
-      "example": "2 + 3 = 5.",
-      "warning": "لا تخلط بين الصحيح والعشري."
+      "purpose": "Calculates the addition of two numbers.",
+      "usage": "Connect two numbers of the same type; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 2 and 3 yield addition result 5; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "SubtractNode",
-      "purpose": "يحسب طرح عددين.",
-      "usage": "وصّل عددين من نفس النوع.",
-      "example": "5 - 2 = 3.",
-      "warning": "لا تخلط بين الصحيح والعشري."
+      "purpose": "Calculates the subtraction of two numbers.",
+      "usage": "Connect two numbers of the same type; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 5 and 2 yield subtraction result 3; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "MultiplyNode",
-      "purpose": "يحسب ضرب عددين.",
-      "usage": "وصّل عددين من نفس النوع.",
-      "example": "2 × 3 = 6.",
-      "warning": "لا تخلط بين الصحيح والعشري."
+      "purpose": "Calculates the multiplication of two numbers.",
+      "usage": "Connect two numbers of the same type; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 2 and 3 yield multiplication result 6; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "DivideNode",
-      "purpose": "يحسب قسمة عددين.",
-      "usage": "وصّل عددين من نفس النوع.",
-      "example": "6 ÷ 2 = 3.",
-      "warning": "تجنب القسمة على 0؛ قسمة الصحيح تقتطع الكسور."
+      "purpose": "Calculates the division of two numbers.",
+      "usage": "Connect two numbers of the same type; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 6 and 2 yield division result 3; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "IntAddNode",
-      "purpose": "يحسب جمع عددين صحيحين.",
-      "usage": "وصّل عددين صحيحين.",
-      "example": "2 + 3 = 5.",
-      "warning": "لا تخلط بين الصحيح والعشري."
+      "purpose": "Calculates the addition of two integers.",
+      "usage": "Connect two integers; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 2 and 3 yield integer addition result 5; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "IntSubtractNode",
-      "purpose": "يحسب طرح عددين صحيحين.",
-      "usage": "وصّل عددين صحيحين.",
-      "example": "5 - 2 = 3.",
-      "warning": "لا تخلط بين الصحيح والعشري."
+      "purpose": "Calculates the subtraction of two integers.",
+      "usage": "Connect two integers; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 5 and 2 yield integer subtraction result 3; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "IntMultiplyNode",
-      "purpose": "يحسب ضرب عددين صحيحين.",
-      "usage": "وصّل عددين صحيحين.",
-      "example": "2 × 3 = 6.",
-      "warning": "لا تخلط بين الصحيح والعشري."
+      "purpose": "Calculates the multiplication of two integers.",
+      "usage": "Connect two integers; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 2 and 3 yield integer multiplication result 6; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "IntDivideNode",
-      "purpose": "يحسب قسمة عددين صحيحين.",
-      "usage": "وصّل عددين صحيحين.",
-      "example": "7 ÷ 2 = 3.",
-      "warning": "تجنب القسمة على 0؛ يقتطع الكسور."
+      "purpose": "Calculates the division of two integers.",
+      "usage": "Connect two integers; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 7 and 2 yield integer division result 3; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "IntModuloNode",
-      "purpose": "يحسب باقي قسمة عددين صحيحين.",
-      "usage": "وصّل عددين صحيحين.",
-      "example": "7 % 2 = 1.",
-      "warning": "تجنب القسمة أو الباقي على 0."
+      "purpose": "Calculates the modulo (remainder) of two integers.",
+      "usage": "Connect two integers; connect the result to an action, comparison, or variable setting input.",
+      "example": "Inputs 7 and 2 yield integer modulo result 1; use an event to trigger actions reading the result.",
+      "warning": "Do not mix integer and float ports. Avoid division or modulo by 0. Integer division truncates decimals."
     },
     {
       "type": "StringConcatNode",
-      "purpose": "يدمج نصين بالترتيب.",
-      "usage": "وصّل نصين والمخرج بعرض النص.",
-      "example": "دمج «المكافأة: » و«شمس».",
-      "warning": "حوّل الأرقام لنص أولاً؛ لا يضيف مسافات تلقائياً."
+      "purpose": "Concatenates two text strings in order.",
+      "usage": "Connect two strings to inputs; connect the output to Display Text.",
+      "example": "Concatenate 'Current Reward: ' and 'Sun', then trigger display.",
+      "warning": "Numbers must be converted to strings first. Concatenation does not automatically insert spaces or line breaks."
     },
     {
       "type": "RandomIntNode",
-      "purpose": "يختار عدداً صحيحاً عشوائياً ضمن نطاق.",
-      "usage": "أدخل الحدين الأدنى والأقصى.",
-      "example": "من 10 إلى 50 ← شمس مكتسبة.",
-      "warning": "قد يعاد السحب عند كل قراءة؛ النطاق شامل للطرفين."
+      "purpose": "Picks a random integer within a range.",
+      "usage": "Enter minimum and maximum values; connect output to reward amount or other numeric input.",
+      "example": "Range set to 10 - 50 -> Sun amount gained; floats should be converted to integers as needed.",
+      "warning": "May re-randomize every time it is read. If multiple actions need the same value, store it in a variable first. Range is inclusive of both bounds."
     },
     {
       "type": "RandomFloatNode",
-      "purpose": "يختار عدداً عشرياً عشوائياً ضمن نطاق.",
-      "usage": "أدخل الحدين الأدنى والأقصى.",
-      "example": "من 1.5 إلى 5.0 ← مدة المؤقت.",
-      "warning": "قد يعاد السحب عند كل قراءة؛ خزّنه بمتغير إن تكررت حاجته."
+      "purpose": "Picks a random float within a range.",
+      "usage": "Enter minimum and maximum values; connect output to duration or other numeric input.",
+      "example": "Range set to 1.5 - 5.0 -> Timer duration or multiplier.",
+      "warning": "May re-randomize every time it is read. If multiple actions need the same value, store it in a variable first."
     },
     {
       "type": "IntVariableNode",
-      "purpose": "يشير لمتغير عدد صحيح مشترك من لوحة متغيرات المرحلة.",
-      "usage": "اسحبه من اللوحة ووصّله بعقدة Get أو Set.",
-      "example": "مرجع المتغير ← قراءة الصحيح ← مقارنة.",
-      "warning": "تكرار سحب نفس المتغير يشارك القيمة نفسها."
+      "purpose": "References a shared integer variable from the Level Variables panel.",
+      "usage": "Drag in from the Level Variables panel; connect the variable port to the corresponding Get or Set node.",
+      "example": "Variable Reference -> Get Integer -> Compare or Calculate.",
+      "warning": "Dragging the same variable in multiple times still shares the same value. Normal copy shares original variable; template insertion copies an independent variable."
     },
     {
       "type": "GetIntVariableValueNode",
-      "purpose": "يقرأ القيمة الحالية المخزنة في متغير صحيح.",
-      "usage": "وصّل مرجع المتغير والمخرج بالقيمة الخام.",
-      "example": "مرجع ← قراءة القيمة ← جمع أو مقارنة.",
-      "warning": "بلا مشغل ولا ينفذ التعديل تلقائياً."
+      "purpose": "Reads the current value stored in an integer variable.",
+      "usage": "Connect variable input to the variable reference dragged from Level Variables panel; output provides the raw value.",
+      "example": "Variable Reference -> Get Value -> Add / Compare -> Subsequent Action.",
+      "warning": "Has no trigger port; only reads the current value. Reading does not automatically execute upstream set actions."
     },
     {
       "type": "SetIntVariableValueNode",
-      "purpose": "يخزن قيمة جديدة في متغير صحيح مشترك.",
-      "usage": "وصّل المرجع والقيمة والمشغل.",
-      "example": "حدث ← تعيين متغير ← عرض النتيجة.",
-      "warning": "يتطلب مشغلاً للكتابة."
+      "purpose": "Stores a new value into a shared integer variable.",
+      "usage": "Connect variable reference, new value, and trigger; connect completion output to subsequent actions that depend on the new value.",
+      "example": "Event -> Set Variable; Completed -> Display or check updated result.",
+      "warning": "Connecting a new value without triggering will not write to the variable. Variable output can daisy-chain to other Set nodes, but action sequence still requires execution flow lines."
     },
     {
       "type": "FloatVariableNode",
-      "purpose": "يشير لمتغير عدد عشري مشترك من لوحة متغيرات المرحلة.",
-      "usage": "اسحبه من اللوحة ووصّله بعقدة Get أو Set.",
-      "example": "مرجع ← قراءة العشري ← مقارنة.",
-      "warning": "تكرار سحبه يشارك القيمة نفسها."
+      "purpose": "References a shared float variable from the Level Variables panel.",
+      "usage": "Drag in from the Level Variables panel; connect the variable port to the corresponding Get or Set node.",
+      "example": "Variable Reference -> Get Float -> Compare or Calculate.",
+      "warning": "Dragging the same variable in multiple times still shares the same value. Normal copy shares original variable; template insertion copies an independent variable."
     },
     {
       "type": "GetFloatVariableValueNode",
-      "purpose": "يقرأ القيمة الحالية في متغير عشري.",
-      "usage": "وصّل مرجع المتغير.",
-      "example": "مرجع ← قراءة القيمة ← حساب.",
-      "warning": "بلا مشغل."
+      "purpose": "Reads the current value stored in a float variable.",
+      "usage": "Connect variable input to the variable reference dragged from Level Variables panel; output provides the raw value.",
+      "example": "Variable Reference -> Get Value -> Add / Compare -> Subsequent Action.",
+      "warning": "Has no trigger port; only reads the current value. Reading does not automatically execute upstream set actions."
     },
     {
       "type": "SetFloatVariableValueNode",
-      "purpose": "يخزن قيمة جديدة في متغير عشري مشترك.",
-      "usage": "وصّل المرجع والقيمة والمشغل.",
-      "example": "حدث ← تعيين متغير ← فحص النتيجة.",
-      "warning": "يتطلب مشغلاً للكتابة."
+      "purpose": "Stores a new value into a shared float variable.",
+      "usage": "Connect variable reference, new value, and trigger; connect completion output to subsequent actions that depend on the new value.",
+      "example": "Event -> Set Variable; Completed -> Display or check updated result.",
+      "warning": "Connecting a new value without triggering will not write to the variable. Variable output can daisy-chain to other Set nodes, but action sequence still requires execution flow lines."
     },
     {
       "type": "BoolVariableNode",
-      "purpose": "يشير لمتغير منطقي مشترك من لوحة متغيرات المرحلة.",
-      "usage": "اسحبه ووصّله بـ Get أو Set.",
-      "example": "مرجع ← قراءة المنطقي ← تفرع.",
-      "warning": "تكرار سحبه يشارك القيمة نفسها."
+      "purpose": "References a shared boolean variable from the Level Variables panel.",
+      "usage": "Drag in from the Level Variables panel; connect the variable port to the corresponding Get or Set node.",
+      "example": "Variable Reference -> Get Bool -> Compare or Branch.",
+      "warning": "Dragging the same variable in multiple times still shares the same value. Normal copy shares original variable; template insertion copies an independent variable."
     },
     {
       "type": "GetBoolVariableValueNode",
-      "purpose": "يقرأ القيمة الحالية في متغير منطقي.",
-      "usage": "وصّل مرجع المتغير.",
-      "example": "مرجع ← قراءة ← شرط التفرع.",
-      "warning": "بلا مشغل."
+      "purpose": "Reads the current value stored in a boolean variable.",
+      "usage": "Connect variable input to the variable reference dragged from Level Variables panel; output provides the raw boolean.",
+      "example": "Variable Reference -> Get Value -> Branch Condition -> Subsequent Action.",
+      "warning": "Has no trigger port; only reads the current value. Reading does not automatically execute upstream set actions."
     },
     {
       "type": "SetBoolVariableValueNode",
-      "purpose": "يخزن قيمة جديدة في متغير منطقي مشترك.",
-      "usage": "وصّل المرجع والقيمة والمشغل.",
-      "example": "حدث ← تعيين المتغير ← متابعة.",
-      "warning": "يتطلب مشغلاً للكتابة."
+      "purpose": "Stores a new value into a shared boolean variable.",
+      "usage": "Connect variable reference, new value, and trigger; connect completion output to subsequent actions that depend on the new value.",
+      "example": "Event -> Set Variable; Completed -> Display or check updated result.",
+      "warning": "Connecting a new value without triggering will not write to the variable."
     },
     {
       "type": "IntToFloatNode",
-      "purpose": "يحول عدداً صحيحاً إلى عشري.",
-      "usage": "وصّل الصحيح والمخرج العشري.",
-      "example": "5 ← 5.0 لمدخل مدة.",
-      "warning": "5 تصبح 5.0 لا 0.05."
+      "purpose": "Converts an integer to a float type.",
+      "usage": "Integer input, float output connects to ports requiring floats.",
+      "example": "Integer 5 -> Int to Float -> Wait Duration.",
+      "warning": "Value 5 becomes 5.0; it will not scale to 0.05."
     },
     {
       "type": "FloatToIntNode",
-      "purpose": "يحول عشرياً لصحيح باقتطاع الكسور.",
-      "usage": "وصّل العشري والمخرج الصحيح.",
-      "example": "2.9 تصبح 2.",
-      "warning": "يقتطع نحو الصفر دون تقريب."
+      "purpose": "Converts a float to an integer, truncating decimal digits.",
+      "usage": "Float input, integer output connects to counters, Sun amount, etc.",
+      "example": "2.9 converts to 2, then passed to inputs requiring integers.",
+      "warning": "Truncates towards zero, does not round. Negative numbers also truncate towards zero."
     },
     {
       "type": "FloatToStringNode",
-      "purpose": "يحول رقماً إلى نص للعرض.",
-      "usage": "أدخل العشري وحدد عدد الخانات العشرية (0 إلى 6).",
-      "example": "قيمة ← نص ← عرض النص.",
-      "warning": "المخرج نص لا يصلح للحساب مباشرة."
+      "purpose": "Converts a number to text for display.",
+      "usage": "Input float; set number of decimal places to keep in the node.",
+      "example": "Numeric Value -> Float to String -> Display Text port.",
+      "warning": "Output is text and cannot be used in arithmetic calculations directly. Decimal places range from 0 to 6."
     },
     {
       "type": "VariableNode",
-      "purpose": "الأساس الداخلي لمراجع المتغيرات.",
-      "usage": "أنشئ المتغيرات من لوحة متغيرات المرحلة لا هذه العقدة.",
-      "example": "استخدم مرجع المتغير الصحيح ← قراءة.",
-      "warning": "غير مخصصة للاستخدام المباشر."
+      "purpose": "Base implementation of variable references, used internally by specific variable nodes.",
+      "usage": "Create Int, Float, or Bool variables from the Level Variables panel; do not create this base node directly.",
+      "example": "Use Integer Variable Reference -> Get Integer.",
+      "warning": "Not present in the right-click create menu; not intended as an independent user node."
     },
     {
       "type": "GetStringVariableValueNode",
-      "purpose": "يقرأ النص الحالي المخزن في متغير نصي.",
-      "usage": "وصّل مرجع المتغير النصي.",
-      "example": "متغير نصي ← قراءة ← عرض النص.",
-      "warning": "يعيد نصاً فارغاً إن لم يوصل."
+      "purpose": "Reads the current text stored in a shared string variable.",
+      "usage": "Connect variable input to a string variable reference; output provides the stored text.",
+      "example": "String Variable Reference -> Get String -> Display Text content.",
+      "warning": "Returns an empty string if unconnected. Reading does not execute write operations."
     },
     {
       "type": "SetStringVariableValueNode",
-      "purpose": "يعدّل متغيراً نصياً مشتركاً عند التفعيل.",
-      "usage": "وصّل المرجع والنص الجديد والمشغل.",
-      "example": "بدء اللعب ← تعيين نص الهدف.",
-      "warning": "عند الخطأ يتجه لمخرج الفشل."
+      "purpose": "Modifies a shared string variable upon trigger.",
+      "usage": "Connect variable reference, new text, and trigger input.",
+      "example": "On Game Start -> Set String; variable connected to 'Objective Text', new value set to 'Defend the Boss'.",
+      "warning": "If object is null, type mismatches, or input is out of bounds, failure output/default value is used."
     },
     {
       "type": "IntVariableArithmeticNode",
-      "purpose": "يجري الجمع أو الطرح أو الضرب أو القسمة أو الباقي مباشرة على متغير صحيح.",
-      "usage": "وصّل المرجع والمشغل واختر العملية.",
-      "example": "موت زومبي ← إضافة 1 للعداد.",
-      "warning": "القسمة على 0 تحول للفشل دون تغيير القيمة."
+      "purpose": "Performs add, subtract, multiply, divide, or modulo directly on a shared integer variable in one trigger.",
+      "usage": "Connect variable reference and trigger; select operation in node dropdown.",
+      "example": "Zombie Dies -> Int Variable Arithmetic; select 'Add', operand set to 1 to increment counter.",
+      "warning": "Division by zero or overflow routes to failure output, leaving original value unchanged. Integer division truncates towards 0. Default operand is 1 if empty."
     },
     {
       "type": "FloatVariableArithmeticNode",
-      "purpose": "يجري العمليات الحسابية مباشرة على متغير عشري.",
-      "usage": "وصّل المرجع والمشغل واختر العملية.",
-      "example": "موت زومبي ← إضافة 1.0.",
-      "warning": "القسمة على 0 تحول للفشل."
+      "purpose": "Performs add, subtract, multiply, divide, or modulo directly on a shared float variable in one trigger.",
+      "usage": "Connect variable reference and trigger; select operation in node dropdown.",
+      "example": "Zombie Dies -> Float Variable Arithmetic; select 'Add', operand set to 1.0 to increment counter.",
+      "warning": "Division by zero or overflow routes to failure output, leaving original value unchanged. Default operand is 1.0 if empty."
     },
     {
       "type": "PowerNode",
-      "purpose": "يحسب الأس لعدد.",
-      "usage": "وصّل الأساس والأس.",
-      "example": "2 أس 3 = 8.",
-      "warning": "النتائج غير الصالحة تعيد 0 وValid=False."
+      "purpose": "Calculates power of a number.",
+      "usage": "Connect base value and exponent; output provides power result.",
+      "example": "Base 2, Exponent 3 -> Power result 8.",
+      "warning": "For logarithmic operations use the Logarithm node. Unrepresentable results return 0 with Valid=False."
     },
     {
       "type": "LogarithmNode",
-      "purpose": "يحسب اللوغاريتم بأساس محدد.",
-      "usage": "وصّل القيمة والأساس.",
-      "example": "لوغاريتم 8 للأساس 2 = 3.",
-      "warning": "يتطلب قيمة وأساساً > 0 وأساساً ≠ 1."
+      "purpose": "Calculates logarithm with a specified base for finite floats.",
+      "usage": "Connect value and base; output provides logarithm result.",
+      "example": "Value 8, Base 2 -> Logarithm result 3.",
+      "warning": "Logarithm requires value and base > 0, base != 1. Unrepresentable results return 0 with Valid=False."
     },
     {
       "type": "IntToBoolNode",
-      "purpose": "يحسب 0 كـ False وأي عدد غير صفري كـ True.",
-      "usage": "وصّل الصحيح والمخرج بشرط التفرع.",
-      "example": "العداد ← منطقي ← تفرع.",
-      "warning": "الأعداد السالبة تعيد True أيضاً."
+      "purpose": "Evaluates 0 as False, and any other non-zero integer as True.",
+      "usage": "Connect integer to input; output boolean connects to branch conditions.",
+      "example": "Integer Count -> Int to Bool -> Branch Condition.",
+      "warning": "Negative numbers also evaluate to True."
     },
     {
       "type": "FloatToBoolNode",
-      "purpose": "يحسب 0.0 كـ False وأي عشري منتهٍ غير صفري كـ True.",
-      "usage": "وصّل العشري والمخرج بالتفرع.",
-      "example": "قيمة ← منطقي ← تفرع.",
-      "warning": "NaN واللانهاية تعيد False."
+      "purpose": "Evaluates 0.0 as False, and other finite non-zero floats as True.",
+      "usage": "Connect float to input; output boolean connects to branch conditions.",
+      "example": "Float Value -> Float to Bool -> Branch Condition.",
+      "warning": "Float NaN and Infinity both evaluate to False. Negative numbers evaluate to True."
     },
     {
       "type": "IntToStringNode",
-      "purpose": "يحول عدداً صحيحاً إلى نص مقروء.",
-      "usage": "وصّل الصحيح والمخرج بعرض النص.",
-      "example": "صحيح ← نص ← تعيين نص.",
-      "warning": "تنسيق عشري قياسي."
+      "purpose": "Converts an integer to readable text.",
+      "usage": "Connect integer to input; string output connects to text display nodes.",
+      "example": "Integer -> Int to String -> Set String.",
+      "warning": "Numbers use fixed-point decimal format."
     },
     {
       "type": "StringToIntNode",
-      "purpose": "يحلل نصاً إلى عدد صحيح مع حالة النجاح.",
-      "usage": "أدخل النص وافحص مخرج Valid أولاً.",
-      "example": "«25» ← 25 شمساً.",
-      "warning": "النص الفارغ أو الخاطئ يعيد 0 وValid=False."
+      "purpose": "Parses a string into an integer, outputting the result and whether parsing succeeded.",
+      "usage": "Connect string input; output provides integer value and IsValid boolean.",
+      "example": "String '25' -> String to Int -> Sun Amount; check Valid output first.",
+      "warning": "Empty, invalid, or out-of-range strings return default 0 with Valid=False. For ASCII conversion use String to ASCII node."
     },
     {
       "type": "StringToFloatNode",
-      "purpose": "يحلل نصاً إلى عدد عشري مع حالة النجاح.",
-      "usage": "أدخل النص وافحص Valid.",
-      "example": "«1.5» ← مدة المؤقت.",
-      "warning": "النص غير الرقمي يعيد 0.0 وValid=False."
+      "purpose": "Parses a string into a float, outputting the result and whether parsing succeeded.",
+      "usage": "Connect string input; output provides float value and IsValid boolean.",
+      "example": "String '1.5' -> String to Float -> Timer Duration; check Valid output first.",
+      "warning": "Empty or non-numeric strings return default 0.0 with Valid=False."
     },
     {
       "type": "PlantTypeToStringNode",
-      "purpose": "يحول تعداد نوع نبتة إلى نص.",
-      "usage": "أدخل نوع النبتة.",
-      "example": "نوع نبتة ← نص ← تعيين نص.",
-      "warning": "يخرج المعرّف الداخلي لا الاسم المترجم."
+      "purpose": "Converts a plant type enum to readable text.",
+      "usage": "Connect plant type input; output string provides enum identifier name.",
+      "example": "Plant Type -> Plant Type to String -> Set String.",
+      "warning": "Outputs internal enum member name (e.g., 'Peashooter'), not localized display name."
     },
     {
       "type": "StringToPlantTypeNode",
-      "purpose": "يحلل نصاً إلى نوع نبتة مع صلاحيته.",
-      "usage": "أدخل النص وافحص Valid.",
-      "example": "«Peashooter» ← زرع نبتة.",
-      "warning": "الاسم الخاطئ يعيد Valid=False."
+      "purpose": "Parses a string or enum name into a plant type, outputting the type and validity.",
+      "usage": "Connect string to input; output provides Plant Type and IsValid boolean.",
+      "example": "String 'Peashooter' -> String to Plant Type -> Spawn Plant; check Valid output first.",
+      "warning": "Blank, invalid names, or unrecognized IDs return default with Valid=False."
     },
     {
       "type": "ZombieTypeToStringNode",
-      "purpose": "يحول تعداد نوع زومبي إلى نص.",
-      "usage": "أدخل نوع الزومبي.",
-      "example": "نوع زومبي ← نص ← تعيين نص.",
-      "warning": "يخرج المعرّف الداخلي لا الاسم المترجم."
+      "purpose": "Converts a zombie type enum to readable text.",
+      "usage": "Connect zombie type input; output string provides enum identifier name.",
+      "example": "Zombie Type -> Zombie Type to String -> Set String.",
+      "warning": "Outputs internal enum member name (e.g., 'Zombie'), not localized display name."
     },
     {
       "type": "StringToZombieTypeNode",
-      "purpose": "يحلل نصاً إلى نوع زومبي مع صلاحيته.",
-      "usage": "أدخل النص وافحص Valid.",
-      "example": "«Zombie» ← توليد زومبي.",
-      "warning": "الاسم الخاطئ يعيد Valid=False."
+      "purpose": "Parses a string or enum name into a zombie type, outputting the type and validity.",
+      "usage": "Connect string to input; output provides Zombie Type and IsValid boolean.",
+      "example": "String 'Zombie' -> String to Zombie Type -> Spawn Zombie; check Valid output first.",
+      "warning": "Blank, invalid names, or unrecognized IDs return default with Valid=False."
     },
     {
       "type": "StringToAsciiNode",
-      "purpose": "يقرأ رمز ASCII للحرف في فهرس محدد (من 0).",
-      "usage": "وصّل النص والفهرس.",
-      "example": "«A» فهرس 0 ← 65.",
-      "warning": "يقبل رموز ASCII من 0 إلى 127 فقط."
+      "purpose": "Reads the ASCII code of a character at the specified index in a string (0-indexed).",
+      "usage": "Connect string and index; output provides integer ASCII code.",
+      "example": "String 'A', Index 0 -> ASCII 65.",
+      "warning": "Only accepts ASCII characters 0 - 127. Non-ASCII characters return Valid=False."
     },
     {
       "type": "AsciiToStringNode",
-      "purpose": "يحول رمز ASCII (0–127) إلى حرف واحد.",
-      "usage": "أدخل رمز ASCII.",
-      "example": "65 ← «A».",
-      "warning": "خارج النطاق يعيد نصاً فارغاً."
+      "purpose": "Converts an ASCII code (0 - 127) into a single-character string.",
+      "usage": "Connect integer ASCII code; output provides single-character string.",
+      "example": "ASCII 65 -> 'A'.",
+      "warning": "Out-of-range values return empty string. Control characters may be invisible."
     },
     {
       "type": "AppendIntListNode",
-      "purpose": "يضيف عدداً صحيحاً لنهاية قائمة مشتركة.",
-      "usage": "وصّل قائمة الصحيح والقيمة والمشغل.",
-      "example": "بدء اللعب ← إضافة عنصر لقائمة المكافآت.",
-      "warning": "الحد 512 عنصراً؛ فهرسة من 0."
+      "purpose": "Appends an integer value to a shared list.",
+      "usage": "Create an integer list in Level Variables and drag to canvas; connect list port to this node and trigger to append.",
+      "example": "On Game Start -> Append Int List; list connected to 'Reward Pool', value connected to constant or calculated int.",
+      "warning": "0-indexed. Maximum 512 items. Type mismatch or out of bounds triggers failure output without modifying the list."
     },
     {
       "type": "InsertIntListNode",
-      "purpose": "يدرج عدداً صحيحاً في فهرس محدد من القائمة.",
-      "usage": "وصّل القائمة والفهرس والقيمة والمشغل.",
-      "example": "إدراج في الفهرس 0.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Inserts an integer value into a shared list at the specified index.",
+      "usage": "Create an integer list in Level Variables and drag to canvas; connect list port, index, value, and trigger.",
+      "example": "On Game Start -> Insert Int List; list connected to 'Reward Pool', index 0, value connected to int.",
+      "warning": "0-indexed. Insert allows index equal to length (appends to end). Maximum 512 items. Type mismatch or out of bounds triggers failure without modifying the list."
     },
     {
       "type": "ReplaceIntListNode",
-      "purpose": "يستبدل عدداً صحيحاً في فهرس موجود بالقائمة.",
-      "usage": "وصّل القائمة والفهرس والقيمة والمشغل.",
-      "example": "استبدال الفهرس 0 بقيمة جديدة.",
-      "warning": "يجب أن يكون الفهرس موجوداً مسبقاً."
+      "purpose": "Replaces an integer value at the specified index in a shared list.",
+      "usage": "Create an integer list in Level Variables and drag to canvas; connect list port, index, value, and trigger.",
+      "example": "On Game Start -> Replace Int List; list connected to 'Reward Pool', index 0, new value.",
+      "warning": "0-indexed. The index must already exist. Maximum 512 items. Type mismatch or out of bounds triggers failure without modifying the list."
     },
     {
       "type": "GetIntListItemNode",
-      "purpose": "يقرأ العدد الصحيح في فهرس محدد من القائمة.",
-      "usage": "وصّل القائمة والفهرس.",
-      "example": "جلب العنصر 0 ← كسب شمس.",
-      "warning": "خارج الحدود يعطي Valid=False."
+      "purpose": "Reads the value at the specified index in a shared integer list.",
+      "usage": "Connect list and index inputs; output provides the integer value and IsValid boolean.",
+      "example": "List 'Reward Amounts' -> Get Int List Item (Index 0) -> Gain Sun.",
+      "warning": "0-indexed. If type mismatches or index is out of bounds, Valid is False."
     },
     {
       "type": "FindIntListValueNode",
-      "purpose": "يخرج أول فهرس لقيمة مطابقة وما إذا كانت موجودة.",
-      "usage": "وصّل القائمة والقيمة.",
-      "example": "البحث عن 1 ← Contains ← تفرع.",
-      "warning": "يعيد -1 وContains=False إذا لم توجد."
+      "purpose": "Outputs the first index of a matching value, and whether the list contains that value.",
+      "usage": "Connect list and value to inputs; output provides index and Contains boolean.",
+      "example": "List 'Completed Quests' and value 1 -> Find Int List Value -> Contains port connects to Branch Condition.",
+      "warning": "Returns index -1 and Contains=False if not found."
     },
     {
       "type": "AppendFloatListNode",
-      "purpose": "يضيف عدداً عشرياً لقائمة مشتركة.",
-      "usage": "وصّل القائمة والقيمة والمشغل.",
-      "example": "إضافة معامل سرعة.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Appends a float value to a shared list.",
+      "usage": "Create a float list in Level Variables and drag to canvas; connect list port to this node and trigger to append.",
+      "example": "On Game Start -> Append Float List; list connected to 'Speed Multipliers', value connected to float.",
+      "warning": "0-indexed. Maximum 512 items. Type mismatch or out of bounds triggers failure without modifying the list."
     },
     {
       "type": "InsertFloatListNode",
-      "purpose": "يدرج عدداً عشرياً في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس والقيمة والمشغل.",
-      "example": "إدراج في الفهرس 0.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Inserts a float value into a shared list at the specified index.",
+      "usage": "Create a float list in Level Variables and drag to canvas; connect list port, index, value, and trigger.",
+      "example": "On Game Start -> Insert Float List; list connected to 'Cooldowns', index 0, value connected to float.",
+      "warning": "0-indexed. Insert allows index equal to length (appends to end). Maximum 512 items."
     },
     {
       "type": "ReplaceFloatListNode",
-      "purpose": "يستبدل عدداً عشرياً في فهرس موجود.",
-      "usage": "وصّل القائمة والفهرس والقيمة والمشغل.",
-      "example": "استبدال الفهرس 0.",
-      "warning": "يجب وجود الفهرس مسبقاً."
+      "purpose": "Replaces a float value at the specified index in a shared list.",
+      "usage": "Create a float list in Level Variables and drag to canvas; connect list port, index, value, and trigger.",
+      "example": "On Game Start -> Replace Float List; list connected to 'Values', index 0, new value.",
+      "warning": "0-indexed. The index must already exist. Maximum 512 items."
     },
     {
       "type": "GetFloatListItemNode",
-      "purpose": "يقرأ العدد العشري في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس.",
-      "example": "جلب الفهرس 0 ← ضبط السرعة.",
-      "warning": "خارج الحدود يعطي Valid=False."
+      "purpose": "Reads the value at the specified index in a shared float list.",
+      "usage": "Connect list and index inputs; output provides float value and IsValid boolean.",
+      "example": "List 'Speeds' -> Get Float List Item (Index 0) -> Set Speed.",
+      "warning": "0-indexed; Valid is False if type mismatches or index is out of bounds."
     },
     {
       "type": "FindFloatListValueNode",
-      "purpose": "يبحث عن أول فهرس لقيمة عشرية مطابقة.",
-      "usage": "وصّل القائمة والقيمة.",
-      "example": "البحث عن 1.5 ← تفرع.",
-      "warning": "يطابق المساواة الدقيقة فقط."
+      "purpose": "Outputs the first index of a matching float value, and whether the list contains that value.",
+      "usage": "Connect list and float value to inputs; output provides index and Contains boolean.",
+      "example": "List 'Factors' and value 1.5 -> Find Float List Value -> Contains port connects to Branch.",
+      "warning": "Returns index -1 and Contains=False if not found. Floats use exact equality comparison."
     },
     {
       "type": "AppendBoolListNode",
-      "purpose": "يضيف قيمة منطقية لقائمة مشتركة.",
-      "usage": "وصّل القائمة والقيمة والمشغل.",
-      "example": "إضافة علم للقائمة.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Appends a boolean value to a shared list.",
+      "usage": "Create a boolean list in Level Variables and drag to canvas; connect list port to this node and trigger to append.",
+      "example": "On Game Start -> Append Bool List; list connected to 'Flags', value connected to bool.",
+      "warning": "0-indexed. Maximum 512 items."
     },
     {
       "type": "InsertBoolListNode",
-      "purpose": "يدرج قيمة منطقية في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس والقيمة والمشغل.",
-      "example": "إدراج true في 0.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Inserts a boolean value into a shared list at the specified index.",
+      "usage": "Connect list port, index, value, and trigger to insert.",
+      "example": "On Game Start -> Insert Bool List; list connected to 'Flags', index 0, value true.",
+      "warning": "0-indexed. Insert allows index equal to length. Maximum 512 items."
     },
     {
       "type": "ReplaceBoolListNode",
-      "purpose": "يستبدل قيمة منطقية في فهرس موجود.",
-      "usage": "وصّل القائمة والفهرس والقيمة والمشغل.",
-      "example": "استبدال 0 بـ false.",
-      "warning": "يجب وجود الفهرس مسبقاً."
+      "purpose": "Replaces a boolean value at the specified index in a shared list.",
+      "usage": "Connect list port, index, value, and trigger to replace.",
+      "example": "Event -> Replace Bool List; list connected to 'Flags', index 0, value false.",
+      "warning": "0-indexed. Index must already exist. Maximum 512 items."
     },
     {
       "type": "GetBoolListItemNode",
-      "purpose": "يقرأ القيمة المنطقية في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس.",
-      "example": "جلب الفهرس 0 ← شرط التفرع.",
-      "warning": "خارج الحدود يعطي Valid=False."
+      "purpose": "Reads the boolean at the specified index in a shared list.",
+      "usage": "Connect list and index inputs; output provides boolean value and IsValid boolean.",
+      "example": "List 'Flags' -> Get Bool List Item (Index 0) -> Branch Condition.",
+      "warning": "0-indexed. Valid is False if type mismatches or index is out of bounds."
     },
     {
       "type": "FindBoolListValueNode",
-      "purpose": "يبحث عن أول فهرس لقيمة منطقية مطابقة.",
-      "usage": "وصّل القائمة والقيمة.",
-      "example": "البحث عن true ← تفرع.",
-      "warning": "يعيد -1 وContains=False إن لم توجد."
+      "purpose": "Outputs the first index of a matching boolean value, and whether the list contains that value.",
+      "usage": "Connect list and boolean value to inputs; output provides index and Contains boolean.",
+      "example": "List 'Flags' and value true -> Find Bool List Value -> Contains port connects to Branch.",
+      "warning": "Returns index -1 and Contains=False if not found."
     },
     {
       "type": "AppendStringListNode",
-      "purpose": "يضيف نصاً لقائمة مشتركة.",
-      "usage": "وصّل القائمة والنص والمشغل.",
-      "example": "إضافة اسم مهمة للقائمة.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Appends a string value to a shared list.",
+      "usage": "Create a string list in Level Variables and drag to canvas; connect list port to this node and trigger to append.",
+      "example": "On Game Start -> Append String List; list connected to 'Quest Names', value connected to string.",
+      "warning": "0-indexed. Maximum 512 items."
     },
     {
       "type": "InsertStringListNode",
-      "purpose": "يدرج نصاً في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس والنص والمشغل.",
-      "example": "إدراج حوار في الفهرس 0.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Inserts a string value into a shared list at the specified index.",
+      "usage": "Connect list port, index, value, and trigger to insert.",
+      "example": "Event -> Insert String List; list connected to 'Dialogues', index 0, value string.",
+      "warning": "0-indexed. Insert allows index equal to length. Maximum 512 items."
     },
     {
       "type": "ReplaceStringListNode",
-      "purpose": "يستبدل نصاً في فهرس موجود.",
-      "usage": "وصّل القائمة والفهرس والنص والمشغل.",
-      "example": "تحديث نص في الفهرس 0.",
-      "warning": "يجب وجود الفهرس مسبقاً."
+      "purpose": "Replaces a string value at the specified index in a shared list.",
+      "usage": "Connect list port, index, value, and trigger to replace.",
+      "example": "Event -> Replace String List; list connected to 'Dialogues', index 0, new value.",
+      "warning": "0-indexed. Index must already exist. Maximum 512 items."
     },
     {
       "type": "GetStringListItemNode",
-      "purpose": "يقرأ النص في فهرس محدد من القائمة.",
-      "usage": "وصّل القائمة والفهرس.",
-      "example": "جلب حوار 0 ← عرض النص.",
-      "warning": "خارج الحدود يعطي Valid=False."
+      "purpose": "Reads the string at the specified index in a shared list.",
+      "usage": "Connect list and index inputs; output provides string value and IsValid boolean.",
+      "example": "List 'Dialogues' -> Get String List Item (Index 0) -> Display Text.",
+      "warning": "0-indexed. Valid is False if type mismatches or index is out of bounds."
     },
     {
       "type": "FindStringListValueNode",
-      "purpose": "يبحث عن أول فهرس لنص مطابق.",
-      "usage": "وصّل القائمة والنص.",
-      "example": "البحث عن Boss ← تفرع.",
-      "warning": "المقارنة حساسة لحالة الأحرف."
+      "purpose": "Outputs the first index of a matching string value, and whether the list contains that value.",
+      "usage": "Connect list and string value to inputs; output provides index and Contains boolean.",
+      "example": "List 'Completed Tasks' and value 'Boss' -> Find String List Value -> Contains connects to Branch.",
+      "warning": "Returns index -1 and Contains=False if not found. String comparison is case-sensitive."
     },
     {
       "type": "AppendPlantTypeListNode",
-      "purpose": "يضيف نوع نبتة لقائمة مشتركة.",
-      "usage": "وصّل القائمة ونوع النبتة والمشغل.",
-      "example": "إضافة نوع لمجموعة البذور.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Appends a plant type value to a shared list.",
+      "usage": "Create a plant type list in Level Variables and drag to canvas; connect list port to this node and trigger to append.",
+      "example": "On Game Start -> Append Plant Type List; list connected to 'Seed Pool', value connected to plant type.",
+      "warning": "0-indexed. Maximum 512 items."
     },
     {
       "type": "InsertPlantTypeListNode",
-      "purpose": "يدرج نوع نبتة في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس والنوع والمشغل.",
-      "example": "إدراج في 0.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Inserts a plant type value into a shared list at the specified index.",
+      "usage": "Connect list port, index, value, and trigger to insert.",
+      "example": "Event -> Insert Plant Type List; list connected to 'Seed Pool', index 0, value plant type.",
+      "warning": "0-indexed. Insert allows index equal to length. Maximum 512 items."
     },
     {
       "type": "ReplacePlantTypeListNode",
-      "purpose": "يستبدل نوع نبتة في فهرس موجود.",
-      "usage": "وصّل القائمة والفهرس والنوع والمشغل.",
-      "example": "تبديل العنصر 0.",
-      "warning": "يجب وجود الفهرس مسبقاً."
+      "purpose": "Replaces a plant type value at the specified index in a shared list.",
+      "usage": "Connect list port, index, value, and trigger to replace.",
+      "example": "Event -> Replace Plant Type List; list connected to 'Seed Pool', index 0, new value.",
+      "warning": "0-indexed. Index must already exist. Maximum 512 items."
     },
     {
       "type": "GetPlantTypeListItemNode",
-      "purpose": "يقرأ نوع النبتة في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس.",
-      "example": "جلب العنصر 0 ← إضافة بطاقة.",
-      "warning": "خارج الحدود يعطي Valid=False."
+      "purpose": "Reads the plant type at the specified index in a shared list.",
+      "usage": "Connect list and index inputs; output provides plant type and IsValid boolean.",
+      "example": "List 'Seed Pool' -> Get Plant Type List Item (Index 0) -> Add Seed Card.",
+      "warning": "0-indexed. Valid is False if type mismatches or index is out of bounds."
     },
     {
       "type": "FindPlantTypeListValueNode",
-      "purpose": "يبحث عن أول فهرس لنوع نبتة مطابق.",
-      "usage": "وصّل القائمة ونوع النبتة.",
-      "example": "فحص قائمة المحظورات ← تفرع.",
-      "warning": "يعيد -1 وContains=False إن لم يوجد."
+      "purpose": "Outputs the first index of a matching plant type value, and whether the list contains that value.",
+      "usage": "Connect list and plant type to inputs; output provides index and Contains boolean.",
+      "example": "List 'Banned Plants' and value Peashooter -> Find Plant Type List Value -> Contains connects to Branch.",
+      "warning": "Returns index -1 and Contains=False if not found."
     },
     {
       "type": "AppendZombieTypeListNode",
-      "purpose": "يضيف نوع زومبي لقائمة مشتركة.",
-      "usage": "وصّل القائمة ونوع الزومبي والمشغل.",
-      "example": "إضافة نوع لقائمة الظهور.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Appends a zombie type value to a shared list.",
+      "usage": "Create a zombie type list in Level Variables and drag to canvas; connect list port to this node and trigger to append.",
+      "example": "On Game Start -> Append Zombie Type List; list connected to 'Spawn Pool', value connected to zombie type.",
+      "warning": "0-indexed. Maximum 512 items."
     },
     {
       "type": "InsertZombieTypeListNode",
-      "purpose": "يدرج نوع زومبي في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس والنوع والمشغل.",
-      "example": "إدراج في 0.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Inserts a zombie type value into a shared list at the specified index.",
+      "usage": "Connect list port, index, value, and trigger to insert.",
+      "example": "Event -> Insert Zombie Type List; list connected to 'Spawn Pool', index 0, value zombie type.",
+      "warning": "0-indexed. Insert allows index equal to length. Maximum 512 items."
     },
     {
       "type": "ReplaceZombieTypeListNode",
-      "purpose": "يستبدل نوع زومبي في فهرس موجود.",
-      "usage": "وصّل القائمة والفهرس والنوع والمشغل.",
-      "example": "تبديل العنصر 0.",
-      "warning": "يجب وجود الفهرس مسبقاً."
+      "purpose": "Replaces a zombie type value at the specified index in a shared list.",
+      "usage": "Connect list port, index, value, and trigger to replace.",
+      "example": "Event -> Replace Zombie Type List; list connected to 'Spawn Pool', index 0, new value.",
+      "warning": "0-indexed. Index must already exist. Maximum 512 items."
     },
     {
       "type": "GetZombieTypeListItemNode",
-      "purpose": "يقرأ نوع الزومبي في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس.",
-      "example": "جلب العنصر 0 ← توليد زومبي.",
-      "warning": "خارج الحدود يعطي Valid=False."
+      "purpose": "Reads the zombie type at the specified index in a shared list.",
+      "usage": "Connect list and index inputs; output provides zombie type and IsValid boolean.",
+      "example": "List 'Wave Zombies' -> Get Zombie Type List Item (Index 0) -> Spawn Zombie.",
+      "warning": "0-indexed. Valid is False if type mismatches or index is out of bounds."
     },
     {
       "type": "FindZombieTypeListValueNode",
-      "purpose": "يبحث عن أول فهرس لنوع زومبي مطابق.",
-      "usage": "وصّل القائمة ونوع الزومبي.",
-      "example": "البحث عن العملاق ← تفرع.",
-      "warning": "يعيد -1 وContains=False إن لم يوجد."
+      "purpose": "Outputs the first index of a matching zombie type value, and whether the list contains that value.",
+      "usage": "Connect list and zombie type to inputs; output provides index and Contains boolean.",
+      "example": "List 'Special Zombies' and value Gargantuar -> Find Zombie Type List Value -> Contains connects to Branch.",
+      "warning": "Returns index -1 and Contains=False if not found."
     },
     {
       "type": "AppendObjectListNode",
-      "purpose": "يضيف مرجع كائن لقائمة مشتركة.",
-      "usage": "وصّل القائمة والكائن والمشغل.",
-      "example": "إضافة كائن لقائمة الكائنات.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Appends an object reference to a shared list.",
+      "usage": "Create an object list in Level Variables and drag to canvas; connect list port to this node and trigger to append.",
+      "example": "On Game Start -> Append Object List; list connected to 'Object Pool', value connected to object reference.",
+      "warning": "0-indexed. Maximum 512 items."
     },
     {
       "type": "InsertObjectListNode",
-      "purpose": "يدرج مرجع كائن في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس والكائن والمشغل.",
-      "example": "إدراج في 0.",
-      "warning": "الحد 512 عنصراً."
+      "purpose": "Inserts an object reference into a shared list at the specified index.",
+      "usage": "Connect list port, index, value, and trigger to insert.",
+      "example": "Event -> Insert Object List; list connected to 'Objects', index 0, value object reference.",
+      "warning": "0-indexed. Insert allows index equal to length. Maximum 512 items."
     },
     {
       "type": "ReplaceObjectListNode",
-      "purpose": "يستبدل مرجع كائن في فهرس موجود.",
-      "usage": "وصّل القائمة والفهرس والكائن والمشغل.",
-      "example": "تبديل العنصر 0.",
-      "warning": "يجب وجود الفهرس مسبقاً."
+      "purpose": "Replaces an object reference at the specified index in a shared list.",
+      "usage": "Connect list port, index, value, and trigger to replace.",
+      "example": "Event -> Replace Object List; list connected to 'Objects', index 0, new object reference.",
+      "warning": "0-indexed. Index must already exist. Maximum 512 items."
     },
     {
       "type": "GetObjectListItemNode",
-      "purpose": "يقرأ مرجع الكائن في فهرس محدد.",
-      "usage": "وصّل القائمة والفهرس.",
-      "example": "جلب 0 ← تدمير الكائن.",
-      "warning": "يعيد null إذا دُمّر الكائن."
+      "purpose": "Reads the object reference at the specified index in a shared list.",
+      "usage": "Connect list and index inputs; output provides object reference and IsValid boolean.",
+      "example": "List 'Spawned Markers' -> Get Object List Item (Index 0) -> Destroy Event Object.",
+      "warning": "0-indexed; Valid is False if type mismatches or index is out of bounds. Returns null if object was destroyed."
     },
     {
       "type": "FindObjectListValueNode",
-      "purpose": "يبحث عن أول فهرس لمرجع كائن مطابق.",
-      "usage": "وصّل القائمة والكائن.",
-      "example": "البحث عن الكائن ← تفرع.",
-      "warning": "يعيد -1 وContains=False إن لم يوجد."
+      "purpose": "Outputs the first index of a matching object reference, and whether the list contains that object.",
+      "usage": "Connect list and object to inputs; output provides index and Contains boolean.",
+      "example": "List 'Tracked Objects' and object reference -> Find Object List Value -> Contains connects to Branch.",
+      "warning": "Returns index -1 and Contains=False if not found."
     },
     {
       "type": "GetListLengthNode",
-      "purpose": "يقرأ العدد الحالي لعناصر قائمة مشتركة.",
-      "usage": "وصّل القائمة لقراءة الطول الصحيح.",
-      "example": "طول القائمة == 0 ← تفرع.",
-      "warning": "يعيد 0 إذا كانت فارغة أو غير موصولة."
+      "purpose": "Reads the current number of elements in a shared list.",
+      "usage": "Connect list input; output provides integer length.",
+      "example": "List -> List Length -> Integer Compare (Equal to 0) -> Branch.",
+      "warning": "Returns 0 if unconnected or empty."
     },
     {
       "type": "RemoveListItemNode",
-      "purpose": "يزيل العنصر في الفهرس المحدد ويزيح البقية.",
-      "usage": "وصّل القائمة والفهرس والمشغل.",
-      "example": "حذف الفهرس 0 بعد أخذ المكافأة.",
-      "warning": "خارج الحدود يوجه لمخرج الفشل."
+      "purpose": "Removes the element at the specified index, shifting subsequent elements forward.",
+      "usage": "Connect list, index, and trigger to remove item.",
+      "example": "Claim Reward -> Remove List Item (Index 0); next element becomes index 0.",
+      "warning": "0-indexed; routes to failure output if index is out of bounds."
     },
     {
       "type": "CopyListValuesNode",
-      "purpose": "ينسخ محتويات قائمة مصدر إلى قائمة هدف مستقلة.",
-      "usage": "وصّل المصدر والهدف والمشغل.",
-      "example": "نسخ قائمة المكافآت الافتراضية للحالية.",
-      "warning": "يجب تطابق نوع العناصر."
+      "purpose": "Replaces the target list's contents with the source list; both containers remain independent afterwards.",
+      "usage": "Connect source list, target list, and trigger.",
+      "example": "Phase Start -> Copy List: Default Reward Pool copied to Current Reward Pool.",
+      "warning": "Element types must match. Copies container values; object elements still point to the same scene objects without cloning."
     },
     {
       "type": "ClearListValuesNode",
-      "purpose": "يفرغ جميع عناصر قائمة مشتركة.",
-      "usage": "وصّل القائمة والمشغل.",
-      "example": "بداية جولة ← مسح قائمة الأهداف.",
-      "warning": "يظهر التغييـر فوراً لكل العُقد المرتبطة."
+      "purpose": "Clears all elements from a shared list.",
+      "usage": "Connect list and trigger to clear.",
+      "example": "New Round Starts -> Clear List 'Defeated Targets This Round'.",
+      "warning": "All nodes referencing the same list immediately see an empty list."
     },
     {
       "type": "GetAllZombiesNode",
-      "purpose": "يلتقط قائمة بكل الزومبي الأحياء حالياً على المرج.",
-      "usage": "وصّل المخرج بـ For Each Zombie.",
-      "example": "كل الزومبي ← تكرار ← تطبيق التبريد.",
-      "warning": "لقطة لحظية لا تتعقب لاحقاً، وتشمل المنوّمين."
+      "purpose": "Captures a snapshot of all currently alive zombies on the lawn board.",
+      "usage": "Connect output to For Each Zombie list to process all alive zombies.",
+      "example": "All Zombies -> For Each Zombie -> Set Zombie Status (Chill).",
+      "warning": "Only enumerates zombies at the moment of reading; does not continuously track. Includes both enemy and charmed zombies; filter with Zombie Split if needed."
     },
     {
       "type": "ForEachZombieNode",
-      "purpose": "يمر على كل زومبي حي في القائمة بالتتابع ثم يفعل Completed.",
-      "usage": "وصّل قائمة الزومبي والمشغل وجسم الحلقة.",
-      "example": "تكرار ← تعديل حالة ← انتهاء ← عرض نص.",
-      "warning": "القائمة المنسوخة لا تتغير بقتل أو توليد أثناء الحلقة."
+      "purpose": "Outputs each alive zombie in the list sequentially, then triggers Completed when finished.",
+      "usage": "Connect zombie list and trigger; 'Loop' output executes actions for each zombie; 'Completed' output triggers when done.",
+      "example": "All Zombies -> Zombie List; Loop -> Modify Zombie Status; Completed -> Display Text.",
+      "warning": "The input list is shallow-copied once; killing or spawning zombies during the loop will not alter the current set."
     },
     {
       "type": "SetZombieStatusNode",
-      "purpose": "يضبط الحالة أو المدة أو التكدسات على زومبي.",
-      "usage": "اختر الحالة وأدخل الثواني أو التكدسات.",
-      "example": "تبريد 5ث ← تفعيل.",
-      "warning": "يحترم المناعات والقواعد؛ القيمة 0 تزيل الحالة."
+      "purpose": "Sets the specified status, duration in seconds, or stacks on a zombie.",
+      "usage": "Select status from dropdown. For Chill, Poison, Freeze, and Teleport, enter seconds. For Enraged/Ember, enter 0 to clear or positive to enable. For Garlic/Kelp/Freeze stacks, enter target stacks.",
+      "example": "Select Chill, Value 5 -> Chills target zombie for 5 seconds upon trigger.",
+      "warning": "Uses native game status logic, honoring immunities, reactions, and freeze rules. Value 0 removes status."
     },
     {
       "type": "GetZombieStatusNode",
-      "purpose": "يقرأ الثواني المتبقية أو التفعيل أو التكدسات لحالة على زومبي.",
-      "usage": "اختر الحالة ووصّل الزومبي.",
-      "example": "تكدسات الصقيع ≥ 50.",
-      "warning": "الكائن الفارغ يعيد 0 وFalse."
+      "purpose": "Reads remaining seconds, active flag, or stack count of a specified status on a zombie.",
+      "usage": "Select status and connect zombie object input; output provides numeric value and IsActive boolean.",
+      "example": "Select Freeze Stacks -> Float Compare (Greater Than or Equal to 50).",
+      "warning": "Enraged/Ember returns 1 or 0; Chill/Poison/Freeze/Teleport returns remaining seconds; others return stack counts. Null object returns 0/false."
     },
     {
       "type": "CursePlantNode",
-      "purpose": "يطبق قدراً من العائق على نبتة أو يزيلها بالقيمة 0.",
-      "usage": "وصّل النبتة وأدخل القيمة والمشغل.",
-      "example": "إضافة 50 عائق للنبتة.",
-      "warning": "العائق تنمو مع الوقت وقد تكون قاتلة؛ 0 يزيلها."
+      "purpose": "Applies a specified amount of curse to a plant, or clears it with value 0.",
+      "usage": "Connect target plant and trigger; enter curse value.",
+      "example": "Curse Value 50 -> Adds 50 curse to the target plant.",
+      "warning": "Uses native game curse mechanics; curse grows over time and can be lethal. Positive values add curse; 0 clears curse."
     },
     {
       "type": "SilencePlantNode",
-      "purpose": "يوقف أفعال النبتة مؤقتاً وفق قواعد الصمت.",
-      "usage": "أدخل المدة بالثواني وخيار Force والمشغل.",
-      "example": "صمت 3ث، Force=False.",
-      "warning": "Force=True يتجاوز فحص المقاومة."
+      "purpose": "Pauses plant actions following standard plant silence rules.",
+      "usage": "Enter duration in seconds and Force flag; connect plant and trigger.",
+      "example": "Duration 3 seconds, Force False -> Attempts to silence following map and plant resistances.",
+      "warning": "Outputs Completed immediately upon successful application; outputs Failed if target is null, dead, immune, or duration is invalid. Force=True bypasses resistance checks."
     },
     {
       "type": "SetPlantAttackSpeedNode",
-      "purpose": "يحدد معامل سرعة الهجوم الإجمالي للنبتة (1.0 أساسي).",
-      "usage": "وصّل النبتة والقيمة والمشغل.",
-      "example": "معامل 2.0 يضاعف سرعة الهجوم.",
-      "warning": "النطاق: 0.01 إلى 100."
+      "purpose": "Overrides the total attack speed multiplier for the plant; 1.0 is base attack speed.",
+      "usage": "Connect plant, trigger, and multiplier value.",
+      "example": "Multiplier 2.0 causes attack cooldown to decrease twice as fast as base speed.",
+      "warning": "Allowed range: 0.01 to 100. Overrides current total bonus; subsequent buffs or Travel entries still stack. Specific attack animations and unique skills still obey their own rules."
     },
     {
       "type": "GetPlantAttackSpeedNode",
-      "purpose": "يقرأ معامل سرعة الهجوم الحالي والفاصل الأساسي لنبتة.",
-      "usage": "وصّل كائن النبتة.",
-      "example": "قراءة المعامل وضربه في 1.2.",
-      "warning": "إذا كان الكائن فارغاً يخرج الفشل."
+      "purpose": "Reads the current attack speed multiplier and base attack interval of a plant.",
+      "usage": "Connect plant object; outputs speed multiplier and base interval.",
+      "example": "Read multiplier, multiply by 1.2, then write to Set Plant Attack Speed.",
+      "warning": "If object is null or invalid, routes to failure output / default values."
     },
     {
       "type": "SetPlantAttributeCountdownNode",
-      "purpose": "يضبط عدّاد السمات الخاص بمهارات النبتة أو نموها أو هضمها.",
-      "usage": "أدخل الثواني المتبقية والقصوى (-1 للإبقاء).",
-      "example": "المتبقي 0، الأقصى 5.",
-      "warning": "لا يغير فواصل الهجوم العادية."
+      "purpose": "Sets the attribute countdown used for plant skills, growth, swallowing, etc.",
+      "usage": "Remaining seconds modifies current countdown; empty is treated as 0 (completes next frame). Max seconds -1 retains current cycle; non-negative values set future countdown cycle.",
+      "example": "Remaining Seconds 0, Max Seconds 5: triggers skill next frame, then uses 5 seconds for future cycles.",
+      "warning": "Only affects skills that use attribute countdowns; does not change normal attack intervals."
     },
     {
       "type": "GetPlantAttributeCountdownNode",
-      "purpose": "يقرأ العدّاد الحالي والأقصى لسمات النبتة.",
-      "usage": "وصّل كائن النبتة.",
-      "example": "عرض نص تبريد المهارة.",
-      "warning": "يعيد العدّاد الحالي كأقصى إن لم يوجد شريط تقدم."
+      "purpose": "Reads current attribute countdown and maximum seconds for a plant.",
+      "usage": "Connect plant object; returns current countdown and max seconds.",
+      "example": "Use to create attribute cooldown UI text or trigger conditional rules.",
+      "warning": "If no custom cycle was set and there is no progress bar, current countdown is returned as max seconds."
     },
     {
       "type": "TryPlantSuperSkillNode",
-      "purpose": "يحاول تفعيل القدرة القصوى لحبة القهوة الذهبية للنبتة مباشرة.",
-      "usage": "وصّل النبتة والمشغل.",
-      "example": "نقر نبتة ← تفعيل القدرة مجاناً.",
-      "warning": "لا يستهلك عملات؛ يفشل إن لم تمتلك النبتة قدرة قصوى."
+      "purpose": "Directly attempts to trigger a plant's Golden Coffee Bean Super Skill.",
+      "usage": "Connect target plant and trigger.",
+      "example": "Clicking a designated plant attempts to activate its Super Skill for free.",
+      "warning": "Calls SuperSkill directly without consuming coins, upgrading silver plants, or generating coin-spending procs. Routes to failure if plant has no super skill or cannot currently activate it."
     },
     {
       "type": "UpgradeEventPlantNode",
-      "purpose": "يرقّي نبتة محددة أو يمنح تأثير قوة النجمة.",
-      "usage": "حدد المستوى أو تفعيل قوة النجمة والمشغل.",
-      "example": "المستوى 2 ← ترقية مجانية.",
-      "warning": "المستوى المستهدف (0–3) يجب أن يفوق الحالي."
+      "purpose": "Upgrades a designated plant or grants Star Power effect.",
+      "usage": "Calls native plant upgrade or plugin enhancement logic.",
+      "example": "Target Tier 2, Plugin False -> Upgrades plant to Tier 2 for free.",
+      "warning": "Target tier 0 - 3 must be higher than current tier. If Star Power is true, calls StarUp; only succeeds on plants supporting Star Power."
     },
     {
       "type": "SetZombieStatsNode",
-      "purpose": "يضبط الصحة الأساسية أو القصوى أو الهجوم أو الدرع أو السرعة أو الحجم لزومبي.",
-      "usage": "اختر السمة ووصّل الزومبي وأدخل القيمة.",
-      "example": "السرعة الأساسية = 2.0.",
-      "warning": "جعل الصحة 0 يقتله؛ الحجم بين 0.1 و5.0 والسرعة 0–100."
+      "purpose": "Sets base HP, max HP, attack power, armor HP, base speed, or scale for a zombie.",
+      "usage": "Select stat to modify from dropdown, connect zombie object and enter value.",
+      "example": "Select Base Speed, enter 2.0; Chill speed multipliers still apply on top.",
+      "warning": "Setting base HP to 0 triggers normal death. Armor setting only affects existing armor. Scale is clamped between 0.1 and 5.0; speed is clamped between 0 and 100."
     },
     {
       "type": "GetZombieStatsNode",
-      "purpose": "يقرأ الصحة أو الهجوم أو الدرع أو السرعة أو الحجم لزومبي.",
-      "usage": "اختر السمة ووصّل الزومبي.",
-      "example": "الصحة الأساسية < 100.",
-      "warning": "الصحة الأساسية لا تشمل الدروع."
+      "purpose": "Reads base HP, max HP, attack power, armor HP, base speed, or scale of a zombie.",
+      "usage": "Select stat and connect zombie object; base HP does not include armors.",
+      "example": "Select Base HP -> Float Compare (Less Than 100).",
+      "warning": "If object is null or type mismatches, outputs failure / default values."
     },
     {
       "type": "GetMoneyAmountNode",
-      "purpose": "يقرأ العملات الحالية في المباراة الجارية.",
-      "usage": "وصّل المخرج بالمقارنات.",
-      "example": "العملات >= 1000 ← فتح المكافآت.",
-      "warning": "يخص عملات المباراة فقط لا المتجر."
+      "purpose": "Reads the current coins in the active lawn match.",
+      "usage": "Connect output to comparisons or variable setters.",
+      "example": "Coins >= 1000 unlocks reward choices.",
+      "warning": "Reads match coins for the current board; does not read or modify profile shop currency."
     },
     {
       "type": "AddZombieCardNode",
-      "purpose": "يضيف بطاقة زومبي لخانة البطاقات بالتكلفة والتبريد.",
-      "usage": "أدخل السعر والتبريد وIsReady والمشغل.",
-      "example": "زومبي عادي، تكلفة 50، تبريد 5ث.",
-      "warning": "القيمة -1 تقرأ الافتراضي؛ يفشل عند امتلاء الخانات."
+      "purpose": "Adds a zombie card to the current card slot, with optional price and cooldown.",
+      "usage": "Enter price, cooldown seconds, and IsReady flag; connect trigger input.",
+      "example": "Regular Zombie, Cost 50, Cooldown 5s, IsReady=True.",
+      "warning": "Cost/Cooldown -1 reads level zombie defaults. Routes to failure if card slots are full or unavailable."
     },
     {
       "type": "DeleteZombieCardsNode",
-      "purpose": "يحذف كل بطاقات الزومبي من نوع محدد من الخانة.",
-      "usage": "اختر النوع وشغّل.",
-      "example": "حذف كل بطاقات المخروطي.",
-      "warning": "يدعم الشريط العادي وشريط أنا الزومبي."
+      "purpose": "Deletes all zombie cards of the specified type from the current card slot.",
+      "usage": "Select zombie type and trigger to delete.",
+      "example": "Delete all Conehead Zombie cards.",
+      "warning": "Supports regular card bar and I, Zombie card bar. Gallery cards not selected into card bar are not deleted. Completes normally even if 0 cards are deleted."
     },
     {
       "type": "DeleteInfoCardsNode",
-      "purpose": "يحذف كل بطاقات المعلومات أو بطاقة محددة.",
-      "usage": "وصّل البطاقة مع All=False أو احذف الكل.",
-      "example": "حذف بطاقة المعلومات بعد انتهاء الهدف.",
-      "warning": "عند All=False بلا توصيل لا يحذف شيئاً."
+      "purpose": "Deletes all info cards, or a single info card corresponding to the input object.",
+      "usage": "Delete all info cards or connect card object with All=False.",
+      "example": "Connect created info card object to this node with All=False.",
+      "warning": "If no object is connected and All is False, 0 cards are deleted to prevent accidental deletion."
     },
     {
       "type": "SetZombieCardCooldownNode",
-      "purpose": "يعدّل التبريد الكلي والمتبقي لبطاقات زومبي مطابقة.",
-      "usage": "اختر النوع وأدخل الثواني الكلية والمتبقية.",
-      "example": "الكلي 10ث، المتبقي 0ث ← جاهز فوراً.",
-      "warning": "المتبقي لا يتجاوز الكلي."
+      "purpose": "Modifies the total cooldown and remaining cooldown of matching zombie cards in the current card slot.",
+      "usage": "Select zombie type; enter total seconds and remaining seconds.",
+      "example": "Total 10s, Remaining 0s -> Instantly ready, then 10s cooldown on each subsequent use.",
+      "warning": "Remaining seconds cannot exceed total seconds. Only affects existing cards in the slot."
     },
     {
       "type": "ToolTypeValueNode",
-      "purpose": "يختار نوع أداة للاستعلامات والتبريد والمقارنة.",
-      "usage": "اختر الأداة ووصّل المخرج.",
-      "example": "القفاز ← ضبط تبريد الأداة.",
-      "warning": "معاينات النباتات وحبة القهوة بلا تبريد أداة."
+      "purpose": "Selects a tool type for queries, cooldowns, and comparison nodes.",
+      "usage": "Select tool type from dropdown; connect output to tool-related nodes.",
+      "example": "Select Glove, connect to Set Tool Cooldown.",
+      "warning": "Plant preview, zombie preview, coffee bean, etc., can be recognized as held types, but do not have tool cooldowns."
     },
     {
       "type": "GetHeldToolNode",
-      "purpose": "يجلب الكائن ونوع الأداة الممسوكة حالياً بالمؤشر.",
-      "usage": "يميز المجرفة والقفاز والمطرقة والدلو ومصوّب المدفع.",
-      "example": "نوع الأداة == القفاز.",
-      "warning": "يعيد None إذا كانت اليد فارغة."
+      "purpose": "Gets the item object and tool type currently held by the mouse cursor.",
+      "usage": "Identifies shovel, glove, hammer, bucket, cannon crosshair, etc., outputting item object and tool type.",
+      "example": "Tool Type output connects to Compare Tool Type to check if holding Glove.",
+      "warning": "Returns 'None' and null object if empty-handed."
     },
     {
       "type": "CompareToolTypeNode",
-      "purpose": "يتحقق من تطابق نوعَي أداتين.",
-      "usage": "وصّل نوعي الأداتين.",
-      "example": "الأداة الممسوكة == القفاز.",
-      "warning": "المدخل غير الصالح يعيد False."
+      "purpose": "Checks whether two tool types are identical.",
+      "usage": "Connect two tool types to inputs; output boolean connects to branch conditions.",
+      "example": "Held Tool Type compares with 'Glove' constant.",
+      "warning": "Null or invalid inputs return False."
     },
     {
       "type": "SetToolCooldownNode",
-      "purpose": "يعدّل تبريد المجرفة أو القفاز أو المطرقة أو الجزازة.",
-      "usage": "اختر الأداة وأدخل التبريد الكلي والمتبقي.",
-      "example": "القفاز: كلي 5ث، متبقي 0ث.",
-      "warning": "وضع بلا تبريد وقواعد IZ لها الأولوية."
+      "purpose": "Modifies the cooldown of shovel, glove, hammer, or lawnmower in this match.",
+      "usage": "Select tool type, enter total cooldown and remaining cooldown seconds.",
+      "example": "Glove, Total 5s, Remaining 0s -> Instantly available.",
+      "warning": "Total seconds setting lasts until the tool is destroyed; remaining seconds only changes the current cooldown cycle. No Cooldown mode or IZ free cooldown rules take priority."
     },
     {
       "type": "GetToolCooldownNode",
-      "purpose": "يقرأ التبريد الكلي والمتبقي ووجود الأداة.",
-      "usage": "اختر الأداة.",
-      "example": "قراءة متبقي القفاز وعرضه.",
-      "warning": "يعيد 0 وExists=False إن لم توجد."
+      "purpose": "Reads the total cooldown, remaining cooldown, and existence of the specified tool.",
+      "usage": "Select tool type; output provides total seconds, remaining seconds, and Exists boolean.",
+      "example": "Read Glove remaining seconds and convert to text for display.",
+      "warning": "Returns 0 and Exists=False if tool does not exist."
     },
     {
       "type": "WaitUntilNode",
-      "purpose": "يفحص شرطاً كل فاصل محدد ويكمل عند تحققه.",
-      "usage": "وصّل الشرط وحدد الفاصل وأقصى محاولات.",
-      "example": "المتغير >= 10 كل 0.2ث ← متابعة.",
-      "warning": "أقل فاصل 0.1ث؛ تغيير المرحلة يلغي الانتظار."
+      "purpose": "Checks condition at specified intervals, continuing execution flow once condition becomes true.",
+      "usage": "Checks immediately once, then checks at each interval; True triggers Completed, False continues waiting. Reaching max check count routes to Timeout. Re-triggering replaces previous wait.",
+      "example": "Int Variable >= 10 connects to Condition, Interval 0.2s; continues when variable reaches 10.",
+      "warning": "Failed output indicates invalid parameters (e.g. interval < 0.1s); False condition does not trigger Failed. Exiting level or changing stage cancels waiting."
     },
     {
       "type": "RepeatUntilNode",
-      "purpose": "يكرر تنفيذ إجراء حتى يتحقق الشرط ثم يتابع.",
-      "usage": "وصّل الشرط وLoop والفاصل.",
-      "example": "زيادة المتغير كل 0.2ث حتى يبلغ 10.",
-      "warning": "أقل فاصل 0.1ث؛ تغيير المرحلة يلغي الحلقة."
+      "purpose": "Repeatedly executes an action until condition becomes true, then continues subsequent flow.",
+      "usage": "Checks immediately once; False triggers 'Loop', then waits specified interval before checking again; True triggers 'Completed'. Reaching max checks routes to Timeout.",
+      "example": "Condition connects to Int Variable >= 10; Loop connects to Variable + 1, interval 0.2s; Completed once 10 is reached.",
+      "warning": "Failed indicates invalid parameters (e.g. interval < 0.1s). Exiting level or changing phase cancels loop."
     },
     {
       "type": "OnZombieClickNode",
-      "purpose": "يتفعل عند النقر الأيسر على زومبي حي في المرج.",
-      "usage": "وصّل المشغل بالإجراءات وكائن الزومبي بالهدف.",
-      "example": "نقر الزومبي ← إلحاق ضرر به.",
-      "warning": "لا يعترض الزراعة العادية."
+      "purpose": "Triggers when an alive zombie is left-clicked on the lawn board.",
+      "usage": "Trigger output starts actions; zombie output provides the clicked target zombie.",
+      "example": "Trigger -> Damage Zombie; target zombie connects to Zombie input to create click-to-damage gameplay.",
+      "warning": "Only queries colliders on valid battlefield clicks; selects nearest zombie if overlapping. Does not intercept normal card or tool placement."
     },
     {
       "type": "OnWorldPlantEffectNode",
-      "purpose": "يستمع لتأثيرات فطر الجليد الشاملة أو الهالابينو بالصف.",
-      "usage": "اختر التأثير؛ Row=-1 للشاشة كاملة.",
-      "example": "الهالابينو ← إجراء على نفس الصف.",
-      "warning": "تجنب استدعاء نفس التأثير تكرارياً بلا نهاية."
+      "purpose": "Listens for full-screen Ice-shroom or single-row Jalapeno effects.",
+      "usage": "Select effect from dropdown; Row output indicates row of effect (-1 for full-screen).",
+      "example": "Select Jalapeno; Row output connects to spawn or cleanup nodes.",
+      "warning": "Ice-shroom is full-screen, returning Row=-1. Listens to both plant actions and node calls; avoid triggering the same effect recursively."
     },
     {
       "type": "SetZombieHouseRuleNode",
-      "purpose": "يتحكم فيما إذا كان دخول الزومبي للمنزل يسبب الخسارة التلقائية.",
-      "usage": "وصّل المشغل واضبط الخيار.",
-      "example": "بدء المرحلة ← تعطيل هزيمة المنزل.",
-      "warning": "لا يعطل شروط الخسارة الأخرى كحماية هدف."
+      "purpose": "Controls whether zombies entering the house trigger the default defeat game-over.",
+      "usage": "Connect trigger and set Defeat On House flag.",
+      "example": "Level Start -> Set Zombie House Rule (Defeat = False); customize win/loss via visual scripting.",
+      "warning": "Only modifies the house breach trigger; other defeat sources (e.g., protected plant dies, manual quit) remain unchanged. Disabled zombies keep walking and despawn past the left border."
     },
     {
       "type": "SetWaveCountdownPausedNode",
-      "purpose": "يوقف العد التنازلي التلقائي للموجة التالية مؤقتاً.",
-      "usage": "وصّل المشغل واضبط Paused.",
-      "example": "بدء الحوار ← إيقاف عداد الموجات.",
-      "warning": "لا يوقف الزومبي الظاهرين بالفعل."
+      "purpose": "Pauses automatic countdown to the next wave; already spawned zombies continue acting.",
+      "usage": "Connect trigger and set Paused flag.",
+      "example": "Dialogue starts -> Set Wave Countdown Paused (True); Dialogue ends -> Set Paused (False).",
+      "warning": "Pauses wave timer and low-health early spawns; does not stop zombies already spawning in current wave. Auto-resumes when event graph stops."
     },
     {
       "type": "DeleteGridItemsNode",
-      "purpose": "يحذف القبور أو الحفر أو السلالم أو كتل الجليد من خانة.",
-      "usage": "اختر العائق وأدخل الصف والعمود.",
-      "example": "حذف حفرة من (2, 3).",
-      "warning": "الفهرسة من 0؛ لا يزيل مسارات جليد المركبات."
+      "purpose": "Deletes graves, craters, ladders, or ice blocks from the specified grid tile.",
+      "usage": "Select obstacle type; enter row and column coordinates.",
+      "example": "Select Crater, Row 2, Column 3 -> Removes crater at that tile.",
+      "warning": "Calls Die logic and clears grid occupation. 'Ice Block' refers to tile ice blocks, not Zomboni ice trails. 0-indexed rows and columns."
     },
     {
       "type": "ChangeEventMusicNode",
-      "purpose": "يشغّل موسيقى خلفية مختارة من اللعبة.",
-      "usage": "اختر المقطع من القائمة وشغّل.",
-      "example": "دخول مرحلة ← موسيقى المعركة.",
-      "warning": "لا تستدعِها كل إطار كي لا يعاد تشغيل المقطع."
+      "purpose": "Plays selected in-game background music.",
+      "usage": "Select music track from dropdown and connect trigger.",
+      "example": "Phase Enter event -> Change Event Music; selects battle BGM for that phase.",
+      "warning": "Only uses loaded in-game tracks. Do not call every frame to avoid restarting track repeatedly."
     },
     {
       "type": "RemoveTravelEntryNode",
-      "purpose": "يزيل تعزيز أوديسة محدداً في المباراة ويحدّث التآزرات.",
-      "usage": "اختر الفئة وأدخل الاسم أو المعرّف.",
-      "example": "إزالة تعزيز زومبي محدد.",
-      "warning": "لا يسحب الموارد أو البطاقات الممنوحة سابقاً."
+      "purpose": "Removes a specified Travel modifier in this match, stopping ongoing effects and refreshing synergies.",
+      "usage": "Select modifier category; enter internal name, ID, or localized display title.",
+      "example": "Select Zombie Modifier, enter 'Unstoppable' to remove the modifier.",
+      "warning": "Unregisters listener and stops continuous cycles. Synergies and buffs update dynamically. Handed-out resources or cards are not revoked."
     },
     {
       "type": "GetPlantBasicComponentsNode",
-      "purpose": "يفكك وصفة نبتة مدمجة لإخراج قائمة مكوناتها الأساسية.",
-      "usage": "أدخل نوع النبتة.",
-      "example": "نبتة مدمجة ← فحص المكونات.",
-      "warning": "يعيد النبتة نفسها إذا لم تكن مدمجة."
+      "purpose": "Recursively unpacks a fusion plant formula, outputting a list of basic component plant types.",
+      "usage": "Connect plant type input; output provides list of base plant types.",
+      "example": "Input Fusion Plant -> For Each Plant Type to inspect ingredients; duplicate components are preserved.",
+      "warning": "Uses static fusion recipes, not randomized mutation history. Returns self if plant has no fusion recipe."
     },
     {
       "type": "MakeVector3Node",
-      "purpose": "يجمع ثلاثة أعداد عشرية في متجه إحداثيات ثلاثي الأبعاد.",
-      "usage": "وصّل X وY وZ.",
-      "example": "(0, 1, 0) ← موضع كائن الحدث.",
-      "warning": "الأرقام غير الصالحة تعيد Vector3.zero."
+      "purpose": "Combines three floats into a 3D world coordinate vector.",
+      "usage": "Connect X, Y, Z float values; output connects to position inputs.",
+      "example": "X=0, Y=1, Z=0 -> Position port of Create Event Object.",
+      "warning": "Invalid numbers return default Vector3.zero."
     },
     {
       "type": "GetMouseWorldPositionNode",
-      "purpose": "يقرأ موقع المؤشر في العالم والخانة المقابلة بالمرج.",
-      "usage": "يوفر Vector3 والصف والعمود.",
-      "example": "توليد كائن حدث عند موقع الفأرة.",
-      "warning": "قد تكون خارج الحدود إذا كان المؤشر خارج المرج."
+      "purpose": "Reads the mouse cursor's world position and corresponding grid tile on the lawn board.",
+      "usage": "Output provides Vector3 position, Row, and Column.",
+      "example": "Position connects to Create Event Object; Row/Column connect to grid actions.",
+      "warning": "Row and Column may be out of bounds if mouse is outside the lawn board."
     },
     {
       "type": "CreateEventObjectNode",
-      "purpose": "ينشئ كائناً خفيفاً فارغاً بزخرفة أيقونة نبتة اختيارية.",
-      "usage": "اختر الأيقونة وأدخل الموضع.",
-      "example": "وضع علامة قاذف بازلاء عند الفأرة.",
-      "warning": "زخرفي فقط؛ الحد الأقصى 256 كائناً حياً."
+      "purpose": "Creates a lightweight empty object managed by the event graph, with optional plant icon decoration.",
+      "usage": "Select decorative plant icon and enter world position; output provides object reference.",
+      "example": "Select Peashooter icon, create decorative marker at mouse position.",
+      "warning": "Scene marker only; does not perform attacks or occupy grid tiles. Maximum 256 alive objects per graph; cleaned up when graph exits."
     },
     {
       "type": "BindObjectNode",
-      "purpose": "يحفظ مرجع كائن بالاسم لاستعادته لاحقاً.",
-      "usage": "وصّل الكائن والاسم والمشغل.",
-      "example": "ربط باسم Marker1.",
-      "warning": "لا يدعم ربط القذائف المجمعة؛ تكرار الاسم يستبدله."
+      "purpose": "Saves an object reference by name for later event retrieval.",
+      "usage": "Connect object reference, enter name string, and trigger.",
+      "example": "Name 'Marker1' -> Retrieve later via String to Object.",
+      "warning": "Reusing existing name overwrites previous binding. Name is only valid within current graph run. Pooled bullets cannot be bound as persistent objects."
     },
     {
       "type": "ObjectToStringNode",
-      "purpose": "ينشئ رمز نصي مرجعي فريد لكائن أثناء التشغيل.",
-      "usage": "وصّل الكائن.",
-      "example": "تخزين المرجع في قائمة نصوص.",
-      "warning": "مرجع تشغيل مؤقت لا يُحفظ بين المباريات."
+      "purpose": "Generates a unique runtime reference token string for an object.",
+      "usage": "Connect object; output string provides runtime reference token.",
+      "example": "Store object reference string in a String List, then resolve later with String to Object.",
+      "warning": "Token is a runtime reference, not an object name or persistent save ID. Returns empty string for invalid/destroyed objects."
     },
     {
       "type": "StringToObjectNode",
-      "purpose": "يستعيد كائناً من رمزه المرجعي أو اسمه المربوط.",
-      "usage": "أدخل الرمز أو الاسم.",
-      "example": "«Marker1» ← الكائن المربوط.",
-      "warning": "يعيد null إذا انتهى أو دُمّر."
+      "purpose": "Resolves an object from its runtime reference string or bound object name.",
+      "usage": "Enter reference string or bound name; output provides object reference.",
+      "example": "String 'Marker1' -> Resolves object saved with Bind Object.",
+      "warning": "Returns null if expired, destroyed, or from a different match."
     },
     {
       "type": "PlantToObjectNode",
-      "purpose": "يحول نبتة إلى مرجع كائن عام.",
-      "usage": "أدخل النبتة.",
-      "example": "للربط أو قوائم الكائنات.",
-      "warning": "يعيد null إذا كانت فارغة أو مدمرة."
+      "purpose": "Converts a plant instance into a generic scene object reference.",
+      "usage": "Connect plant input; output provides object reference.",
+      "example": "Use for object binding, object lists, or reading transform coordinates.",
+      "warning": "Returns null if plant is null or destroyed."
     },
     {
       "type": "ObjectToPlantNode",
-      "purpose": "يستخرج مكون النبتة من كائن مشهد.",
-      "usage": "أدخل الكائن.",
-      "example": "عنصر قائمة ← نبتة ← إجراء قتالي.",
-      "warning": "يعيد null إن لم يحوِ مكون نبتة."
+      "purpose": "Retrieves the Plant component from a scene object.",
+      "usage": "Connect object input; output provides plant instance.",
+      "example": "Retrieve item from Object List -> Object to Plant -> Combat Action.",
+      "warning": "Returns null if object has no plant component or is invalid."
     },
     {
       "type": "ZombieToObjectNode",
-      "purpose": "يحول زومبي إلى مرجع كائن عام.",
-      "usage": "أدخل الزومبي.",
-      "example": "للربط أو قوائم الكائنات.",
-      "warning": "يعيد null إذا كان مدمراً."
+      "purpose": "Converts a zombie instance into a generic scene object reference.",
+      "usage": "Connect zombie input; output provides object reference.",
+      "example": "Use for object binding, object lists, or reading transform coordinates.",
+      "warning": "Returns null if zombie is null or destroyed."
     },
     {
       "type": "ObjectToZombieNode",
-      "purpose": "يستخرج مكون الزومبي من كائن مشهد.",
-      "usage": "أدخل الكائن.",
-      "example": "عنصر قائمة ← زومبي ← إجراء قتالي.",
-      "warning": "يعيد null إن لم يحوِ مكون زومبي."
+      "purpose": "Retrieves the Zombie component from a scene object.",
+      "usage": "Connect object input; output provides zombie instance.",
+      "example": "Retrieve item from Object List -> Object to Zombie -> Combat Action.",
+      "warning": "Returns null if object has no zombie component or is invalid."
     },
     {
       "type": "GetObjectTransformNode",
-      "purpose": "يقرأ موقع الكائن وحجمه وحالة وجوده.",
-      "usage": "أدخل الكائن.",
-      "example": "قراءة موقع نبتة لوضع علامة زخرفية.",
-      "warning": "يعيد أصفاراً وExists=False إن كان فارغاً."
+      "purpose": "Reads the world position, scale, and existence state of an object.",
+      "usage": "Connect object input; output provides Position Vector3, Scale Vector3, and Exists boolean.",
+      "example": "Read plant position as spawn coordinate for decorative markers.",
+      "warning": "Returns default zero vectors and Exists=False if object is null."
     },
     {
       "type": "SetEventObjectTransformNode",
-      "purpose": "ينقل ويحجّم الكائنات الزخرفية المنشأة بـ Create Event Object.",
-      "usage": "وصّل الكائن وأدخل الموقع والحجم.",
-      "example": "نقل العلامة لموضع الفأرة بحجم 0.5.",
-      "warning": "للنباتات والزومبي استخدم عُقد النقل المخصصة."
+      "purpose": "Moves and scales decorative marker objects created by Create Event Object.",
+      "usage": "Connect event object, enter new Position and Scale multiplier.",
+      "example": "Move marker to mouse position with Scale 0.5.",
+      "warning": "Only affects decorative objects created by the event graph. For plants/zombies use dedicated move nodes."
     },
     {
       "type": "DestroyEventObjectNode",
-      "purpose": "يدمّر كائن علامة مشهد أنشأه مخطط الأحداث.",
-      "usage": "وصّل الكائن والمشغل.",
-      "example": "تدمير العلامة المؤقتة عند انتهاء المرحلة.",
-      "warning": "خاص بكائنات مخطط الأحداث فقط."
+      "purpose": "Destroys a scene marker object created by the current event graph.",
+      "usage": "Connect event object and trigger to destroy.",
+      "example": "Destroy temporary bound marker when phase completes.",
+      "warning": "Only allowed for event graph-owned objects. For plants/zombies/cards use their native removal nodes."
     },
     {
       "type": "BulletTypeValueNode",
-      "purpose": "يختار نوع قذيفة داخل اللعبة.",
-      "usage": "اختر نوع القذيفة من القائمة.",
-      "example": "Bullet_pea ← إطلاق قذيفة.",
-      "warning": "يفشل الإطلاق إذا لم تُحمّل الأصول."
+      "purpose": "Selects an in-game bullet type.",
+      "usage": "Select bullet type from dropdown; output connects to bullet nodes.",
+      "example": "Bullet_pea is regular pea; same bullet type can be fired by plants or custom sources.",
+      "warning": "Fails to shoot if resources are unloaded. Projectiles fly in straight lines at specified angles."
     },
     {
       "type": "ShootEventBulletNode",
-      "purpose": "يطلق قذيفة باتجاه محدد من خانة أو موضع فأرة.",
-      "usage": "وصّل نوع القذيفة وأدخل الصف والعمود والضرر والسرعة والزاوية والحجم.",
-      "example": "صف 2، عمود 3.5، ضرر 20، زاوية 0 (يمين).",
-      "warning": "0 يمين، 90 أعلى، 180 يسار، 270 أسفل؛ الفهرسة من 0."
+      "purpose": "Fires a bullet in a given direction from a specified grid tile or mouse position.",
+      "usage": "Connect bullet type; enter row, column, damage, speed, angle, and scale.",
+      "example": "Row 2, Col 3.5, Damage 20, Speed 6, Angle 0 (Right), Scale 1.",
+      "warning": "0-indexed rows/columns. Angle 0 is Right, 90 Up, 180 Left, 270 Down. Recycled when leaving screen or after 20s."
     },
     {
       "type": "ModifyEventBulletNode",
-      "purpose": "يعدّل حجم أو سرعة أو ضرر أو اتجاه قذيفة حدث نشطة.",
-      "usage": "اختر الخاصية ووصّل مقبض القذيفة وأدخل القيمة.",
-      "example": "الزاوية = 90 ← توجيه للأعلى.",
-      "warning": "يفشل إذا اختفت القذيفة بالفعل."
+      "purpose": "Modifies scale, speed, damage, or direction of an active event bullet.",
+      "usage": "Select property to modify, connect bullet handle and enter new value.",
+      "example": "Select Angle, Value 90 -> Turns bullet upward.",
+      "warning": "Routes to failure if bullet has already despawned or been recycled."
     },
     {
       "type": "ChangeEventMapNode",
-      "purpose": "يبدل خلفية النهار/الليل ضمن التضاريس المتوافقة مع حفظ الكيانات.",
-      "usage": "اختر الخريطة وشغّل.",
-      "example": "مرحلة نهار ← التحول إلى ليل.",
-      "warning": "تبريد ثانية على الأقل ولا يغير الشمس أو الموجات."
+      "purpose": "Switches Day/Night background within compatible terrain, preserving board entities and ice trails.",
+      "usage": "Select target map stage; triggers background transition.",
+      "example": "Phase event in Day map -> Select Night -> Transitions map to Night.",
+      "warning": "Supports Day/Night, Day_6/Night_6, Pool/NightPool, Roof/NightRoof, Travel Roof phases, Travel Pool phases, SnowPool Day/Night. At least 1s cooldown. Does not alter sun, entities, waves, or speed."
     },
     {
       "type": "ForEachAllZombiesNode",
-      "purpose": "يعالج كل زومبي حي على المرج بالتتابع.",
-      "usage": "وصّل المشغل ومخرج Loop.",
-      "example": "تكرار ← تطبيق حالة على كل زومبي.",
-      "warning": "يلتقط لقطة لحظية ويشمل الزومبي المنوّمين."
+      "purpose": "Sequentially processes every alive zombie currently on the lawn board.",
+      "usage": "Connect trigger; 'Loop' output triggers for each zombie, providing current zombie object.",
+      "example": "Loop -> Apply Zombie Status; Target Zombie connects to Zombie input.",
+      "warning": "Takes snapshot upon trigger; zombies spawned during loop are processed in next trigger. Dead zombies are skipped. Includes charmed zombies."
     },
     {
       "type": "SetPlantAttackIntervalNode",
-      "purpose": "يضبط الفاصل الزمني الأساسي لهجوم نبتة محددة.",
-      "usage": "وصّل النبتة وأدخل الفاصل بالثواني.",
-      "example": "0.5ث بين كل هجوم.",
-      "warning": "النطاق: 0.05 إلى 3600 ثانية."
+      "purpose": "Sets the base attack interval of a designated plant.",
+      "usage": "Connect plant and enter interval in seconds.",
+      "example": "Enter 0.5s -> Plant base delay between attacks becomes 0.5 seconds.",
+      "warning": "Allowed range: 0.05 to 3600 seconds. Attack speed buffs still scale on top. Only affects plants using base attack interval."
     },
     {
       "type": "FeedGoldenBeanNode",
-      "purpose": "ينفذ إطعام حبة القهوة الذهبية الأصلية لنبتة.",
-      "usage": "وصّل النبتة والمشغل.",
-      "example": "تفعيل ← إطعام حبة القهوة الذهبية.",
-      "warning": "يحترم تكلفة العملات وشروط الترقية."
+      "purpose": "Invokes the native Golden Coffee Bean feeding sequence on a plant.",
+      "usage": "Connect plant and trigger; 'Success' output indicates whether feeding succeeded.",
+      "example": "Trigger -> Feed Golden Bean; checks Success output to confirm.",
+      "warning": "Does not require player to pick up bean. Honors coin cost, upgradeable types, and super skill conditions."
     },
     {
       "type": "StringVariableNode",
-      "purpose": "يشير لمتغير نصي مشترك من لوحة متغيرات المرحلة.",
-      "usage": "اسحبه ووصّله بـ Get أو Set String.",
-      "example": "متغير نصي ← قراءة ← عرض النص.",
-      "warning": "تكرار سحبه يشارك القيمة نفسها."
+      "purpose": "References a shared string variable from the Level Variables panel.",
+      "usage": "Create string variable in Level Variables panel and drag to canvas; connects to Get or Set String Variable.",
+      "example": "String Variable -> Get String -> Display Text.",
+      "warning": "Dragging same variable multiple times shares value. Template insertion creates independent copy."
     },
     {
       "type": "ListVariableNode",
-      "purpose": "يشير لقائمة مشتركة محددة النوع من لوحة متغيرات المرحلة.",
-      "usage": "أنشئ القائمة باللوحة واختر النوع واسحبها للمخطط.",
-      "example": "قائمة أعداد ← طول القائمة ← إضافة.",
-      "warning": "فهرسة من 0 والحد الأقصى 512 عنصراً."
+      "purpose": "References a shared typed list from the Level Variables panel.",
+      "usage": "Create list in Level Variables panel, choose element type, fill initial values, then drag to canvas.",
+      "example": "Integer List -> List Length; Trigger -> Append to list -> Read length again.",
+      "warning": "0-indexed, max 512 items. Element type must match operating node."
     }
   ]
 }

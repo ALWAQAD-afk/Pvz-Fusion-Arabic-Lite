@@ -44,7 +44,7 @@ from lib.common import (  # noqa: E402
     resolve_locale_font,
     write_json_atomic,
 )
-from lib.rtl_shaping import align_right_multiline, shape_rtl_for_unity  # noqa: E402
+from lib.rtl_shaping import align_right_rtl, shape_rtl_for_unity  # noqa: E402
 from lib.unity_binary import (  # noqa: E402
     TEXT_OFFSET,
     UI_TEXT_OFFSET,
@@ -298,7 +298,7 @@ def patch_text_assets(
                 if orig_title in detail_trans:
                     text_val = detail_trans[orig_title]
                     if isinstance(text_val, str):
-                        text_val = align_right_multiline(
+                        text_val = align_right_rtl(
                             shape_rtl_for_unity(clean_size_tags(text_val), wrap_width=48)
                         )
                     detail["text"] = text_val
@@ -337,11 +337,13 @@ def patch_text_assets(
                     if not val:
                         continue
                     if val in exact_strings:
-                        entry[field] = shape_rtl_for_unity(exact_strings[val])
+                        shaped = shape_rtl_for_unity(exact_strings[val])
+                        entry[field] = align_right_rtl(shaped) if field in ("description", "condition") else shaped
                     else:
                         rendered = _translate_with_regex(val, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            entry[field] = shape_rtl_for_unity(rendered)
+                            shaped = shape_rtl_for_unity(rendered)
+                            entry[field] = align_right_rtl(shaped) if field in ("description", "condition") else shaped
                 updated_entries += 1
 
             for plant in tree.get("plants", []):
@@ -350,11 +352,11 @@ def patch_text_assets(
                     if not desc:
                         continue
                     if desc in exact_strings:
-                        buff["descriptionOverride"] = shape_rtl_for_unity(exact_strings[desc])
+                        buff["descriptionOverride"] = align_right_rtl(shape_rtl_for_unity(exact_strings[desc]))
                     else:
                         rendered = _translate_with_regex(desc, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            buff["descriptionOverride"] = shape_rtl_for_unity(rendered)
+                            buff["descriptionOverride"] = align_right_rtl(shape_rtl_for_unity(rendered))
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
             stats["patched_assets"].append({"name": name, "entries_updated": updated_entries})
@@ -366,7 +368,7 @@ def patch_text_assets(
             for item in tree.get("datas", []):
                 desc = item.get("description")
                 if desc in exact_strings:
-                    item["description"] = shape_rtl_for_unity(exact_strings[desc])
+                    item["description"] = align_right_rtl(shape_rtl_for_unity(exact_strings[desc]))
                     updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -380,7 +382,7 @@ def patch_text_assets(
                 if talent.get("name") in exact_strings:
                     talent["name"] = shape_rtl_for_unity(exact_strings[talent["name"]])
                 if talent.get("description") in exact_strings:
-                    talent["description"] = shape_rtl_for_unity(exact_strings[talent["description"]])
+                    talent["description"] = align_right_rtl(shape_rtl_for_unity(exact_strings[talent["description"]]))
                 updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -394,7 +396,8 @@ def patch_text_assets(
                         for k in ("title", "body"):
                             if isinstance(topic.get(k), str):
                                 wrap_w = 22 if k == "body" else None
-                                topic[k] = shape_rtl_for_unity(topic[k], wrap_width=wrap_w)
+                                shaped = shape_rtl_for_unity(topic[k], wrap_width=wrap_w)
+                                topic[k] = align_right_rtl(shaped) if k == "body" else shaped
                 data = obj.read()
                 data.m_Script = json.dumps(help_json, ensure_ascii=False, indent=2)
                 data.save()
@@ -438,7 +441,7 @@ def patch_text_assets(
                 if not tip_trans and isinstance(tip_val, str) and CJK_RE.search(tip_val):
                     tip_trans = _translate_with_regex(tip_val, compiled_regexs, exact_strings)
                 if tip_trans and tip_trans != tip_val:
-                    tree["tips"] = shape_rtl_for_unity(tip_trans, wrap_width=22)
+                    tree["tips"] = align_right_rtl(shape_rtl_for_unity(tip_trans, wrap_width=22))
                     data.m_Script = json.dumps(tree, ensure_ascii=False)
                     modified = True
                     stats["tips_updated"] = stats.get("tips_updated", 0) + 1

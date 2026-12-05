@@ -343,13 +343,22 @@ def _wrap_logical_line(line: str, wrap_width: int) -> list[str]:
     return wrapped
 
 
+_NON_CENTER_ALIGN_RE = re.compile(r"<align=(?:left|justified|flush)>", re.IGNORECASE)
+
+
+def align_right_rtl(text: str) -> str:
+    """Right-align Arabic/RTL TMP text (single-line or multi-line), preserving <align=center>."""
+    if not isinstance(text, str) or not RTL_CHAR_RE.search(text):
+        return text
+    updated = _NON_CENTER_ALIGN_RE.sub("<align=right>", text)
+    if "<align=" in updated.lower():
+        return updated
+    return "<align=right>" + updated
+
+
 def align_right_multiline(text: str) -> str:
-    """Prefix multi-line shaped text with <align=right> unless it already has an align tag."""
-    if not isinstance(text, str) or "<align=" in text.lower():
-        return text
-    if "\n" not in text and "\\n" not in text:
-        return text
-    return "<align=right>" + text
+    """Backward-compatible wrapper: right-align any Arabic/RTL TMP text (single or multi-line)."""
+    return align_right_rtl(text)
 
 
 def shape_rtl_for_unity(text: str, wrap_width: int | None = None) -> str:

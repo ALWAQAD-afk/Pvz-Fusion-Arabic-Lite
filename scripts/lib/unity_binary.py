@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
+import re
 import struct
 from typing import Any
 
 from .common import NORMALIZE_PERCENT_SIZE_RE, clean_size_tags, normalize_almanac_text
-from .rtl_shaping import align_right_multiline, shape_rtl_for_unity
+from .rtl_shaping import align_right_rtl, shape_rtl_for_unity
 
 TEXT_OFFSET = 88
 UI_TEXT_OFFSET = 144
@@ -135,8 +136,18 @@ def format_ui_text_for_platform(text: str, *, platform: str, is_ui_text: bool) -
     if is_ui_text:
         return shape_rtl_for_unity(clean_size_tags(text, keep_percent=False))
     if platform == "pc":
-        return shape_rtl_for_unity(clean_size_tags(text, keep_percent=True))
-    return shape_rtl_for_unity(NORMALIZE_PERCENT_SIZE_RE.sub(r"<size=\1>", text))
+        shaped = shape_rtl_for_unity(clean_size_tags(text, keep_percent=True))
+    else:
+        shaped = shape_rtl_for_unity(NORMALIZE_PERCENT_SIZE_RE.sub(r"<size=\1>", text))
+    vis_len = len(re.sub(r"<[^>]+>", "", text).strip())
+    if (
+        "\n" in shaped
+        or "\\n" in shaped
+        or vis_len > 30
+        or re.search(r"<align=(?:left|justified|flush)>", shaped, re.IGNORECASE)
+    ):
+        shaped = align_right_rtl(shaped)
+    return shaped
 
 
 def patch_almanac_text_asset(
@@ -190,8 +201,8 @@ def patch_almanac_text_asset(
                     val = val + "\n"
             wrap_w = 22 if field_name in ("introduce", "info") else None
             shaped = shape_rtl_for_unity(val, wrap_width=wrap_w)
-            if field_name in ("introduce", "info"):
-                shaped = align_right_multiline(shaped)
+            if field_name in ("introduce", "info", "cost"):
+                shaped = align_right_rtl(shaped)
             item[field_name] = shaped
             fields_updated += 1
             entry_touched = True
