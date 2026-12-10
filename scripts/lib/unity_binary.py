@@ -7,7 +7,8 @@ import struct
 from typing import Any
 
 from .common import NORMALIZE_PERCENT_SIZE_RE, clean_size_tags, normalize_almanac_text
-from .rtl_shaping import align_right_rtl, shape_rtl_for_unity
+from .layout_wrap import LayoutWrapConfig
+from .rtl_shaping import align_right_rtl
 
 TEXT_OFFSET = 88
 UI_TEXT_OFFSET = 144
@@ -118,27 +119,39 @@ def replace_input_field_text(raw: bytes, value: str) -> bytes:
 def replace_runtime_backing_text(
     raw: bytes,
     backing_map: dict[str, str],
+    *,
+    wrap_cfg: LayoutWrapConfig | None = None,
 ) -> tuple[bytes, str, str] | None:
     """Replace a trailing serialized navigation backing string if present."""
+    cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig()
     for source, target in backing_map.items():
         source_field = serialized_string(source)
         if raw.endswith(source_field):
-            return raw[: -len(source_field)] + serialized_string(shape_rtl_for_unity(target)), source, target
+            shaped = cfg.shape(target, scope="ui_text:runtime_backing", key=source)
+            return raw[: -len(source_field)] + serialized_string(shaped), source, target
     return None
 
 
-def format_ui_text_for_platform(text: str, *, platform: str, is_ui_text: bool) -> str:
+def format_ui_text_for_platform(
+    text: str,
+    *,
+    platform: str,
+    is_ui_text: bool,
+    key: str = "",
+    wrap_cfg: LayoutWrapConfig | None = None,
+) -> str:
     """Apply platform-specific TMP/UI size-tag formatting and RTL shaping rules."""
+    cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig()
     if "Credits" in text and "蓝飘飘fly" in text:
         clean_val = clean_size_tags(text)
         formatted = f"<size=80%>{clean_val}</size>" if platform == "pc" else f"<size=16>{clean_val}</size>"
-        return shape_rtl_for_unity(formatted)
+        return cfg.shape(formatted, scope="ui_text:credits", key=key)
     if is_ui_text:
-        return shape_rtl_for_unity(clean_size_tags(text, keep_percent=False))
+        return cfg.shape(clean_size_tags(text, keep_percent=False), scope="ui_text:unity_ui", key=key)
     if platform == "pc":
-        shaped = shape_rtl_for_unity(clean_size_tags(text, keep_percent=True))
+        shaped = cfg.shape(clean_size_tags(text, keep_percent=True), scope="ui_text:tmp", key=key)
     else:
-        shaped = shape_rtl_for_unity(NORMALIZE_PERCENT_SIZE_RE.sub(r"<size=\1>", text))
+        shaped = cfg.shape(NORMALIZE_PERCENT_SIZE_RE.sub(r"<size=\1>", text), scope="ui_text:tmp", key=key)
     vis_len = len(re.sub(r"<[^>]+>", "", text).strip())
     if (
         "\n" in shaped
@@ -156,11 +169,16 @@ def patch_almanac_text_asset(
     id_key: str,
     fields: tuple[str, ...],
     trans_by_id: dict[Any, dict[str, Any]],
+    *,
+    asset_name: str | None = None,
+    wrap_cfg: LayoutWrapConfig | None = None,
 ) -> tuple[int, int, list[dict[str, Any]]]:
     """Patch almanac entries per field only when the game's Chinese text matches `source`."""
     entries_updated = 0
     fields_updated = 0
     stale_fields: list[dict[str, Any]] = []
+    resolved_asset = asset_name or ("LawnStrings" if list_key == "plants" else "ZombieStrings")
+    cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig()
 
     for item in tree.get(list_key, []):
         item_id = item.get(id_key)
@@ -199,8 +217,11 @@ def patch_almanac_text_asset(
                 val = val.lstrip("\r\n")
                 if not val.endswith("\n"):
                     val = val + "\n"
-            wrap_w = 22 if field_name in ("introduce", "info") else None
-            shaped = shape_rtl_for_unity(val, wrap_width=wrap_w)
+            shaped = cfg.shape(
+                val,
+                scope=f"{resolved_asset}:{field_name}",
+                key=f"{item_id}.{field_name}",
+            )
             if field_name in ("introduce", "info", "cost"):
                 shaped = align_right_rtl(shaped)
             item[field_name] = shaped

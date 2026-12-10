@@ -38,7 +38,8 @@ from lib.common import (  # noqa: E402
     translate_regex_group,
     write_json_atomic,
 )
-from lib.rtl_shaping import align_right_rtl, shape_rtl_for_unity  # noqa: E402
+from lib.layout_wrap import LayoutWrapConfig  # noqa: E402
+from lib.rtl_shaping import align_right_rtl  # noqa: E402
 from lib.il2cpp_metadata import (  # noqa: E402
     MAGIC,
     DefinitionLayout,
@@ -923,6 +924,7 @@ def main() -> int:
         exact, args.reference_report, args.reference_pair
     )
 
+    wrap_cfg = LayoutWrapConfig.for_data_dir(args.strings_dir)
     translated_bytes: list[bytes] = []
     method_counts: dict[str, int] = {}
     changes: list[dict[str, object]] = []
@@ -1038,9 +1040,16 @@ def main() -> int:
             )
 
         is_long_buff = modifier_reason is not None or len(re.sub(r"<[^>]+>", "", translated_text)) > 35
-        meta_wrap = 28 if is_long_buff else None
-        translated_text = shape_rtl_for_unity(
-            translated_text.replace("\u2014", "-"), wrap_width=meta_wrap
+        if modifier_reason is not None:
+            meta_scope = "metadata:modifier"
+        elif is_long_buff:
+            meta_scope = "metadata:long_text"
+        else:
+            meta_scope = "metadata:short_text"
+        translated_text = wrap_cfg.shape(
+            translated_text.replace("\u2014", "-"),
+            scope=meta_scope,
+            key=literal.text,
         )
         if is_long_buff or "\n" in translated_text or "\\n" in translated_text:
             translated_text = align_right_rtl(translated_text)
@@ -1115,6 +1124,10 @@ def main() -> int:
     temp_meta.write_bytes(output)
     if temp_meta.exists():
         temp_meta.replace(args.output)
+
+    layout_report_path = Path(__file__).resolve().parent.parent / "tmp" / "layout_report.txt"
+    wrapped_count = wrap_cfg.write_report(layout_report_path, append_existing=True)
+    print(f"Layout wrap report updated at {layout_report_path} ({wrapped_count} total wrapped string(s))")
 
     report = {
         "format_version": 1,

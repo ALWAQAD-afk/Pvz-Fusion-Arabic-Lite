@@ -1,0 +1,63 @@
+{
+  "default": null,
+  "scopes": {
+    "DetailStrings:text": 34,
+    "DetailStrings:title": null,
+    "DetailStrings:type": null,
+    "LawnStrings:introduce": 32,
+    "LawnStrings:info": 32,
+    "LawnStrings:name": null,
+    "LawnStrings:cost": null,
+    "ZombieStrings:introduce": 32,
+    "ZombieStrings:info": 32,
+    "ZombieStrings:name": null,
+    "parallel_universe_monos": 32,
+    "ShootingAlmanacIndex:description": 32,
+    "ShootingAlmanacIndex:condition": 32,
+    "ShootingAlmanacIndex:descriptionOverride": 32,
+    "ShootingAlmanacIndex:title": null,
+    "ShootingAlmanacIndex:group": null,
+    "Goods:description": 32,
+    "TalentData:description": 32,
+    "TalentData:name": null,
+    "LevelCreatorHelp:body": 32,
+    "LevelCreatorHelp:title": null,
+    "PlantEvolutionData:routeName": null,
+    "HoverGardenConfig:tier": null,
+    "level_tips:tips": 19,
+    "ui_text:credits": null,
+    "ui_text:tmp": null,
+    "ui_text:unity_ui": null,
+    "ui_text:runtime_backing": null,
+    "metadata:modifier": 25,
+    "metadata:long_text": 25,
+    "metadata:short_text": null
+  },
+  "patterns": [
+    {
+      "scopes": ["ui_text:tmp", "ui_text:unity_ui", "ui_text:runtime_backing"],
+      "max_len": 14,
+      "require_space": true,
+      "single_line_only": true,
+      "wrap_width": 9
+    },
+    {
+      "scopes": ["ui_text:tmp", "ui_text:unity_ui"],
+      "min_len": 15,
+      "wrap_width": 19
+    },
+    {
+      "scopes": ["metadata:short_text"],
+      "text_regex": "(خروج|إيقاف|حفظ|تأكيد|إلغاء|التقدم|متأكد|تحذير)",
+      "min_len": 15,
+      "wrap_width": 19
+    }
+  ],
+  "overrides": {
+    "主菜单": 9,
+    "主菜单\n": 9,
+    "时停": 9,
+    "中途退出不会保存关卡进度": 19,
+    "铁门可以承受大量伤害，但害怕溅射、穿透等伤害。": 32
+  }
+}

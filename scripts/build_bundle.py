@@ -44,7 +44,8 @@ from lib.common import (  # noqa: E402
     resolve_locale_font,
     write_json_atomic,
 )
-from lib.rtl_shaping import align_right_rtl, shape_rtl_for_unity  # noqa: E402
+from lib.layout_wrap import LayoutWrapConfig  # noqa: E402
+from lib.rtl_shaping import align_right_rtl  # noqa: E402
 from lib.unity_binary import (  # noqa: E402
     TEXT_OFFSET,
     UI_TEXT_OFFSET,
@@ -214,8 +215,10 @@ def patch_text_assets(
     env: UnityPy.Environment,
     data_dir: Path,
     platform: str = "pc",
+    wrap_cfg: LayoutWrapConfig | None = None,
 ) -> dict[str, Any]:
     stats: dict[str, Any] = {"patched_assets": []}
+    cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig.for_data_dir(data_dir)
     almanac_dir = data_dir / "Almanac"
     strings_dir = data_dir / "Strings"
 
@@ -266,7 +269,13 @@ def patch_text_assets(
                     trans_zombies_by_id,
                 )
             updated, fields_updated, stale_fields = _patch_almanac_text_asset(
-                tree, list_key, id_key, fields, trans_by_id
+                tree,
+                list_key,
+                id_key,
+                fields,
+                trans_by_id,
+                asset_name=name,
+                wrap_cfg=cfg,
             )
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -299,15 +308,16 @@ def patch_text_assets(
                     text_val = detail_trans[orig_title]
                     if isinstance(text_val, str):
                         text_val = align_right_rtl(
-                            shape_rtl_for_unity(clean_size_tags(text_val), wrap_width=48)
+                            cfg.shape(clean_size_tags(text_val), scope="DetailStrings:text", key=orig_title)
                         )
                     detail["text"] = text_val
-                mapped_type = almanac_type_map.get(detail.get("type"), detail.get("type"))
+                raw_type = detail.get("type")
+                mapped_type = almanac_type_map.get(raw_type, raw_type)
                 if isinstance(mapped_type, str):
-                    mapped_type = shape_rtl_for_unity(mapped_type)
+                    mapped_type = cfg.shape(mapped_type, scope="DetailStrings:type", key=str(raw_type or ""))
                 detail["type"] = mapped_type
                 if orig_title in exact_strings:
-                    detail["title"] = shape_rtl_for_unity(exact_strings[orig_title])
+                    detail["title"] = cfg.shape(exact_strings[orig_title], scope="DetailStrings:title", key=orig_title)
                 updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -321,7 +331,7 @@ def patch_text_assets(
                 for route in item.get("value", {}).get("routes", []):
                     rn = route.get("routeName")
                     if rn in exact_strings:
-                        route["routeName"] = shape_rtl_for_unity(exact_strings[rn])
+                        route["routeName"] = cfg.shape(exact_strings[rn], scope="PlantEvolutionData:routeName", key=rn)
                         updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -337,12 +347,12 @@ def patch_text_assets(
                     if not val:
                         continue
                     if val in exact_strings:
-                        shaped = shape_rtl_for_unity(exact_strings[val])
+                        shaped = cfg.shape(exact_strings[val], scope=f"ShootingAlmanacIndex:{field}", key=val)
                         entry[field] = align_right_rtl(shaped) if field in ("description", "condition") else shaped
                     else:
                         rendered = _translate_with_regex(val, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            shaped = shape_rtl_for_unity(rendered)
+                            shaped = cfg.shape(rendered, scope=f"ShootingAlmanacIndex:{field}", key=val)
                             entry[field] = align_right_rtl(shaped) if field in ("description", "condition") else shaped
                 updated_entries += 1
 
@@ -352,11 +362,15 @@ def patch_text_assets(
                     if not desc:
                         continue
                     if desc in exact_strings:
-                        buff["descriptionOverride"] = align_right_rtl(shape_rtl_for_unity(exact_strings[desc]))
+                        buff["descriptionOverride"] = align_right_rtl(
+                            cfg.shape(exact_strings[desc], scope="ShootingAlmanacIndex:descriptionOverride", key=desc)
+                        )
                     else:
                         rendered = _translate_with_regex(desc, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            buff["descriptionOverride"] = align_right_rtl(shape_rtl_for_unity(rendered))
+                            buff["descriptionOverride"] = align_right_rtl(
+                                cfg.shape(rendered, scope="ShootingAlmanacIndex:descriptionOverride", key=desc)
+                            )
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
             stats["patched_assets"].append({"name": name, "entries_updated": updated_entries})
@@ -368,7 +382,9 @@ def patch_text_assets(
             for item in tree.get("datas", []):
                 desc = item.get("description")
                 if desc in exact_strings:
-                    item["description"] = align_right_rtl(shape_rtl_for_unity(exact_strings[desc]))
+                    item["description"] = align_right_rtl(
+                        cfg.shape(exact_strings[desc], scope="Goods:description", key=desc)
+                    )
                     updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -380,9 +396,13 @@ def patch_text_assets(
             updated = 0
             for talent in tree.get("talentDatas", []):
                 if talent.get("name") in exact_strings:
-                    talent["name"] = shape_rtl_for_unity(exact_strings[talent["name"]])
+                    t_name = talent["name"]
+                    talent["name"] = cfg.shape(exact_strings[t_name], scope="TalentData:name", key=t_name)
                 if talent.get("description") in exact_strings:
-                    talent["description"] = align_right_rtl(shape_rtl_for_unity(exact_strings[talent["description"]]))
+                    t_desc = talent["description"]
+                    talent["description"] = align_right_rtl(
+                        cfg.shape(exact_strings[t_desc], scope="TalentData:description", key=t_desc)
+                    )
                 updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -393,10 +413,10 @@ def patch_text_assets(
             if isinstance(help_json, dict):
                 for topic in help_json.get("topics", []):
                     if isinstance(topic, dict):
+                        topic_key = str(topic.get("id") or topic.get("title") or "")
                         for k in ("title", "body"):
                             if isinstance(topic.get(k), str):
-                                wrap_w = 22 if k == "body" else None
-                                shaped = shape_rtl_for_unity(topic[k], wrap_width=wrap_w)
+                                shaped = cfg.shape(topic[k], scope=f"LevelCreatorHelp:{k}", key=topic_key)
                                 topic[k] = align_right_rtl(shaped) if k == "body" else shaped
                 data = obj.read()
                 data.m_Script = json.dumps(help_json, ensure_ascii=False, indent=2)
@@ -441,7 +461,7 @@ def patch_text_assets(
                 if not tip_trans and isinstance(tip_val, str) and CJK_RE.search(tip_val):
                     tip_trans = _translate_with_regex(tip_val, compiled_regexs, exact_strings)
                 if tip_trans and tip_trans != tip_val:
-                    tree["tips"] = align_right_rtl(shape_rtl_for_unity(tip_trans, wrap_width=22))
+                    tree["tips"] = align_right_rtl(cfg.shape(tip_trans, scope="level_tips:tips", key=orig_name))
                     data.m_Script = json.dumps(tree, ensure_ascii=False)
                     modified = True
                     stats["tips_updated"] = stats.get("tips_updated", 0) + 1
@@ -457,8 +477,10 @@ def _patch_hover_garden_config(
     env: UnityPy.Environment,
     exact_map: dict[str, str],
     stats: dict[str, Any],
+    wrap_cfg: LayoutWrapConfig | None = None,
 ) -> None:
     """Patch HoverGardenConfig quality tier strings by binary signature."""
+    cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig()
     for obj in env.objects:
         if obj.type.name != "MonoBehaviour":
             continue
@@ -476,7 +498,7 @@ def _patch_hover_garden_config(
                 serialized_tiers = bytearray()
                 replaced_names = []
                 for orig_tier in orig_tiers:
-                    trans = shape_rtl_for_unity(exact_map.get(orig_tier, orig_tier))
+                    trans = cfg.shape(exact_map.get(orig_tier, orig_tier), scope="HoverGardenConfig:tier", key=orig_tier)
                     trans_with_space = f"{trans} " if not trans.endswith(" ") else trans
                     replaced_names.append(trans_with_space)
                     serialized_tiers.extend(serialized_string(trans_with_space))
@@ -494,8 +516,10 @@ def _patch_parallel_universe_monos(
     env: UnityPy.Environment,
     data_dir: Path,
     stats: dict[str, Any],
+    wrap_cfg: LayoutWrapConfig | None = None,
 ) -> None:
     """Patch Parallel Universe (NewPVZ) MonoBehaviour strings from JSON."""
+    cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig.for_data_dir(data_dir)
     pu_map = read_json_with_english_fallback(data_dir / "Strings", "parallel_universe_monos.json", default=None, warn=False)
     if not isinstance(pu_map, dict) or not pu_map:
         return
@@ -520,7 +544,9 @@ def _patch_parallel_universe_monos(
                     try:
                         s = raw[i + 4 : i + 4 + ln].decode("utf-8")
                         if s in pu_map:
-                            out_buf.extend(serialized_string(shape_rtl_for_unity(pu_map[s])))
+                            out_buf.extend(
+                                serialized_string(cfg.shape(pu_map[s], scope="parallel_universe_monos", key=s))
+                            )
                             i += 4 + padded_old
                             changed = True
                             pu_patched_strings += 1
@@ -695,7 +721,9 @@ def patch_ui_strings(
     env: UnityPy.Environment,
     data_dir: Path,
     platform: str = "pc",
+    wrap_cfg: LayoutWrapConfig | None = None,
 ) -> dict[str, Any]:
+    cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig.for_data_dir(data_dir)
     stats: dict[str, Any] = {
         "exact_matches": 0,
         "regex_matches": 0,
@@ -811,7 +839,9 @@ def patch_ui_strings(
                         val = val.replace("\r\n", "\n").replace("\n", "\r\n")
 
             if val is not None:
-                val = format_ui_text_for_platform(val, platform=platform, is_ui_text=is_ui_text)
+                val = format_ui_text_for_platform(
+                    val, platform=platform, is_ui_text=is_ui_text, key=text, wrap_cfg=cfg
+                )
                 new_raw = replacer(new_raw, val)
                 stats["exact_matches"] += 1
                 text_modified = True
@@ -822,7 +852,7 @@ def patch_ui_strings(
                         try:
                             translated_text = render_regex_template(repl, match, exact_map)
                             translated_text = format_ui_text_for_platform(
-                                translated_text, platform=platform, is_ui_text=is_ui_text
+                                translated_text, platform=platform, is_ui_text=is_ui_text, key=text, wrap_cfg=cfg
                             )
                             new_raw = replacer(new_raw, translated_text)
                             stats["regex_matches"] += 1
@@ -834,7 +864,7 @@ def patch_ui_strings(
                                 file=sys.stderr,
                             )
 
-        backing_res = replace_runtime_backing_text(new_raw, runtime_backing)
+        backing_res = replace_runtime_backing_text(new_raw, runtime_backing, wrap_cfg=cfg)
         if backing_res is not None:
             new_raw, _s, _t = backing_res
             stats["backing_fields"] += 1
@@ -843,8 +873,8 @@ def patch_ui_strings(
         if text_modified:
             obj.set_raw_data(new_raw)
 
-    _patch_hover_garden_config(env, exact_map, stats)
-    _patch_parallel_universe_monos(env, data_dir, stats)
+    _patch_hover_garden_config(env, exact_map, stats, wrap_cfg=cfg)
+    _patch_parallel_universe_monos(env, data_dir, stats, wrap_cfg=cfg)
 
     game_object_name_map = {
         name: exact_map[name] for name in ("铅笔", "橡皮") if name in exact_map
@@ -1233,15 +1263,19 @@ def main() -> int:
     print(f"Loading bundle {args.base_bundle}...")
     env = UnityPy.load(str(args.base_bundle))
 
+    wrap_cfg = LayoutWrapConfig.for_data_dir(args.data_dir)
     if include_strings:
         print(f"Patching TextAssets for {args.platform}...")
-        text_stats = patch_text_assets(env, args.data_dir, args.platform)
+        text_stats = patch_text_assets(env, args.data_dir, args.platform, wrap_cfg=wrap_cfg)
 
         print("Patching serialized TextMesh Pro UI strings (with 1-based regex formatting)...")
-        ui_stats = patch_ui_strings(env, args.data_dir, args.platform)
+        ui_stats = patch_ui_strings(env, args.data_dir, args.platform, wrap_cfg=wrap_cfg)
 
         print(f"Patching Fonts ({resolve_locale_font(args.data_dir).name})...")
         font_stats = patch_fonts(env, args.data_dir)
+        layout_report_path = Path(__file__).resolve().parent.parent / "tmp" / "layout_report.txt"
+        wrapped_count = wrap_cfg.write_report(layout_report_path, append_existing=False)
+        print(f"Layout wrap report written to {layout_report_path} ({wrapped_count} wrapped string(s))")
     else:
         print("Skipping TextAssets, UI strings, and Fonts (--skip-strings)...")
         text_stats = {"skipped": True}
