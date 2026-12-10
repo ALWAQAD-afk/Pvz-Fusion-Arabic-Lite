@@ -58,6 +58,7 @@ release.keystore
 qa_screenshots/
 build/
 temp/
+tmp/
 artifacts/
 decoded/
 extracted/

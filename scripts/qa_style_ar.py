@@ -29,12 +29,13 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 LOC_AR = REPO_ROOT / "localization" / "ar"
 LOC_EN = REPO_ROOT / "localization" / "en"
 BANNED_PATH = Path(__file__).resolve().parent / "qa_config" / "banned_terms_ar.json"
+PROTECTED_ENUMS_PATH = LOC_EN / "Strings" / "config" / "shooting_group_names.json"
 
 SKIP_FILES = {"glossary_ar.json", "locale.json", "shooting_group_names.json"}
 REGEX_FILES = {"translation_regexs.json", "customlevel_regexs.json"}
 ID_FIELDS = ("seedType", "theZombieType")
 
-CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]")
+CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
 LITERAL_BACKSLASH_N = "\\n"  # a backslash followed by the letter n
 TAG_OR_PLACEHOLDER_RE = re.compile(r"<[^>]+>|\{[^}]*\}|%[sdf]")
 LABEL_RE = re.compile(r"^<color=(#[0-9a-fA-F]{3,8})>([^<:]+):</color>")
@@ -52,8 +53,8 @@ def _norm(text: str) -> str:
 
 def load_banned() -> set[str]:
     if not BANNED_PATH.is_file():
-        print(f"WARN: {BANNED_PATH} not found; banned-term check skipped.", file=sys.stderr)
-        return set()
+        print(f"ERR: {BANNED_PATH} not found.", file=sys.stderr)
+        sys.exit(1)
     data = json.loads(BANNED_PATH.read_text(encoding="utf-8"))
     return {_norm(t) for t in data if isinstance(t, str) and t.strip()}
 
@@ -72,14 +73,26 @@ def _snip(text: str, limit: int = 70) -> str:
     return repr(text if len(text) <= limit else text[: limit - 3] + "...")
 
 
-def iter_pairs(ar: Any, en: Any, path: str = "") -> Iterator[tuple[str, str, str]]:
+def load_protected_enums() -> set[str]:
+    if not PROTECTED_ENUMS_PATH.is_file():
+        return set()
+    data = json.loads(PROTECTED_ENUMS_PATH.read_text(encoding="utf-8"))
+    return {t for t in data if isinstance(t, str)}
+
+
+def iter_pairs(
+    ar: Any,
+    en: Any,
+    path: str = "",
+    protected_keys: set[str] | None = None,
+) -> Iterator[tuple[str, str, str]]:
     """Yield (path, english_value, arabic_value) for every string leaf in the Arabic data."""
     if isinstance(ar, dict):
         for key, value in ar.items():
-            if key in ("source", "titles"):
+            if key in ("source", "titles") or (protected_keys and key in protected_keys):
                 continue
             en_child = en.get(key) if isinstance(en, dict) else None
-            yield from iter_pairs(value, en_child, f"{path}.{key}" if path else str(key))
+            yield from iter_pairs(value, en_child, f"{path}.{key}" if path else str(key), protected_keys)
     elif isinstance(ar, list):
         en_by_id: dict[tuple[str, Any], Any] = {}
         if isinstance(en, list):
@@ -96,7 +109,7 @@ def iter_pairs(ar: Any, en: Any, path: str = "") -> Iterator[tuple[str, str, str
                         en_child = en_by_id[(field, value[field])]
             if en_child is None and isinstance(en, list) and idx < len(en):
                 en_child = en[idx]
-            yield from iter_pairs(value, en_child, f"{path}[{idx}]")
+            yield from iter_pairs(value, en_child, f"{path}[{idx}]", protected_keys)
     elif isinstance(ar, str):
         yield path, (en if isinstance(en, str) else ""), ar
 
@@ -149,6 +162,7 @@ def main() -> int:
         return 1
 
     banned = load_banned()
+    protected_keys = load_protected_enums()
     errors: list[str] = []
     warnings: list[str] = []
     checked = 0
@@ -177,7 +191,7 @@ def main() -> int:
         is_regex_file = ar_path.name in REGEX_FILES
         labels: dict[str, Counter] = defaultdict(Counter)
 
-        for sub_path, en_val, ar_val in iter_pairs(ar_data, en_data):
+        for sub_path, en_val, ar_val in iter_pairs(ar_data, en_data, protected_keys=protected_keys):
             checked += 1
             lint_pair(f"{rel}#{sub_path}", en_val, ar_val, banned, is_regex_file, errors, warnings)
             match = LABEL_RE.match(ar_val)

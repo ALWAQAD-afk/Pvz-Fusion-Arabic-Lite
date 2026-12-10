@@ -133,6 +133,7 @@ Terms fixed by these examples: Chill = البرودة، Frozen = المتجمّ�
 - One category label written two ways inside a file («السمّ:» and «توكسيكوس:»).
 - Translating a term differently from `glossary_ar.json` (for example Odyssey must follow the glossary).
 - Leaving any Chinese text in a value.
+- الأعداد تُكتب «N نقطة صحة» و«ضررًا بقيمة N»، لا «N من الصحة» ولا «N ضرر».
 
 ## 7. Checklist before saving a batch
 1. Every value translated from the English file, no Chinese left.
