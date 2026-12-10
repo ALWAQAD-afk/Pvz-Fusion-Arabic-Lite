@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+r"""Translation-quality lint for localization/ar/ (runs alongside qa_check_ar.py).
+
+Catches the mistakes LLM translators repeat:
+1. Chinese characters left inside Arabic values.
+2. A literal backslash + n (JSON text `\\n`) instead of a real line break (JSON text `\n`).
+3. Banned (religion / curse / afterlife) stems, matched per word with Arabic prefixes handled.
+4. Line-break count different from the English source (warning).
+5. Value identical to the English source (warning: probably untranslated).
+6. Same <color=#...> category label written two different ways inside one file (warning).
+
+Usage:
+    python3 scripts/qa_style_ar.py                      # whole localization/ar/
+    python3 scripts/qa_style_ar.py --only abyss_buffs   # only paths containing this text
+    python3 scripts/qa_style_ar.py --strict             # warnings also fail the run
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+from typing import Any, Iterator
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+LOC_AR = REPO_ROOT / "localization" / "ar"
+LOC_EN = REPO_ROOT / "localization" / "en"
+BANNED_PATH = Path(__file__).resolve().parent / "qa_config" / "banned_terms_ar.json"
+
+SKIP_FILES = {"glossary_ar.json", "locale.json", "shooting_group_names.json"}
+REGEX_FILES = {"translation_regexs.json", "customlevel_regexs.json"}
+ID_FIELDS = ("seedType", "theZombieType")
+
+CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]")
+LITERAL_BACKSLASH_N = "\\n"  # a backslash followed by the letter n
+TAG_OR_PLACEHOLDER_RE = re.compile(r"<[^>]+>|\{[^}]*\}|%[sdf]")
+LABEL_RE = re.compile(r"^<color=(#[0-9a-fA-F]{3,8})>([^<:]+):</color>")
+ARABIC_WORD_RE = re.compile(r"[\u0621-\u064A]+")
+DIACRITICS_RE = re.compile(r"[\u064B-\u065F\u0670\u0640]")
+PREFIXES = ("", "و", "ف", "ب", "ل", "ك", "ال", "وال", "فال", "بال", "كال", "لل", "ولل", "فلل")
+
+
+def _norm(text: str) -> str:
+    text = DIACRITICS_RE.sub("", text)
+    for src in "أإآٱ":
+        text = text.replace(src, "ا")
+    return text.replace("ى", "ي").replace("ة", "ه")
+
+
+def load_banned() -> set[str]:
+    if not BANNED_PATH.is_file():
+        print(f"WARN: {BANNED_PATH} not found; banned-term check skipped.", file=sys.stderr)
+        return set()
+    data = json.loads(BANNED_PATH.read_text(encoding="utf-8"))
+    return {_norm(t) for t in data if isinstance(t, str) and t.strip()}
+
+
+def banned_hits(text: str, banned: set[str]) -> list[str]:
+    hits: list[str] = []
+    for token in ARABIC_WORD_RE.findall(_norm(text)):
+        for prefix in PREFIXES:
+            if token.startswith(prefix) and token[len(prefix):] in banned:
+                hits.append(token)
+                break
+    return hits
+
+
+def _snip(text: str, limit: int = 70) -> str:
+    return repr(text if len(text) <= limit else text[: limit - 3] + "...")
+
+
+def iter_pairs(ar: Any, en: Any, path: str = "") -> Iterator[tuple[str, str, str]]:
+    """Yield (path, english_value, arabic_value) for every string leaf in the Arabic data."""
+    if isinstance(ar, dict):
+        for key, value in ar.items():
+            if key in ("source", "titles"):
+                continue
+            en_child = en.get(key) if isinstance(en, dict) else None
+            yield from iter_pairs(value, en_child, f"{path}.{key}" if path else str(key))
+    elif isinstance(ar, list):
+        en_by_id: dict[tuple[str, Any], Any] = {}
+        if isinstance(en, list):
+            for item in en:
+                if isinstance(item, dict):
+                    for field in ID_FIELDS:
+                        if field in item:
+                            en_by_id[(field, item[field])] = item
+        for idx, value in enumerate(ar):
+            en_child = None
+            if isinstance(value, dict):
+                for field in ID_FIELDS:
+                    if field in value and (field, value[field]) in en_by_id:
+                        en_child = en_by_id[(field, value[field])]
+            if en_child is None and isinstance(en, list) and idx < len(en):
+                en_child = en[idx]
+            yield from iter_pairs(value, en_child, f"{path}[{idx}]")
+    elif isinstance(ar, str):
+        yield path, (en if isinstance(en, str) else ""), ar
+
+
+def lint_pair(
+    label: str,
+    en_val: str,
+    ar_val: str,
+    banned: set[str],
+    is_regex_file: bool,
+    errors: list[str],
+    warnings: list[str],
+) -> None:
+    if not ar_val.strip():
+        return
+
+    if CJK_RE.search(ar_val):
+        errors.append(f"[{label}] Chinese characters left in Arabic value: {_snip(ar_val)}")
+
+    if not is_regex_file:
+        if LITERAL_BACKSLASH_N in ar_val and LITERAL_BACKSLASH_N not in en_val:
+            errors.append(
+                f"[{label}] Literal backslash-n found (JSON text has two backslashes). "
+                f"Use a single-backslash line break like the English source: {_snip(ar_val)}"
+            )
+        if en_val and en_val.count("\n") != ar_val.count("\n"):
+            warnings.append(
+                f"[{label}] Line-break count differs: EN={en_val.count(chr(10))} vs AR={ar_val.count(chr(10))}"
+            )
+
+    hits = banned_hits(ar_val, banned)
+    if hits:
+        errors.append(f"[{label}] Banned religion/curse/afterlife wording {sorted(set(hits))}: {_snip(ar_val)}")
+
+    if en_val and ar_val.strip() == en_val.strip():
+        visible = TAG_OR_PLACEHOLDER_RE.sub("", en_val)
+        if len(re.findall(r"[A-Za-z]{3,}", visible)) >= 2:
+            warnings.append(f"[{label}] Identical to English source (untranslated?): {_snip(ar_val)}")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Translation-quality lint for localization/ar/")
+    parser.add_argument("--only", action="append", default=[], help="only check files whose path contains this text")
+    parser.add_argument("--strict", action="store_true", help="treat warnings as failures")
+    parser.add_argument("--max-lines", type=int, default=40, help="max problem lines to print per severity")
+    args = parser.parse_args()
+
+    if not LOC_AR.is_dir():
+        print(f"ERROR: {LOC_AR} does not exist.", file=sys.stderr)
+        return 1
+
+    banned = load_banned()
+    errors: list[str] = []
+    warnings: list[str] = []
+    checked = 0
+
+    for ar_path in sorted(LOC_AR.rglob("*.json")):
+        if ar_path.name in SKIP_FILES:
+            continue
+        rel = ar_path.relative_to(LOC_AR).as_posix()
+        if args.only and not any(fragment in rel for fragment in args.only):
+            continue
+
+        try:
+            ar_data = json.loads(ar_path.read_text(encoding="utf-8"))
+        except Exception as exc:  # qa_check_ar.py reports JSON syntax errors in detail
+            warnings.append(f"[{rel}] Could not parse JSON: {exc}")
+            continue
+
+        en_path = LOC_EN / rel
+        en_data: Any = None
+        if en_path.is_file():
+            try:
+                en_data = json.loads(en_path.read_text(encoding="utf-8"))
+            except Exception:
+                en_data = None
+
+        is_regex_file = ar_path.name in REGEX_FILES
+        labels: dict[str, Counter] = defaultdict(Counter)
+
+        for sub_path, en_val, ar_val in iter_pairs(ar_data, en_data):
+            checked += 1
+            lint_pair(f"{rel}#{sub_path}", en_val, ar_val, banned, is_regex_file, errors, warnings)
+            match = LABEL_RE.match(ar_val)
+            if match:
+                labels[match.group(1).lower()][match.group(2).strip()] += 1
+
+        for color, counter in labels.items():
+            if len(counter) > 1:
+                variants = ", ".join(f"{name} x{count}" for name, count in counter.most_common())
+                warnings.append(f"[{rel}] Category label for color {color} is inconsistent: {variants}")
+
+    print(
+        f"Style QA: {checked} string(s) checked, {len(errors)} error(s), {len(warnings)} warning(s)"
+    )
+    for warning in warnings[: args.max_lines]:
+        print(f"  WARN: {warning}")
+    for error in errors[: args.max_lines]:
+        print(f"  ERR:  {error}", file=sys.stderr)
+
+    failed = bool(errors) or (args.strict and bool(warnings))
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
