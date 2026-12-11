@@ -57,7 +57,13 @@
     "Modifier": "معدِّل",
     "Ascension": "ارتقاء",
     "Subspecies": "سلالة فرعية",
-    "Ultimate": "القدرة القصوى"
+    "Ultimate": "القدرة القصوى",
+    "Ultimate (plant/zombie name prefix)": "الفائق",
+    "Super (plant/zombie name prefix)": "الخارق",
+    "X God (plant name, e.g. Sun God Cabbage-pult)": "X الأسطوري",
+    "Curse": "الشؤم",
+    "Cursed": "مشؤوم",
+    "Curse stacks": "تراكمات الشؤم"
   },
   "plants": {
     "Peashooter": "رامي البازلاء",

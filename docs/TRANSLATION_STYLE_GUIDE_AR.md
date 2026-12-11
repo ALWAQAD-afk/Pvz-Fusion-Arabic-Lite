@@ -68,8 +68,8 @@ No deity, creed, afterlife, devil, curse or ritual references. Rewrite the meani
 | Freeze duration is extended by {value}%. | تطول مدة التجميد بنسبة {value}%. |
 | When a plant dies, it freezes nearby zombies for 1s. | عند موت النبتة، تُجمّد الزومبي القريبين منها لمدة ثانية. |
 | After being frozen, zombies take {value}% increased damage from the next hit. | بعد أن يتجمّد الزومبي، يتلقى في الضربة التالية ضررًا أكبر بنسبة {value}%. |
-| When a zombie is frozen, nearby zombies are inflicted with Chill. | عند تجمّد أي زومبي، تصيب البرودة الزومبي القريبين منه. |
-| Zombies without armor have a {value}% chance to be inflicted with Chill when damaged. | للزومبي غير المدرّع فرصة {value}% لأن تصيبه البرودة عند تلقيه الضرر. |
+| When a zombie is frozen, nearby zombies are inflicted with Chill. | عند تجمّد أي زومبي، يُصاب الزومبي القريبون منه بالإبطاء. |
+| Zombies without armor have a {value}% chance to be inflicted with Chill when damaged. | للزومبي غير المدرّع فرصة {value}% لأن يُصاب بالإبطاء عند تلقيه الضرر. |
 | Frozen zombies take {value} damage when they thaw. | يتلقى الزومبي المتجمّد ضررًا بقيمة {value} عند زوال التجمّد. |
 | Hypnotized zombies deal {value}% more damage when biting zombies of the same type. | يُلحق الزومبي المسحور ضررًا أكبر بنسبة {value}% عند عضّ زومبي من النوع نفسه. |
 | Hypnotized zombies have a {value}% chance to hypnotize their target when biting. | للزومبي المسحور فرصة {value}% لسحر هدفه عند العضّ. |
@@ -124,7 +124,7 @@ No deity, creed, afterlife, devil, curse or ritual references. Rewrite the meani
 | Lethal Plague | الطاعون القاتل |
 | Overdose | الجرعة الزائدة |
 
-Terms fixed by these examples: Chill = البرودة، Frozen = المتجمّد، Freeze = التجميد، Hypnotized = المسحور، Enflamed = المشتعل، Poison = السمّ، Blessing = الحصانة، Jalapeno = لهب الفلفل، Gloves = القفاز، Mallet = المطرقة، Mystery-box Zombie = زومبي الصندوق الغامض. `glossary_ar.json` still wins over this list.
+Terms fixed by these examples: Chill = إبطاء (Chilled = مبطأ، as in the glossary)، Frozen = المتجمّد، Freeze = التجميد، Hypnotized = المسحور، Enflamed = المشتعل، Poison = السمّ، Blessing = الحصانة، Jalapeno = لهب الفلفل، Gloves = القفاز، Mallet = المطرقة، Mystery-box Zombie = زومبي الصندوق الغامض، Curse = الشؤم (Cursed = مشؤوم، curse stacks = تراكمات الشؤم)، Ultimate as a plant/zombie name prefix = الفائق، Super as a name prefix = الخارق، "X God" in a plant name = X الأسطوري (for example Ultimate Sun God Cabbage-pult = قاذف ملفوف الشمس الأسطوري الفائق). `glossary_ar.json` still wins over this list.
 
 ## 6. Frequent mistakes (wrong → right)
 - «نباتات نظام التبريد» → «النباتات الجليدية» (never translate "Cryo-system" word for word).
