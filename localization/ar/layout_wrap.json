@@ -11,6 +11,7 @@
     "ZombieStrings:introduce": 32,
     "ZombieStrings:info": 32,
     "ZombieStrings:name": null,
+    "changelog:text": 42,
     "parallel_universe_monos": 32,
     "ShootingAlmanacIndex:description": 32,
     "ShootingAlmanacIndex:condition": 32,
@@ -35,15 +36,8 @@
   },
   "patterns": [
     {
-      "scopes": ["ui_text:tmp", "ui_text:unity_ui", "ui_text:runtime_backing"],
-      "max_len": 14,
-      "require_space": true,
-      "single_line_only": true,
-      "wrap_width": 9
-    },
-    {
       "scopes": ["ui_text:tmp", "ui_text:unity_ui"],
-      "min_len": 15,
+      "min_len": 24,
       "wrap_width": 19
     },
     {
@@ -58,6 +52,48 @@
     "主菜单\n": 9,
     "时停": 9,
     "中途退出不会保存关卡进度": 19,
-    "铁门可以承受大量伤害，但害怕溅射、穿透等伤害。": 32
+    "铁门可以承受大量伤害，但害怕溅射、穿透等伤害。": 32,
+    "点击这里关注画师机鱼吐司": 22
+  },
+  "align": {
+    "default": "auto",
+    "scopes": {
+      "DetailStrings:text": "right",
+      "DetailStrings:title": "untouched",
+      "DetailStrings:type": "untouched",
+      "LawnStrings:introduce": "right",
+      "LawnStrings:info": "right",
+      "LawnStrings:cost": "right",
+      "LawnStrings:name": "untouched",
+      "ZombieStrings:introduce": "right",
+      "ZombieStrings:info": "right",
+      "ZombieStrings:name": "untouched",
+      "changelog:text": "right",
+      "parallel_universe_monos": "auto",
+      "ShootingAlmanacIndex:description": "right",
+      "ShootingAlmanacIndex:condition": "right",
+      "ShootingAlmanacIndex:descriptionOverride": "right",
+      "ShootingAlmanacIndex:title": "untouched",
+      "ShootingAlmanacIndex:group": "untouched",
+      "Goods:description": "right",
+      "TalentData:description": "right",
+      "TalentData:name": "untouched",
+      "LevelCreatorHelp:body": "right",
+      "LevelCreatorHelp:title": "untouched",
+      "PlantEvolutionData:routeName": "untouched",
+      "HoverGardenConfig:tier": "untouched",
+      "level_tips:tips": "right",
+      "ui_text:credits": "untouched",
+      "ui_text:runtime_backing": "untouched",
+      "metadata:modifier": "auto",
+      "metadata:long_text": "auto",
+      "metadata:short_text": "auto"
+    },
+    "overrides": {
+      "主菜单": "untouched",
+      "主菜单\n": "untouched",
+      "时停": "untouched",
+      "点击这里关注画师机鱼吐司": "untouched"
+    }
   }
 }

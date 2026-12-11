@@ -344,16 +344,31 @@ def _wrap_logical_line(line: str, wrap_width: int) -> list[str]:
 
 
 _NON_CENTER_ALIGN_RE = re.compile(r"<align=(?:left|justified|flush)>", re.IGNORECASE)
+_CLOSE_ALIGN_RE = re.compile(r"</align>", re.IGNORECASE)
+_STARTS_WITH_ALIGN_RE = re.compile(r"^\s*<align=", re.IGNORECASE)
 
 
 def align_right_rtl(text: str) -> str:
-    """Right-align Arabic/RTL TMP text (single-line or multi-line), preserving <align=center>."""
+    """Right-align Arabic/RTL TMP text while preserving <align=center> blocks."""
     if not isinstance(text, str) or not RTL_CHAR_RE.search(text):
         return text
     updated = _NON_CENTER_ALIGN_RE.sub("<align=right>", text)
-    if "<align=" in updated.lower():
-        return updated
-    return "<align=right>" + updated
+    if "<align=" not in updated.lower():
+        return "<align=right>" + updated
+    # When a centered header closes with </align> and RTL body text follows,
+    # re-apply <align=right> after </align> so the body doesn't revert to Left.
+    if _CLOSE_ALIGN_RE.search(updated):
+        parts = _CLOSE_ALIGN_RE.split(updated)
+        rebuilt = [parts[0]]
+        for tail in parts[1:]:
+            if RTL_CHAR_RE.search(tail) and not _STARTS_WITH_ALIGN_RE.match(tail):
+                rebuilt.append("</align><align=right>" + tail)
+            else:
+                rebuilt.append("</align>" + tail)
+        updated = "".join(rebuilt)
+    if not _STARTS_WITH_ALIGN_RE.match(updated):
+        updated = "<align=right>" + updated
+    return updated
 
 
 def align_right_multiline(text: str) -> str:

@@ -8,11 +8,20 @@ from typing import Any
 
 from .common import NORMALIZE_PERCENT_SIZE_RE, clean_size_tags, normalize_almanac_text
 from .layout_wrap import LayoutWrapConfig
-from .rtl_shaping import align_right_rtl
 
 TEXT_OFFSET = 88
 UI_TEXT_OFFSET = 144
 INPUT_FIELD_MARKER = struct.pack("<I", 0x3F40C0C1)
+
+_TMP_H_ALIGN_NAMES: dict[int, str] = {
+    1: "left",
+    2: "center",
+    4: "right",
+    8: "justified",
+    16: "flush",
+    32: "geometry",
+}
+_TMP_V_ALIGN_VALUES = frozenset({256, 512, 1024, 2048, 4096, 8192})
 
 
 def serialized_string(value: str) -> bytes:
@@ -54,6 +63,50 @@ def replace_tmp_text(raw: bytes, value: str) -> bytes:
         raise ValueError("object does not contain a supported TMP text field")
     _old, old_end = parsed
     return raw[:TEXT_OFFSET] + serialized_string(value) + raw[old_end:]
+
+
+def read_tmp_alignment(raw: bytes) -> tuple[int, str, int, int] | None:
+    """Locate and read TMP (m_HorizontalAlignment, m_VerticalAlignment, m_textAlignment).
+
+    Returns ``(offset, h_align_name, v_align, text_align)`` when the exact TMP
+    bitmask invariant ``text_align == (h_align | v_align)`` matches, else ``None``.
+    """
+    parsed = read_tmp_text(raw)
+    if parsed is None:
+        return None
+    _text, text_end = parsed
+    # Standard TMP 3.x offset is text_end + 220 (after m_fontSize at +192);
+    # scan a narrow 4-byte-aligned window as fallback across minor TMP revisions.
+    candidates = [text_end + 220] + [
+        off for off in range(text_end + 200, text_end + 264, 4) if off != text_end + 220
+    ]
+    n = len(raw)
+    for off in candidates:
+        if off < text_end or off + 12 > n:
+            continue
+        h_align, v_align, text_align = struct.unpack_from("<3i", raw, off)
+        h_name = _TMP_H_ALIGN_NAMES.get(h_align)
+        if h_name is not None and v_align in _TMP_V_ALIGN_VALUES and text_align == (h_align | v_align):
+            return off, h_name, v_align, text_align
+    return None
+
+
+def patch_tmp_alignment_to_right(raw: bytes) -> tuple[bytes, str | None]:
+    """Patch TMP component horizontal alignment from Left/Justified to Right in-place.
+
+    Returns ``(updated_raw, component_align_before)`` where ``component_align_before``
+    is ``"left"`` / ``"justified"`` / ``"center"`` / ``"right"`` / ``None`` (unknown).
+    """
+    info = read_tmp_alignment(raw)
+    if info is None:
+        return raw, None
+    off, h_name, v_align, _text_align = info
+    if h_name in ("left", "justified"):
+        buf = bytearray(raw)
+        new_h = 4  # HorizontalAlignmentOptions.Right
+        struct.pack_into("<3i", buf, off, new_h, v_align, new_h | v_align)
+        return bytes(buf), h_name
+    return raw, h_name
 
 
 def read_ui_text(raw: bytes, valid_ids: set[int] | None = None) -> tuple[str, int] | None:
@@ -138,29 +191,37 @@ def format_ui_text_for_platform(
     platform: str,
     is_ui_text: bool,
     key: str = "",
+    scope: str | None = None,
+    component_align: str | None = None,
     wrap_cfg: LayoutWrapConfig | None = None,
 ) -> str:
-    """Apply platform-specific TMP/UI size-tag formatting and RTL shaping rules."""
+    """Apply platform-specific TMP/UI size-tag formatting, RTL shaping, and alignment rules."""
     cfg = wrap_cfg if wrap_cfg is not None else LayoutWrapConfig()
     if "Credits" in text and "蓝飘飘fly" in text:
         clean_val = clean_size_tags(text)
         formatted = f"<size=80%>{clean_val}</size>" if platform == "pc" else f"<size=16>{clean_val}</size>"
-        return cfg.shape(formatted, scope="ui_text:credits", key=key)
+        resolved_scope = scope or "ui_text:credits"
+        shaped = cfg.shape(formatted, scope=resolved_scope, key=key)
+        aligned, _ = cfg.apply_alignment(
+            shaped, resolved_scope, key=key, component_align=component_align, allow_rich_tag=False
+        )
+        return aligned
     if is_ui_text:
-        return cfg.shape(clean_size_tags(text, keep_percent=False), scope="ui_text:unity_ui", key=key)
+        resolved_scope = scope or "ui_text:unity_ui"
+        shaped = cfg.shape(clean_size_tags(text, keep_percent=False), scope=resolved_scope, key=key)
+        aligned, _ = cfg.apply_alignment(
+            shaped, resolved_scope, key=key, component_align=component_align, allow_rich_tag=False
+        )
+        return aligned
+    resolved_scope = scope or "ui_text:tmp"
     if platform == "pc":
-        shaped = cfg.shape(clean_size_tags(text, keep_percent=True), scope="ui_text:tmp", key=key)
+        shaped = cfg.shape(clean_size_tags(text, keep_percent=True), scope=resolved_scope, key=key)
     else:
-        shaped = cfg.shape(NORMALIZE_PERCENT_SIZE_RE.sub(r"<size=\1>", text), scope="ui_text:tmp", key=key)
-    vis_len = len(re.sub(r"<[^>]+>", "", text).strip())
-    if (
-        "\n" in shaped
-        or "\\n" in shaped
-        or vis_len > 30
-        or re.search(r"<align=(?:left|justified|flush)>", shaped, re.IGNORECASE)
-    ):
-        shaped = align_right_rtl(shaped)
-    return shaped
+        shaped = cfg.shape(NORMALIZE_PERCENT_SIZE_RE.sub(r"<size=\1>", text), scope=resolved_scope, key=key)
+    aligned, _ = cfg.apply_alignment(
+        shaped, resolved_scope, key=key, component_align=component_align, allow_rich_tag=True
+    )
+    return aligned
 
 
 def patch_almanac_text_asset(
@@ -217,13 +278,10 @@ def patch_almanac_text_asset(
                 val = val.lstrip("\r\n")
                 if not val.endswith("\n"):
                     val = val + "\n"
-            shaped = cfg.shape(
-                val,
-                scope=f"{resolved_asset}:{field_name}",
-                key=f"{item_id}.{field_name}",
-            )
-            if field_name in ("introduce", "info", "cost"):
-                shaped = align_right_rtl(shaped)
+            field_scope = f"{resolved_asset}:{field_name}"
+            field_key = f"{item_id}.{field_name}"
+            shaped = cfg.shape(val, scope=field_scope, key=field_key)
+            shaped, _ = cfg.apply_alignment(shaped, field_scope, key=field_key)
             item[field_name] = shaped
             fields_updated += 1
             entry_touched = True

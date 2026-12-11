@@ -39,7 +39,6 @@ from lib.common import (  # noqa: E402
     write_json_atomic,
 )
 from lib.layout_wrap import LayoutWrapConfig  # noqa: E402
-from lib.rtl_shaping import align_right_rtl  # noqa: E402
 from lib.il2cpp_metadata import (  # noqa: E402
     MAGIC,
     DefinitionLayout,
@@ -1051,8 +1050,11 @@ def main() -> int:
             scope=meta_scope,
             key=literal.text,
         )
-        if is_long_buff or "\n" in translated_text or "\\n" in translated_text:
-            translated_text = align_right_rtl(translated_text)
+        translated_text, _ = wrap_cfg.apply_alignment(
+            translated_text,
+            meta_scope,
+            key=literal.text,
+        )
         final_methods.append(method)
         if CJK_RE.search(translated_text):
             cjk_after += 1

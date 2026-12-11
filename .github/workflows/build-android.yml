@@ -114,6 +114,14 @@ jobs:
           name: PvZ-Fusion-Arabic-Android
           path: build/PvZ-Fusion-Arabic-Android.apk
 
+      - name: Upload layout wrap report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: layout-wrap-report
+          path: tmp/layout_report.txt
+          if-no-files-found: warn
+
       - name: Publish to GitHub Releases (Obtainium-ready)
         uses: softprops/action-gh-release@v2
         with:

@@ -45,13 +45,14 @@ from lib.common import (  # noqa: E402
     write_json_atomic,
 )
 from lib.layout_wrap import LayoutWrapConfig  # noqa: E402
-from lib.rtl_shaping import align_right_rtl  # noqa: E402
 from lib.unity_binary import (  # noqa: E402
     TEXT_OFFSET,
     UI_TEXT_OFFSET,
     format_ui_text_for_platform,
     patch_almanac_text_asset as _patch_almanac_text_asset,
+    patch_tmp_alignment_to_right,
     read_input_field_text,
+    read_tmp_alignment,
     read_tmp_text,
     read_ui_text,
     replace_input_field_text,
@@ -307,9 +308,8 @@ def patch_text_assets(
                 if orig_title in detail_trans:
                     text_val = detail_trans[orig_title]
                     if isinstance(text_val, str):
-                        text_val = align_right_rtl(
-                            cfg.shape(clean_size_tags(text_val), scope="DetailStrings:text", key=orig_title)
-                        )
+                        shaped = cfg.shape(clean_size_tags(text_val), scope="DetailStrings:text", key=orig_title)
+                        text_val, _ = cfg.apply_alignment(shaped, "DetailStrings:text", key=orig_title)
                     detail["text"] = text_val
                 raw_type = detail.get("type")
                 mapped_type = almanac_type_map.get(raw_type, raw_type)
@@ -347,13 +347,15 @@ def patch_text_assets(
                     if not val:
                         continue
                     if val in exact_strings:
-                        shaped = cfg.shape(exact_strings[val], scope=f"ShootingAlmanacIndex:{field}", key=val)
-                        entry[field] = align_right_rtl(shaped) if field in ("description", "condition") else shaped
+                        f_scope = f"ShootingAlmanacIndex:{field}"
+                        shaped = cfg.shape(exact_strings[val], scope=f_scope, key=val)
+                        entry[field], _ = cfg.apply_alignment(shaped, f_scope, key=val)
                     else:
                         rendered = _translate_with_regex(val, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            shaped = cfg.shape(rendered, scope=f"ShootingAlmanacIndex:{field}", key=val)
-                            entry[field] = align_right_rtl(shaped) if field in ("description", "condition") else shaped
+                            f_scope = f"ShootingAlmanacIndex:{field}"
+                            shaped = cfg.shape(rendered, scope=f_scope, key=val)
+                            entry[field], _ = cfg.apply_alignment(shaped, f_scope, key=val)
                 updated_entries += 1
 
             for plant in tree.get("plants", []):
@@ -362,14 +364,20 @@ def patch_text_assets(
                     if not desc:
                         continue
                     if desc in exact_strings:
-                        buff["descriptionOverride"] = align_right_rtl(
-                            cfg.shape(exact_strings[desc], scope="ShootingAlmanacIndex:descriptionOverride", key=desc)
+                        shaped = cfg.shape(
+                            exact_strings[desc], scope="ShootingAlmanacIndex:descriptionOverride", key=desc
+                        )
+                        buff["descriptionOverride"], _ = cfg.apply_alignment(
+                            shaped, "ShootingAlmanacIndex:descriptionOverride", key=desc
                         )
                     else:
                         rendered = _translate_with_regex(desc, compiled_regexs, exact_strings)
                         if rendered is not None:
-                            buff["descriptionOverride"] = align_right_rtl(
-                                cfg.shape(rendered, scope="ShootingAlmanacIndex:descriptionOverride", key=desc)
+                            shaped = cfg.shape(
+                                rendered, scope="ShootingAlmanacIndex:descriptionOverride", key=desc
+                            )
+                            buff["descriptionOverride"], _ = cfg.apply_alignment(
+                                shaped, "ShootingAlmanacIndex:descriptionOverride", key=desc
                             )
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -382,9 +390,8 @@ def patch_text_assets(
             for item in tree.get("datas", []):
                 desc = item.get("description")
                 if desc in exact_strings:
-                    item["description"] = align_right_rtl(
-                        cfg.shape(exact_strings[desc], scope="Goods:description", key=desc)
-                    )
+                    shaped = cfg.shape(exact_strings[desc], scope="Goods:description", key=desc)
+                    item["description"], _ = cfg.apply_alignment(shaped, "Goods:description", key=desc)
                     updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -400,9 +407,8 @@ def patch_text_assets(
                     talent["name"] = cfg.shape(exact_strings[t_name], scope="TalentData:name", key=t_name)
                 if talent.get("description") in exact_strings:
                     t_desc = talent["description"]
-                    talent["description"] = align_right_rtl(
-                        cfg.shape(exact_strings[t_desc], scope="TalentData:description", key=t_desc)
-                    )
+                    shaped = cfg.shape(exact_strings[t_desc], scope="TalentData:description", key=t_desc)
+                    talent["description"], _ = cfg.apply_alignment(shaped, "TalentData:description", key=t_desc)
                 updated += 1
             data.m_Script = json.dumps(tree, ensure_ascii=False, indent=4)
             data.save()
@@ -416,8 +422,9 @@ def patch_text_assets(
                         topic_key = str(topic.get("id") or topic.get("title") or "")
                         for k in ("title", "body"):
                             if isinstance(topic.get(k), str):
-                                shaped = cfg.shape(topic[k], scope=f"LevelCreatorHelp:{k}", key=topic_key)
-                                topic[k] = align_right_rtl(shaped) if k == "body" else shaped
+                                k_scope = f"LevelCreatorHelp:{k}"
+                                shaped = cfg.shape(topic[k], scope=k_scope, key=topic_key)
+                                topic[k], _ = cfg.apply_alignment(shaped, k_scope, key=topic_key)
                 data = obj.read()
                 data.m_Script = json.dumps(help_json, ensure_ascii=False, indent=2)
                 data.save()
@@ -461,7 +468,8 @@ def patch_text_assets(
                 if not tip_trans and isinstance(tip_val, str) and CJK_RE.search(tip_val):
                     tip_trans = _translate_with_regex(tip_val, compiled_regexs, exact_strings)
                 if tip_trans and tip_trans != tip_val:
-                    tree["tips"] = align_right_rtl(cfg.shape(tip_trans, scope="level_tips:tips", key=orig_name))
+                    shaped = cfg.shape(tip_trans, scope="level_tips:tips", key=orig_name)
+                    tree["tips"], _ = cfg.apply_alignment(shaped, "level_tips:tips", key=orig_name)
                     data.m_Script = json.dumps(tree, ensure_ascii=False)
                     modified = True
                     stats["tips_updated"] = stats.get("tips_updated", 0) + 1
@@ -544,9 +552,9 @@ def _patch_parallel_universe_monos(
                     try:
                         s = raw[i + 4 : i + 4 + ln].decode("utf-8")
                         if s in pu_map:
-                            out_buf.extend(
-                                serialized_string(cfg.shape(pu_map[s], scope="parallel_universe_monos", key=s))
-                            )
+                            shaped = cfg.shape(pu_map[s], scope="parallel_universe_monos", key=s)
+                            aligned, _ = cfg.apply_alignment(shaped, "parallel_universe_monos", key=s)
+                            out_buf.extend(serialized_string(aligned))
                             i += 4 + padded_old
                             changed = True
                             pu_patched_strings += 1
@@ -767,10 +775,14 @@ def patch_ui_strings(
             fallback_changelog_path = resolve_data_file(en_strings_dir, "changelog.txt")
             if fallback_changelog_path.is_file():
                 en_changelog = fallback_changelog_path.read_text(encoding="utf-8-sig")
+    changelog_key: str | None = None
+    changelog_norm: str | None = None
     if cn_changelog_path.is_file() and en_changelog.strip():
         cn_changelog = cn_changelog_path.read_text(encoding="utf-8-sig")
         if cn_changelog.strip():
             exact_map[cn_changelog] = en_changelog
+            changelog_key = cn_changelog
+            changelog_norm = cn_changelog.replace("\r", "").strip()
 
     compiled_regexs = _load_compiled_regex_pairs(
         strings_dir, ("translation_regexs.json", "customlevel_regexs.json")
@@ -838,11 +850,26 @@ def patch_ui_strings(
                     elif "\r\n" in text:
                         val = val.replace("\r\n", "\n").replace("\n", "\r\n")
 
+            is_changelog = changelog_key is not None and (text == changelog_key or norm_text == changelog_norm)
+            ui_scope = "changelog:text" if is_changelog else None
+            tmp_align_info = read_tmp_alignment(raw) if (not is_ui_text and not is_input_field) else None
+            comp_align = tmp_align_info[1] if tmp_align_info is not None else None
+
             if val is not None:
                 val = format_ui_text_for_platform(
-                    val, platform=platform, is_ui_text=is_ui_text, key=text, wrap_cfg=cfg
+                    val,
+                    platform=platform,
+                    is_ui_text=is_ui_text,
+                    key=text,
+                    scope=ui_scope,
+                    component_align=comp_align,
+                    wrap_cfg=cfg,
                 )
                 new_raw = replacer(new_raw, val)
+                if not is_ui_text and not is_input_field and comp_align in ("left", "justified"):
+                    policy = cfg.resolve_align_policy(ui_scope or "ui_text:tmp", text)
+                    if policy in ("auto", "right"):
+                        new_raw, _ = patch_tmp_alignment_to_right(new_raw)
                 stats["exact_matches"] += 1
                 text_modified = True
             else:
@@ -852,9 +879,19 @@ def patch_ui_strings(
                         try:
                             translated_text = render_regex_template(repl, match, exact_map)
                             translated_text = format_ui_text_for_platform(
-                                translated_text, platform=platform, is_ui_text=is_ui_text, key=text, wrap_cfg=cfg
+                                translated_text,
+                                platform=platform,
+                                is_ui_text=is_ui_text,
+                                key=text,
+                                scope=ui_scope,
+                                component_align=comp_align,
+                                wrap_cfg=cfg,
                             )
                             new_raw = replacer(new_raw, translated_text)
+                            if not is_ui_text and not is_input_field and comp_align in ("left", "justified"):
+                                policy = cfg.resolve_align_policy(ui_scope or "ui_text:tmp", text)
+                                if policy in ("auto", "right"):
+                                    new_raw, _ = patch_tmp_alignment_to_right(new_raw)
                             stats["regex_matches"] += 1
                             text_modified = True
                             break

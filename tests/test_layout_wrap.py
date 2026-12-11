@@ -1,7 +1,8 @@
-"""Unit tests for scripts/lib/layout_wrap.py and localization/ar/layout_wrap.json."""
+"""Unit tests for scripts/lib/layout_wrap.py, TMP alignment patching, and localization/ar/layout_wrap.json."""
 
 from __future__ import annotations
 
+import struct
 import sys
 import tempfile
 import unittest
@@ -13,7 +14,21 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from lib.layout_wrap import LayoutWrapConfig  # noqa: E402
-from lib.rtl_shaping import shape_rtl_for_unity  # noqa: E402
+from lib.rtl_shaping import align_right_rtl, shape_rtl_for_unity  # noqa: E402
+from lib.unity_binary import (  # noqa: E402
+    TEXT_OFFSET,
+    patch_tmp_alignment_to_right,
+    read_tmp_alignment,
+    serialized_string,
+)
+
+
+def _make_tmp_raw(text: str, h_align: int, v_align: int = 512) -> bytes:
+    """Build a minimal synthetic TMP MonoBehaviour binary with m_text and alignment fields."""
+    prefix = b"\x00" * TEXT_OFFSET + serialized_string(text)
+    padding = b"\x00" * 220
+    align_bytes = struct.pack("<3i", h_align, v_align, h_align | v_align)
+    return prefix + padding + align_bytes + b"\x00" * 16
 
 
 class TestLayoutWrap(unittest.TestCase):
@@ -28,6 +43,7 @@ class TestLayoutWrap(unittest.TestCase):
         self.assertEqual(self.cfg.resolve("LawnStrings:introduce"), 32)
         self.assertEqual(self.cfg.resolve("ZombieStrings:info"), 32)
         self.assertEqual(self.cfg.resolve("ZombieStrings:introduce"), 32)
+        self.assertEqual(self.cfg.resolve("changelog:text"), 42)
         self.assertEqual(self.cfg.resolve("parallel_universe_monos"), 32)
         self.assertEqual(self.cfg.resolve("level_tips:tips"), 19)
         self.assertEqual(self.cfg.resolve("metadata:modifier"), 25)
@@ -48,6 +64,16 @@ class TestLayoutWrap(unittest.TestCase):
         self.assertEqual(len(slow_lines), 2)
         self.assertIn(shape_rtl_for_unity("الوضع"), slow_lines[0])
         self.assertIn(shape_rtl_for_unity("البطيء"), slow_lines[1])
+
+        # Toast Fish artist banner -> wrapped at 22
+        toast = self.cfg.shape(
+            "اضغط لمتابعة الرسام: Fish Toast",
+            scope="ui_text:tmp",
+            key="点击这里关注画师机鱼吐司",
+        )
+        toast_lines = toast.split("\n")
+        self.assertEqual(len(toast_lines), 2)
+        self.assertIn(shape_rtl_for_unity("اضغط"), toast_lines[0])
 
         # Pause dialog -> wrapped at 19, first line starts with الخروج
         pause_msg = self.cfg.shape(
@@ -70,19 +96,15 @@ class TestLayoutWrap(unittest.TestCase):
         self.assertIn(shape_rtl_for_unity("يمتصّ"), door_lines[0])
         self.assertIn(shape_rtl_for_unity("والاختراق"), door_lines[-1])
 
-    def test_pattern_matching_short_button_and_dialog(self) -> None:
-        # Short UI button (<15 chars with space) -> 9
+    def test_almanac_buttons_not_wrapped_and_min_len_24(self) -> None:
+        # «عرض النباتات» and «عرض الزومبي» fit on one line -> must NOT be wrapped
+        self.assertIsNone(self.cfg.resolve("ui_text:tmp", key="查看植物", text="عرض النباتات"))
+        self.assertIsNone(self.cfg.resolve("ui_text:tmp", key="查看僵尸", text="عرض الزومبي"))
+        # 23-char UI text -> still not wrapped
+        self.assertIsNone(self.cfg.resolve("ui_text:tmp", key="短句", text="هذا نص طوله ثلاث وعشرون"))
+        # >=24-char UI dialog -> wrapped at 19
         self.assertEqual(
-            self.cfg.resolve("ui_text:tmp", key="测试按钮", text="بدء اللعب"),
-            9,
-        )
-        # Single-word short UI button (no space) -> None (not matched by short-button rule)
-        self.assertIsNone(
-            self.cfg.resolve("ui_text:tmp", key="开始", text="ابدأ"),
-        )
-        # Long UI dialog (>=15 chars) -> 19
-        self.assertEqual(
-            self.cfg.resolve("ui_text:tmp", key="任意对话", text="هل تريد حقًا الخروج من هذه المرحلة؟"),
+            self.cfg.resolve("ui_text:tmp", key="任意对话", text="هل تريد حقًا الخروج من هذه المرحلة الآن؟"),
             19,
         )
 
@@ -99,20 +121,86 @@ class TestLayoutWrap(unittest.TestCase):
         self.assertEqual(custom.resolve("s1", key="other", text="نص"), 30)
         self.assertEqual(custom.resolve("s2", key="other", text="نص"), 20)
 
-    def test_report_generation_sorting_and_highlight(self) -> None:
+    def test_report_added_lines_sorting_and_highlight(self) -> None:
         cfg = LayoutWrapConfig({"scopes": {"test": 10}})
-        cfg.shape("كلمة أولى كلمة ثانية كلمة ثالثة كلمة رابعة كلمة خامسة كلمة سادسة", scope="test", key="long_key")
-        cfg.shape("القائمة الرئيسية", scope="test", key="short_key")
+        # Already has 5 lines, wrapping adds only 1 line -> added_lines=1 (NOT >4!)
+        cfg.shape("سطر\nسطر\nسطر\nسطر\nالقائمة الرئيسية", scope="test", key="pre_multiline")
+        # Single line wrapped into 6 lines -> added_lines=5 (>4, MUST be highlighted!)
+        cfg.shape(
+            "كلمة أولى كلمة ثانية كلمة ثالثة كلمة رابعة كلمة خامسة كلمة سادسة",
+            scope="test",
+            key="heavy_wrap",
+        )
 
         with tempfile.TemporaryDirectory() as tmpdir:
             report_path = Path(tmpdir) / "layout_report.txt"
             count = cfg.write_report(report_path)
             self.assertEqual(count, 2)
             content = report_path.read_text(encoding="utf-8")
-            self.assertIn("HIGHLIGHTED (>4 lines)", content)
-            self.assertIn("[>4]\ttest\tlong_key\t10\t", content)
-            self.assertIn("\ttest\tshort_key\t10\t2", content)
-            self.assertLess(content.index("long_key"), content.index("short_key"))
+            self.assertIn("HIGHLIGHTED (added_lines > 4)", content)
+            self.assertIn("[>4]\ttest\theavy_wrap\t10\t", content)
+            self.assertIn("\ttest\tpre_multiline\t10\t6\t1", content)
+            self.assertNotIn("[>4]\ttest\tpre_multiline", content)
+            self.assertLess(content.index("heavy_wrap"), content.index("pre_multiline"))
+
+    def test_alignment_decisions_right_center_untouched(self) -> None:
+        # 1. Known TMP component alignment: Left -> right, Justified -> right, Center -> center, Right -> untouched
+        txt_left, dec_left = self.cfg.apply_alignment(
+            "نص عربي طويل", "ui_text:tmp", key="k1", component_align="left"
+        )
+        self.assertEqual(dec_left, "right")
+        self.assertTrue(txt_left.startswith("<align=right>"))
+
+        txt_just, dec_just = self.cfg.apply_alignment(
+            "نص عربي مبرر", "ui_text:tmp", key="k2", component_align="justified"
+        )
+        self.assertEqual(dec_just, "right")
+        self.assertTrue(txt_just.startswith("<align=right>"))
+
+        txt_center, dec_center = self.cfg.apply_alignment(
+            "عنوان متمركز", "ui_text:tmp", key="k3", component_align="center"
+        )
+        self.assertEqual(dec_center, "center")
+        self.assertEqual(txt_center, "عنوان متمركز")
+
+        txt_right, dec_right = self.cfg.apply_alignment(
+            "نص يميني أصلاً", "ui_text:tmp", key="k4", component_align="right"
+        )
+        self.assertEqual(dec_right, "untouched")
+        self.assertEqual(txt_right, "نص يميني أصلاً")
+
+        # 2. Unknown component (metadata): multiline -> right, single-line -> untouched
+        meta_multi, dec_mm = self.cfg.apply_alignment("السطر الأول\nالسطر الثاني", "metadata:modifier", key="m1")
+        self.assertEqual(dec_mm, "right")
+        self.assertTrue(meta_multi.startswith("<align=right>"))
+
+        meta_single, dec_ms = self.cfg.apply_alignment("قوة النار", "metadata:short_text", key="m2")
+        self.assertEqual(dec_ms, "untouched")
+        self.assertEqual(meta_single, "قوة النار")
+
+        # 3. Changelog with <align=center>...</align> followed by RTL body -> keeps center, adds <align=right> after </align>
+        changelog_sample = "<align=center>إخلاء مسؤولية</align>\nالمصدر الرسمي للعبة"
+        aligned_cl = align_right_rtl(changelog_sample)
+        self.assertTrue(aligned_cl.startswith("<align=center>"))
+        self.assertIn("</align><align=right>", aligned_cl)
+
+    def test_tmp_binary_alignment_read_and_patch(self) -> None:
+        raw_left = _make_tmp_raw("开始", h_align=1, v_align=256)
+        self.assertEqual(read_tmp_alignment(raw_left)[1], "left")
+        patched_left, before_left = patch_tmp_alignment_to_right(raw_left)
+        self.assertEqual(before_left, "left")
+        self.assertEqual(read_tmp_alignment(patched_left)[1], "right")
+        self.assertEqual(read_tmp_alignment(patched_left)[3], 4 | 256)
+
+        raw_center = _make_tmp_raw("开始", h_align=2, v_align=512)
+        patched_center, before_center = patch_tmp_alignment_to_right(raw_center)
+        self.assertEqual(before_center, "center")
+        self.assertEqual(patched_center, raw_center)
+
+        raw_just = _make_tmp_raw("开始", h_align=8, v_align=512)
+        patched_just, before_just = patch_tmp_alignment_to_right(raw_just)
+        self.assertEqual(before_just, "justified")
+        self.assertEqual(read_tmp_alignment(patched_just)[1], "right")
 
 
 if __name__ == "__main__":
