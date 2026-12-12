@@ -10,7 +10,7 @@
 | - | `Strings/modes/parallel_universe_monos.json` | 93 | Done (Part C updated) | 93/93 (0 ERR, 2 substring WARN) | `2cabf38` | `豌豆大嘴花`, `土豆大嘴花` substring WARN (`大嘴花`) |
 | - | `Strings/modes/odyssey_evolution.json` | 1289 | Done (Part C updated) | 1289/1289 (0 ERR, 0 WARN) | `2cabf38` | - |
 | - | `Strings/modes/travel_buffs.json` | 1002 | Done (Part C updated) | 1002/1002 (0 ERR, 0 WARN) | `2cabf38` | - |
-| 1 | `Strings/core/translation_strings.json` | 9589 (16 protected enums) | P1 In Progress | P1 589/974 (180 synced + 409 unique: Ascension 77/77, Modifier 243/243, Fusion 89/89; 0 ERR, 0 non-name WARN; resume `rem[409]`). Tier counts: P1=974, P2=1688 (+3112 short), P3=3799 (`P1+P2=2662 > 2500`) | `f14dce9` | 19 verified `frozen_name_misses` WARNs in P1 where `localization/en/` + `glossary_ar.json` diverge from literal ZH base names in `names_ar.json` or omit ZH recipe plants |
+| 1 | `Strings/core/translation_strings.json` | 9589 (16 protected enums) | P1 In Progress | P1 884/974 (180 synced + 704 unique: Ascension 77/77, Modifier 243/243, Fusion 89/89, Evolution 59/59, Upgrade/Enhance 215/215, Subspecies/Synergy 21/21; 0 ERR, 0 non-name WARN; resume `rem[704]`). Tier counts: P1=974, P2=1688 (+3112 short), P3=3799 (`P1+P2=2662 > 2500`) | `32f463b` | 87 verified `frozen_name_misses` WARNs in P1 where `localization/en/` + `glossary_ar.json` diverge from literal ZH base names in `names_ar.json` or omit ZH recipe plants |
 | 2 | `Strings/core/translation_regexs.json` | 820 | Pending | 0/820 (Part C C1e/C1f applied) | `fff3e53` (Part C) | - |
 | 3 | `Strings/modes/tips_fs.json` | 246 | Pending | 0/246 | - | - |
 | 3b | `Strings/modes/tips_iz.json` | 118 | Pending | 0/118 | - | - |
