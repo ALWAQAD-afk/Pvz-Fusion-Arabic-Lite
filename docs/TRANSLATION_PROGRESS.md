@@ -10,7 +10,7 @@
 | - | `Strings/modes/parallel_universe_monos.json` | 93 | Done (Part C updated) | 93/93 (0 ERR, 2 substring WARN) | `2cabf38` | `豌豆大嘴花`, `土豆大嘴花` substring WARN (`大嘴花`) |
 | - | `Strings/modes/odyssey_evolution.json` | 1289 | Done (Part C updated) | 1289/1289 (0 ERR, 0 WARN) | `2cabf38` | - |
 | - | `Strings/modes/travel_buffs.json` | 1002 | Done (Part C updated) | 1002/1002 (0 ERR, 0 WARN) | `2cabf38` | - |
-| 1 | `Strings/core/translation_strings.json` | 9589 (16 protected enums) | P1 In Progress | P1 884/974 (180 synced + 704 unique: Ascension 77/77, Modifier 243/243, Fusion 89/89, Evolution 59/59, Upgrade/Enhance 215/215, Subspecies/Synergy 21/21; 0 ERR, 0 non-name WARN; resume `rem[704]`). Tier counts: P1=974, P2=1688 (+3112 short), P3=3799 (`P1+P2=2662 > 2500`) | `32f463b` | 87 verified `frozen_name_misses` WARNs in P1 where `localization/en/` + `glossary_ar.json` diverge from literal ZH base names in `names_ar.json` or omit ZH recipe plants |
+| 1 | `Strings/core/translation_strings.json` | 9589 (16 protected enums) | **P1 Done** (P2/P3 paused per D1 rule) | P1 974/974 (180 synced + 794 unique: Ascension 77/77, Modifier 243/243, Fusion 89/89, Evolution 59/59, Upgrade/Enhance 215/215, Subspecies/Synergy 21/21, EN-keyword 90/90; 0 ERR, 0 non-name WARN). Tier counts: P1=974, P2=1688 (+3112 short), P3=3799 (`P1+P2=2662 > 2500`) | `808a9e5` -> P1 complete | Stopped after P1 per D1 rule (`P1+P2 > 2500`) for user confirmation before P2/P3. 89 verified `frozen_name_misses` WARNs in P1 where `localization/en/` + `glossary_ar.json` diverge from literal ZH base names in `names_ar.json` or omit ZH recipe plants |
 | 2 | `Strings/core/translation_regexs.json` | 820 | Pending | 0/820 (Part C C1e/C1f applied) | `fff3e53` (Part C) | - |
 | 3 | `Strings/modes/tips_fs.json` | 246 | Pending | 0/246 | - | - |
 | 3b | `Strings/modes/tips_iz.json` | 118 | Pending | 0/118 | - | - |
@@ -21,6 +21,12 @@
 - `da32422`: Added C3 checks (number parity ERR, opening tags+attributes WARN, title-prefix colon WARN) + raw `آلة` exemption in `scripts/qa_style_ar.py`, C1a tag-balance fix in `scripts/qa_check_ar.py`, updated `GEMINI.md`, `TRANSLATION_STYLE_GUIDE_AR.md`, and `glossary_ar.json`.
 - `2cabf38`: Applied C1a–f, C2, C3 numbers, and legacy `travel_buffs`/`parallel_universe_monos` fixes across completed files.
 - `fff3e53`: Applied C2 label/title/banner shortenings and C1e/C1f unifications across `translation_strings.json`, `translation_regexs.json`, `in_level_overrides.json`, and targeted C1e/C1f fixes in `Almanac/`.
+
+### Part D Checkpoints (`translation_strings.json` P1)
+- `f14dce9`: P1 checkpoint 317/974 (180 synced + 137 unique: Ascension 77/77, Modifier 60/243) and Part D progress order update.
+- `32f463b`: P1 checkpoint 589/974 (Modifier 243/243, Fusion 89/89).
+- `808a9e5`: P1 checkpoint 884/974 (Evolution 59/59, Upgrade/Enhance 215/215, Subspecies/Synergy 21/21).
+- Current commit: P1 complete 974/974 (EN-keyword 90/90; 0 ERR, 0 non-name WARN; paused before P2/P3 awaiting user confirmation per D1 rule).
 
 ---
 
