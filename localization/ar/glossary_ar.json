@@ -15,7 +15,7 @@
     "Immunity": "مناعة",
     "Immune": "محصّن",
     "Piercing": "اختراق",
-    "Odyssey": "الرحلة",
+    "Odyssey": "الأوديسي",
     "Abyss": "الهاوية",
     "Travel": "الرحلة",
     "Gods": "الأساطير",
@@ -63,7 +63,11 @@
     "God": "الأسطوري",
     "Curse": "الشؤم",
     "Cursed": "مشؤوم",
-    "Curse stacks": "تراكمات الشؤم"
+    "Curse stacks": "تراكمات الشؤم",
+    "Leader": "قائد",
+    "Mini-boss": "قائد",
+    "Mini-bosses": "القادة",
+    "Boss": "الزعيم"
   },
   "plants": {
     "Peashooter": "رامي البازلاء",

@@ -66,14 +66,18 @@ def _check_string_pair(
         warnings.append(f"[{label}] <color> tag count differs: EN={en_colors} vs AR={ar_colors}")
 
     # Verify <color>, <b>, <i>, <u> tag balance: balanced AR tags (opens == closes) are always valid in TMP;
-    # otherwise require matching the English open-close delta.
+    # otherwise allow matching the English open-close delta or the Chinese key's delta (e.g. when EN mistakenly added </color>).
+    key_text = label.split("#", 1)[1] if "#" in label else ""
     for tag in ("color", "b", "i", "u"):
         en_opens = len(re.findall(rf"<{tag}(?:=[^>]*)?>", en_val, re.IGNORECASE)) if en_val else 0
         en_closes = len(re.findall(rf"</{tag}>", en_val, re.IGNORECASE)) if en_val else 0
         opens = len(re.findall(rf"<{tag}(?:=[^>]*)?>", ar_val, re.IGNORECASE))
         closes = len(re.findall(rf"</{tag}>", ar_val, re.IGNORECASE))
+        key_opens = len(re.findall(rf"<{tag}(?:=[^>]*)?>", key_text, re.IGNORECASE)) if key_text else 0
+        key_closes = len(re.findall(rf"</{tag}>", key_text, re.IGNORECASE)) if key_text else 0
         expected_diff = (en_opens - en_closes) if en_val else 0
-        if (opens - closes) != expected_diff and opens != closes:
+        matches_key = key_opens > 0 and (opens - closes) == (key_opens - key_closes)
+        if (opens - closes) != expected_diff and opens != closes and not matches_key:
             errors.append(f"[{label}] Unbalanced <{tag}> tags in AR ({opens} open vs {closes} close)")
 
     # Warn if a short single-line UI/button string significantly exceeds English length

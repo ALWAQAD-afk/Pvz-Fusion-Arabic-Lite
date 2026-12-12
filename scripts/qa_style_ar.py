@@ -10,6 +10,9 @@ Catches the mistakes LLM translators repeat:
 6. Same <color=#...> category label written two different ways inside one file (warning).
 7. Phonetic transliterations of ordinary English words (warning).
 8. Canonical plant/zombie names from names_ar.json when Chinese base name is in the key (warning).
+9. Number multiset parity with English source (error).
+10. Opening rich-text tags (including attributes) parity with English source (warning).
+11. Missing short title prefix colon compared to English source (warning).
 
 Usage:
     python3 scripts/qa_style_ar.py                      # whole localization/ar/
@@ -43,6 +46,13 @@ ID_FIELDS = ("seedType", "theZombieType")
 CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
 LITERAL_BACKSLASH_N = "\\n"  # a backslash followed by the letter n
 TAG_OR_PLACEHOLDER_RE = re.compile(r"<[^>]+>|\{[^}]*\}|%[sdf]")
+RICH_TAG_RE = re.compile(r"</?[a-zA-Z][^>\n]*>")
+OPEN_TAG_RE = re.compile(r"<([a-zA-Z][^>\n]*)>")
+PLACEHOLDER_RE = re.compile(r"\{[^}]*\}|\$\d+|%(?:\d+\$)?[+\-#0]*(?:\d+)?(?:\.\d+)?[sdfuxX]")
+ARABIC_INDIC_TRANS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+K_NUM_RE = re.compile(r"(?<![a-zA-Z0-9.])(\d+(?:\.\d+)?)[kK]\b")
+NUM_RE = re.compile(r"\d+(?:,\d{3})*(?:\.\d+)?")
+TITLE_PREFIX_RE = re.compile(r"^([^:\n]{1,20}):(?![/0-9])")
 LABEL_RE = re.compile(r"^<color=(#[0-9a-fA-F]{3,8})>([^<:]+):</color>")
 ARABIC_WORD_RE = re.compile(r"[\u0621-\u064A]+")
 DIACRITICS_RE = re.compile(r"[\u064B-\u065F\u0670\u0640]")
@@ -67,7 +77,11 @@ def load_banned() -> set[str]:
 
 def banned_hits(text: str, banned: set[str]) -> list[str]:
     hits: list[str] = []
-    for token in ARABIC_WORD_RE.findall(_norm(text)):
+    for raw_token in ARABIC_WORD_RE.findall(DIACRITICS_RE.sub("", text)):
+        # Exempt exact machine noun "آلة" (with prefixes), which collides with normalized "إله" (اله).
+        if any(raw_token.startswith(p) and raw_token[len(p):] == "آلة" for p in PREFIXES):
+            continue
+        token = _norm(raw_token)
         for prefix in PREFIXES:
             if not token.startswith(prefix):
                 continue
@@ -188,6 +202,27 @@ def frozen_name_misses(
     return misses
 
 
+def _expand_k_match(match: re.Match[str]) -> str:
+    val = float(match.group(1)) * 1000
+    rounded = round(val)
+    if abs(val - rounded) < 1e-9:
+        return str(int(rounded))
+    return str(val)
+
+
+def extract_nums(text: str, expand_k: bool = False) -> Counter[str]:
+    cleaned = RICH_TAG_RE.sub(" ", text)
+    cleaned = PLACEHOLDER_RE.sub(" ", cleaned)
+    cleaned = cleaned.translate(ARABIC_INDIC_TRANS)
+    if expand_k:
+        cleaned = K_NUM_RE.sub(_expand_k_match, cleaned)
+    return Counter(num.replace(",", "") for num in NUM_RE.findall(cleaned))
+
+
+def extract_open_tags(text: str) -> Counter[str]:
+    return Counter(f"<{match.group(1).strip().lower()}>" for match in OPEN_TAG_RE.finditer(text))
+
+
 def _snip(text: str, limit: int = 70) -> str:
     return repr(text if len(text) <= limit else text[: limit - 3] + "...")
 
@@ -274,6 +309,39 @@ def lint_pair(
 
     for zh, canon in frozen_name_misses(key_text, ar_val, names_map, names_re):
         warnings.append(f"[{label}] Frozen name mismatch for {zh!r} (expected {canon!r}): {_snip(ar_val)}")
+
+    if en_val.strip():
+        en_nums = extract_nums(en_val, expand_k=False)
+        ar_nums = extract_nums(ar_val, expand_k=False)
+        nums_match = (en_nums == ar_nums) or (
+            extract_nums(en_val, expand_k=True) == extract_nums(ar_val, expand_k=True)
+        )
+        if not nums_match and not is_regex_file and CJK_RE.search(key_text):
+            key_nums = extract_nums(key_text, expand_k=False)
+            if key_nums and ar_nums == key_nums and en_nums != key_nums:
+                nums_match = True
+        if not nums_match:
+            errors.append(
+                f"[{label}] Number mismatch: EN={dict(en_nums)} vs AR={dict(ar_nums)}: {_snip(ar_val)}"
+            )
+
+        en_tags = extract_open_tags(en_val)
+        ar_tags = extract_open_tags(ar_val)
+        tags_match = en_tags == ar_tags
+        if not tags_match and not is_regex_file and CJK_RE.search(key_text):
+            key_tags = extract_open_tags(key_text)
+            if key_tags and ar_tags == key_tags and en_tags != key_tags:
+                tags_match = True
+        if not tags_match:
+            warnings.append(f"[{label}] Opening tag mismatch: EN={dict(en_tags)} vs AR={dict(ar_tags)}")
+
+        en_vis = PLACEHOLDER_RE.sub("", RICH_TAG_RE.sub("", en_val)).lstrip()
+        ar_vis = PLACEHOLDER_RE.sub("", RICH_TAG_RE.sub("", ar_val)).lstrip()
+        title_match = TITLE_PREFIX_RE.match(en_vis)
+        if title_match and ":" not in ar_vis[:25] and "：" not in ar_vis[:25]:
+            warnings.append(
+                f"[{label}] Missing title prefix colon (EN starts with {title_match.group(1)!r}:): {_snip(ar_val)}"
+            )
 
     if en_val and ar_val.strip() == en_val.strip():
         visible = TAG_OR_PLACEHOLDER_RE.sub("", en_val)

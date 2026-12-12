@@ -38,3 +38,4 @@ The `arabic-game-localization` skill covers fonts, engines and packaging. It doe
    `python3 scripts/qa_check_ar.py && python3 scripts/qa_style_ar.py --only <path-fragment-of-the-file-you-edited>`
    Fix every `ERR` and rerun until the exit code is 0. Do not report a batch as finished before that. Treat `WARN` lines as must-review (for example inconsistent category labels).
 8. **Consistency**: one Arabic term per English term across all files. If a needed term is missing from the glossary, propose it in your summary instead of inventing a second variant.
+9. **Length & Tag Attributes**: keep short UI labels (buttons and tabs) to at most **12 characters** (including spaces) and zombie names to at most **16 characters** so Unity buttons and nameplates do not wrap awkwardly or clip. Never change rich-text tag attributes (such as `<color=...>`, `<size=...>`) or add/remove tags compared to the source.

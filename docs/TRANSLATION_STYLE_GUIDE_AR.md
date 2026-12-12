@@ -7,7 +7,8 @@ Priority order: `localization/ar/glossary_ar.json` > this guide > the model's ow
 - Effects use the present tense and start with the subject or with «عند / كل / بعد / مقابل كل».
 - **Translate meaning, never word order.** If the Arabic reads like a calque of the English, rewrite it as a native player would say it.
 - Fixed words: نبتة/نباتات، الزومبي (collective), المسار (lane), الصحة، الدرع، الضرر، معدّل (modifier).
-- Keep `{value}`, `{0}`, `%`, numbers and every `<tag>` exactly as in the English source.
+- Keep `{value}`, `{0}`, `%`, numbers and every `<tag>` (including its exact attributes such as `<color=...>`) unchanged from the English source. Never alter tag attributes or add/remove tags.
+- **Length limits (phone UI)**: short UI labels (buttons and tabs) MUST be at most **12 characters** (including spaces); zombie names MUST be at most **16 characters**.
 
 ## 2. Two-line titles and category labels
 Pattern: `<color=#xxxxxx>LABEL:</color>\nTitle`. The same colour must always carry the same label inside a file.
@@ -124,7 +125,7 @@ No deity, creed, afterlife, devil, curse or ritual references. Rewrite the meani
 | Lethal Plague | الطاعون القاتل |
 | Overdose | الجرعة الزائدة |
 
-Terms fixed by these examples: Chill = إبطاء (Chilled = مبطأ، as in the glossary)، Frozen = المتجمّد، Freeze = التجميد، Hypnotized = المسحور، Enflamed = المشتعل، Poison = السمّ، Blessing = الحصانة، Jalapeno = لهب الفلفل، Gloves = القفاز، Mallet = المطرقة، Mystery-box Zombie = زومبي الصندوق الغامض، Curse = الشؤم (Cursed = مشؤوم، curse stacks = تراكمات الشؤم)، Ultimate as a plant/zombie name prefix = الفائق، Super as a name prefix = الخارق، "X God" in a plant name = X الأسطوري (for example Ultimate Sun God Cabbage-pult = قاذف ملفوف الشمس الأسطوري الفائق). `glossary_ar.json` still wins over this list.
+Terms fixed by these examples: Chill = إبطاء (Chilled = مبطأ، as in the glossary)، Frozen = المتجمّد، Freeze = التجميد، Hypnotized = المسحور، Enflamed = المشتعل، Poison = السمّ، Blessing = الحصانة، Jalapeno = لهب الفلفل، Gloves = القفاز، Mallet = المطرقة، Mystery-box Zombie = زومبي الصندوق الغامض، Curse = الشؤم (Cursed = مشؤوم، curse stacks = تراكمات الشؤم)، Ultimate as a plant/zombie name prefix = الفائق، Super as a name prefix = الخارق، "X God" in a plant name = X الأسطوري (for example Ultimate Sun God Cabbage-pult = قاذف ملفوف الشمس الأسطوري الفائق)، Odyssey (究极 category) = الأوديسي vs Travel (旅行) = الرحلة، Leader / Mini-boss (领袖) = قائد / القادة vs Boss = الزعيم / الزعماء. `glossary_ar.json` still wins over this list.
 
 ## 6. Frequent mistakes (wrong → right)
 - «نباتات نظام التبريد» → «النباتات الجليدية» (never translate "Cryo-system" word for word).
@@ -138,7 +139,7 @@ Terms fixed by these examples: Chill = إبطاء (Chilled = مبطأ، as in th
 ## 7. Checklist before saving a batch
 1. Every value translated from the English file, no Chinese left.
 2. Glossary terms used exactly; no second variant invented.
-3. Placeholders, tags and line breaks identical to the English source.
+3. Placeholders, tags (including attributes) and line breaks identical to the English source; short UI labels ≤ 12 chars; zombie names ≤ 16 chars.
 4. No banned wording (section 4).
 5. Same label for the same colour across the file.
 6. `python3 scripts/qa_check_ar.py && python3 scripts/qa_style_ar.py --only <file>` exits with 0.
