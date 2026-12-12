@@ -5,8 +5,8 @@
 | # | File | Entries | Status | Progress | Last Commit | Open Questions |
 |---|---|---|---|---|---|---|
 | 1 | `Strings/android/android_modifier_titles.json` | 16 (in `translations`) | Done | 16/16 (0 ERR, 0 WARN) | `e3a26f8` | - |
-| 2 | `Strings/android/android_metadata_strings.json` | 542 | In Progress | 360/542 (0 ERR/WARN in 0..360) | - | - |
-| 3 | `Strings/core/translation_strings.json` | 9589 | Pending | 0/9589 | - | - |
+| 2 | `Strings/android/android_metadata_strings.json` | 542 | Done | 542/542 (0 ERR, 0 WARN; 1 protected enum `护盾保护` untouched) | `0707b4a` | - |
+| 3 | `Strings/core/translation_strings.json` | 9589 | Next (Resume here) | 0/9589 (16 protected enums; baseline 153 ERR, 759 WARN) | - | Resume from index 0 in batches of <=20 |
 | 4 | `Strings/core/translation_regexs.json` | 820 | Pending | 0/820 | - | - |
 | 5 | `Almanac/LawnStringsTranslate.json` | 762 plants (3045 fields) | Pending | 0/762 | - | - |
 | 6 | `Almanac/ZombieStringsTranslate.json` | 243 zombies (729 fields) | Pending | 0/243 | - | - |
@@ -42,18 +42,19 @@ The following stems in `scripts/qa_config/banned_terms_ar.json` also have common
 
 ---
 
-## Glossary Updates / New Terms (`localization/ar/glossary_ar.json`)
+## Legacy Glossary Cleanup Completed
 
-- Legacy entries in `glossary_ar.json` currently containing banned stems (to clean up cleanly when encountered in Part B):
-  - `plants`: `Curse-shroom`, `Infernal Squashwood`, `Infernal Sparkwood`, `Twin Inferno-nut`, `SP Twin Inferno-nut`, `Infernowood`
-  - `zombies`: `Undying Wraith`, `Immortal Wraith`, `Devil-in-the-Box`
-- New or updated glossary entries during Part B will be listed below.
-  - Cleaned 9 banned-word entries in `glossary_ar.json`:
-    - `Curse-shroom`: `فطر اللعنة` -> `فطر الشؤم`
-    - `Infernal Squashwood`: `شعلة القرع الجحيمية` -> `شعلة القرع اللاهبة`
-    - `Infernal Sparkwood`: `خشب الشرر الجحيمي` -> `خشب الشرر اللاهب`
-    - `Twin Inferno-nut`: `توأم جوزة الجحيم` -> `توأم الجوزة اللاهبة`
-    - `SP Twin Inferno-nut`: `توأم جوزة الجحيم SP` -> `توأم الجوزة اللاهبة SP`
-    - `Infernowood`: `شعلة الجحيم` -> `الشعلة اللاهبة`
-    - `Undying Wraith` / `Immortal Wraith`: `الشبح الخالد` -> `الشبح الصامد`
-    - `Devil-in-the-Box`: `شيطان الصندوق` -> `مشاكس الصندوق`
+All 9 legacy banned-word entries previously flagged in `glossary_ar.json` have been cleaned up in commit `59213ad` (`0` remaining banned-word entries in `glossary_ar.json`):
+- `plants`: `Curse-shroom`, `Infernal Squashwood`, `Infernal Sparkwood`, `Twin Inferno-nut`, `SP Twin Inferno-nut`, `Infernowood`
+- `zombies`: `Undying Wraith`, `Immortal Wraith`, `Devil-in-the-Box`
+
+## New or Updated Glossary Terms
+
+- `Curse-shroom`: `فطر اللعنة` -> `فطر الشؤم`
+- `Infernal Squashwood`: `شعلة القرع الجحيمية` -> `شعلة القرع اللاهبة`
+- `Infernal Sparkwood`: `خشب الشرر الجحيمي` -> `خشب الشرر اللاهب`
+- `Twin Inferno-nut`: `توأم جوزة الجحيم` -> `توأم الجوزة اللاهبة`
+- `SP Twin Inferno-nut`: `توأم جوزة الجحيم SP` -> `توأم الجوزة اللاهبة SP`
+- `Infernowood`: `شعلة الجحيم` -> `الشعلة اللاهبة`
+- `Undying Wraith` / `Immortal Wraith`: `الشبح الخالد` -> `الشبح الصامد`
+- `Devil-in-the-Box`: `شيطان الصندوق` -> `مشاكس الصندوق`
