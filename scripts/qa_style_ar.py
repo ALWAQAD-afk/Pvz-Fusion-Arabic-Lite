@@ -9,6 +9,7 @@ Catches the mistakes LLM translators repeat:
 5. Value identical to the English source (warning: probably untranslated).
 6. Same <color=#...> category label written two different ways inside one file (warning).
 7. Phonetic transliterations of ordinary English words (warning).
+8. Canonical plant/zombie names from names_ar.json when Chinese base name is in the key (warning).
 
 Usage:
     python3 scripts/qa_style_ar.py                      # whole localization/ar/
@@ -31,9 +32,11 @@ LOC_AR = REPO_ROOT / "localization" / "ar"
 LOC_EN = REPO_ROOT / "localization" / "en"
 BANNED_PATH = Path(__file__).resolve().parent / "qa_config" / "banned_terms_ar.json"
 PHONETIC_PATH = Path(__file__).resolve().parent / "qa_config" / "phonetic_loanwords_ar.json"
+GLOSSARY_PATH = LOC_AR / "glossary_ar.json"
+NAMES_PATH = LOC_AR / "names_ar.json"
 PROTECTED_ENUMS_PATH = LOC_EN / "Strings" / "config" / "shooting_group_names.json"
 
-SKIP_FILES = {"glossary_ar.json", "locale.json", "shooting_group_names.json"}
+SKIP_FILES = {"glossary_ar.json", "locale.json", "shooting_group_names.json", "names_ar.json", "layout_wrap.json"}
 REGEX_FILES = {"translation_regexs.json", "customlevel_regexs.json"}
 ID_FIELDS = ("seedType", "theZombieType")
 
@@ -90,16 +93,99 @@ def load_phonetic_loanwords() -> set[str]:
     return {_norm(t) for t in data if isinstance(t, str) and t.strip()}
 
 
-def phonetic_hits(text: str, loanwords: set[str]) -> list[str]:
+def load_glossary_words() -> set[str]:
+    if not GLOSSARY_PATH.is_file():
+        return set()
+    data = json.loads(GLOSSARY_PATH.read_text(encoding="utf-8"))
+    words: set[str] = set()
+
+    def _walk(obj: Any) -> None:
+        if isinstance(obj, dict):
+            for v in obj.values():
+                _walk(v)
+        elif isinstance(obj, list):
+            for v in obj:
+                _walk(v)
+        elif isinstance(obj, str):
+            for tok in ARABIC_WORD_RE.findall(_norm(obj)):
+                words.add(tok)
+                for prefix in PREFIXES:
+                    if tok.startswith(prefix) and len(tok) - len(prefix) >= 2:
+                        words.add(tok[len(prefix):])
+
+    _walk(data)
+    return words
+
+
+def phonetic_hits(text: str, loanwords: set[str], glossary_words: set[str] | None = None) -> list[str]:
     if not loanwords:
         return []
+    gwords = glossary_words or set()
     hits: list[str] = []
     for token in ARABIC_WORD_RE.findall(_norm(text)):
+        if token in gwords:
+            continue
         for prefix in PREFIXES:
-            if token.startswith(prefix) and token[len(prefix):] in loanwords:
+            if not token.startswith(prefix):
+                continue
+            stem = token[len(prefix):]
+            if stem in gwords:
+                break
+            if stem in loanwords:
                 hits.append(token)
                 break
     return hits
+
+
+NAME_SUFFIX_STOPWORDS = {"الفائق", "الفائقه", "الخارق", "الخارقه", "فائق", "فائقه", "خارق", "خارقه"}
+NAME_WORD_PREFIXES = ("وال", "بال", "ولل", "ال", "لل", "و", "ب", "ل")
+
+
+def _ar_name_tokens(text: str) -> list[str]:
+    out: list[str] = []
+    for word in ARABIC_WORD_RE.findall(_norm(text)):
+        if word in NAME_SUFFIX_STOPWORDS:
+            continue
+        for prefix in NAME_WORD_PREFIXES:
+            if word.startswith(prefix) and len(word) - len(prefix) >= 2:
+                word = word[len(prefix):]
+                break
+        out.append(word)
+    return out
+
+
+def load_frozen_names() -> tuple[dict[str, tuple[str, list[str]]], re.Pattern[str] | None]:
+    if not NAMES_PATH.is_file():
+        return {}, None
+    raw = json.loads(NAMES_PATH.read_text(encoding="utf-8"))
+    if not isinstance(raw, dict) or not raw:
+        return {}, None
+    names_map = {k: (v, _ar_name_tokens(v)) for k, v in raw.items() if isinstance(k, str) and isinstance(v, str) and v.strip()}
+    if not names_map:
+        return {}, None
+    pat = re.compile("|".join(re.escape(k) for k in sorted(names_map, key=len, reverse=True)))
+    return names_map, pat
+
+
+def frozen_name_misses(
+    key_text: str,
+    ar_val: str,
+    names_map: dict[str, tuple[str, list[str]]],
+    names_re: re.Pattern[str] | None,
+) -> list[tuple[str, str]]:
+    if not names_re or not CJK_RE.search(key_text):
+        return []
+    found = names_re.findall(key_text)
+    if not found:
+        return []
+    ar_toks = _ar_name_tokens(ar_val)
+    misses: list[tuple[str, str]] = []
+    for zh in dict.fromkeys(found):
+        canon, ct = names_map[zh]
+        n = len(ct)
+        if not n or not any(ar_toks[i : i + n] == ct for i in range(len(ar_toks) - n + 1)):
+            misses.append((zh, canon))
+    return misses
 
 
 def _snip(text: str, limit: int = 70) -> str:
@@ -149,10 +235,14 @@ def iter_pairs(
 
 def lint_pair(
     label: str,
+    key_text: str,
     en_val: str,
     ar_val: str,
     banned: set[str],
     phonetic: set[str],
+    glossary_words: set[str],
+    names_map: dict[str, tuple[str, list[str]]],
+    names_re: re.Pattern[str] | None,
     is_regex_file: bool,
     errors: list[str],
     warnings: list[str],
@@ -178,9 +268,12 @@ def lint_pair(
     if hits:
         errors.append(f"[{label}] Banned religion/curse/afterlife wording {sorted(set(hits))}: {_snip(ar_val)}")
 
-    p_hits = phonetic_hits(ar_val, phonetic)
+    p_hits = phonetic_hits(ar_val, phonetic, glossary_words)
     if p_hits:
         warnings.append(f"[{label}] Phonetic transliteration of ordinary English word {sorted(set(p_hits))}: {_snip(ar_val)}")
+
+    for zh, canon in frozen_name_misses(key_text, ar_val, names_map, names_re):
+        warnings.append(f"[{label}] Frozen name mismatch for {zh!r} (expected {canon!r}): {_snip(ar_val)}")
 
     if en_val and ar_val.strip() == en_val.strip():
         visible = TAG_OR_PLACEHOLDER_RE.sub("", en_val)
@@ -201,6 +294,8 @@ def main() -> int:
 
     banned = load_banned()
     phonetic = load_phonetic_loanwords()
+    glossary_words = load_glossary_words()
+    names_map, names_re = load_frozen_names()
     protected_keys = load_protected_enums()
     errors: list[str] = []
     warnings: list[str] = []
@@ -232,7 +327,20 @@ def main() -> int:
 
         for sub_path, en_val, ar_val in iter_pairs(ar_data, en_data, protected_keys=protected_keys):
             checked += 1
-            lint_pair(f"{rel}#{sub_path}", en_val, ar_val, banned, phonetic, is_regex_file, errors, warnings)
+            lint_pair(
+                f"{rel}#{sub_path}",
+                sub_path,
+                en_val,
+                ar_val,
+                banned,
+                phonetic,
+                glossary_words,
+                names_map,
+                names_re,
+                is_regex_file,
+                errors,
+                warnings,
+            )
             match = LABEL_RE.match(ar_val)
             if match:
                 labels[match.group(1).lower()][match.group(2).strip()] += 1

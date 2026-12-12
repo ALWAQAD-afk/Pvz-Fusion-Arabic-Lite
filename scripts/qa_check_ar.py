@@ -242,7 +242,7 @@ def main() -> int:
                                 warnings,
                             )
                             translated_count += 1
-            elif ar_path.name in ("glossary_ar.json", "locale.json"):
+            elif ar_path.name in ("glossary_ar.json", "locale.json", "names_ar.json"):
                 continue
             elif any(isinstance(v, (dict, list)) for v in ar_data.values()):
                 pairs: list[tuple[str, str, str]] = []

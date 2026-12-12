@@ -1,0 +1,47 @@
+# Translation Progress (Arabic Localization)
+
+## Part B File Checklist
+
+| # | File | Entries | Status | Progress | Last Commit | Open Questions |
+|---|---|---|---|---|---|---|
+| 1 | `Strings/android/android_modifier_titles.json` | 16 (in `translations`) | Pending | 0/16 | - | - |
+| 2 | `Strings/android/android_metadata_strings.json` | 542 | Pending | 0/542 | - | - |
+| 3 | `Strings/core/translation_strings.json` | 9589 | Pending | 0/9589 | - | - |
+| 4 | `Strings/core/translation_regexs.json` | 820 | Pending | 0/820 | - | - |
+| 5 | `Almanac/LawnStringsTranslate.json` | 762 plants (3045 fields) | Pending | 0/762 | - | - |
+| 6 | `Almanac/ZombieStringsTranslate.json` | 243 zombies (729 fields) | Pending | 0/243 | - | - |
+| 7 | `Strings/modes/tips_fs.json` | 246 | Pending | 0/246 | - | - |
+| 8 | `Strings/modes/tips_iz.json` | 118 | Pending | 0/118 | - | - |
+
+---
+
+## Polysemous Banned Terms (Documented Only — Still Kept in `scripts/qa_config/banned_terms_ar.json`)
+
+The following stems in `scripts/qa_config/banned_terms_ar.json` also have common non-religious Arabic meanings or normalization collisions (kept in the list; review context manually when flagged):
+
+- **`بركة` (`بركه`)**: also means "pond / pool" (`بِركة`), relevant in Pool levels.
+- **`إله` (`اله`)**: collides after `_norm` (`آ→ا`, `ة→ه`) with `آلة` ("machine", e.g., `آلة الحرب` in `travel_buffs.json`).
+- **`آخرة` (`اخره`)**: collides after `_norm` with `آخره` ("its end", e.g., `إلى آخره`).
+- **`جنة` (`جنه`)**: also means "garden / orchard" (`جَنّة`) and "shield / protection" (`جُنّة`).
+- **`خلاص`**: also means "done / finish / release / discharge" in everyday Arabic.
+- **`خالد` / `خالدة`**: also common secular words ("enduring / timeless / classic").
+- **`مبارك`**: also everyday congratulatory ("congratulations").
+- **`نذر`**: unvocalized form overlaps with `نُذُر` ("warnings / omens").
+
+*(Note: `"طقس"` was removed from `banned_terms_ar.json` because it means "weather", while `"طقوس"` was kept.)*
+
+---
+
+## New Names Added to `localization/ar/names_ar.json`
+
+- Initialized with 141 canonical entries frozen from `odyssey_evolution.json` (with `غاتلينغ` unified to `رشاش`/`الرشاش` and `海妖菇` unified to `فطر السيرين`).
+- New names added during Part B will be listed below.
+
+---
+
+## Glossary Updates / New Terms (`localization/ar/glossary_ar.json`)
+
+- Legacy entries in `glossary_ar.json` currently containing banned stems (to clean up cleanly when encountered in Part B):
+  - `plants`: `Curse-shroom`, `Infernal Squashwood`, `Infernal Sparkwood`, `Twin Inferno-nut`, `SP Twin Inferno-nut`, `Infernowood`
+  - `zombies`: `Undying Wraith`, `Immortal Wraith`, `Devil-in-the-Box`
+- New or updated glossary entries during Part B will be listed below.
