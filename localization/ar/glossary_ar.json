@@ -58,9 +58,9 @@
     "Ascension": "ارتقاء",
     "Subspecies": "سلالة فرعية",
     "Ultimate": "القدرة القصوى",
-    "Ultimate (plant/zombie name prefix)": "الفائق",
-    "Super (plant/zombie name prefix)": "الخارق",
-    "X God (plant name, e.g. Sun God Cabbage-pult)": "X الأسطوري",
+    "Ultimate (Prefix)": "الفائق",
+    "Super": "الخارق",
+    "God": "الأسطوري",
     "Curse": "الشؤم",
     "Cursed": "مشؤوم",
     "Curse stacks": "تراكمات الشؤم"

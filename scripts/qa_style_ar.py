@@ -8,6 +8,7 @@ Catches the mistakes LLM translators repeat:
 4. Line-break count different from the English source (warning).
 5. Value identical to the English source (warning: probably untranslated).
 6. Same <color=#...> category label written two different ways inside one file (warning).
+7. Phonetic transliterations of ordinary English words (warning).
 
 Usage:
     python3 scripts/qa_style_ar.py                      # whole localization/ar/
@@ -29,6 +30,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 LOC_AR = REPO_ROOT / "localization" / "ar"
 LOC_EN = REPO_ROOT / "localization" / "en"
 BANNED_PATH = Path(__file__).resolve().parent / "qa_config" / "banned_terms_ar.json"
+PHONETIC_PATH = Path(__file__).resolve().parent / "qa_config" / "phonetic_loanwords_ar.json"
 PROTECTED_ENUMS_PATH = LOC_EN / "Strings" / "config" / "shooting_group_names.json"
 
 SKIP_FILES = {"glossary_ar.json", "locale.json", "shooting_group_names.json"}
@@ -42,6 +44,7 @@ LABEL_RE = re.compile(r"^<color=(#[0-9a-fA-F]{3,8})>([^<:]+):</color>")
 ARABIC_WORD_RE = re.compile(r"[\u0621-\u064A]+")
 DIACRITICS_RE = re.compile(r"[\u064B-\u065F\u0670\u0640]")
 PREFIXES = ("", "و", "ف", "ب", "ل", "ك", "ال", "وال", "فال", "بال", "كال", "لل", "ولل", "فلل")
+SUFFIXES = ("", "ا", "ان", "ين", "ون", "ات")
 
 
 def _norm(text: str) -> str:
@@ -63,7 +66,37 @@ def banned_hits(text: str, banned: set[str]) -> list[str]:
     hits: list[str] = []
     for token in ARABIC_WORD_RE.findall(_norm(text)):
         for prefix in PREFIXES:
-            if token.startswith(prefix) and token[len(prefix):] in banned:
+            if not token.startswith(prefix):
+                continue
+            stem = token[len(prefix):]
+            if stem in banned:
+                hits.append(token)
+                break
+            matched_suffix = False
+            for suffix in SUFFIXES[1:]:
+                if stem.endswith(suffix) and len(stem) - len(suffix) >= 3 and stem[:-len(suffix)] in banned:
+                    hits.append(token)
+                    matched_suffix = True
+                    break
+            if matched_suffix:
+                break
+    return hits
+
+
+def load_phonetic_loanwords() -> set[str]:
+    if not PHONETIC_PATH.is_file():
+        return set()
+    data = json.loads(PHONETIC_PATH.read_text(encoding="utf-8"))
+    return {_norm(t) for t in data if isinstance(t, str) and t.strip()}
+
+
+def phonetic_hits(text: str, loanwords: set[str]) -> list[str]:
+    if not loanwords:
+        return []
+    hits: list[str] = []
+    for token in ARABIC_WORD_RE.findall(_norm(text)):
+        for prefix in PREFIXES:
+            if token.startswith(prefix) and token[len(prefix):] in loanwords:
                 hits.append(token)
                 break
     return hits
@@ -119,6 +152,7 @@ def lint_pair(
     en_val: str,
     ar_val: str,
     banned: set[str],
+    phonetic: set[str],
     is_regex_file: bool,
     errors: list[str],
     warnings: list[str],
@@ -144,6 +178,10 @@ def lint_pair(
     if hits:
         errors.append(f"[{label}] Banned religion/curse/afterlife wording {sorted(set(hits))}: {_snip(ar_val)}")
 
+    p_hits = phonetic_hits(ar_val, phonetic)
+    if p_hits:
+        warnings.append(f"[{label}] Phonetic transliteration of ordinary English word {sorted(set(p_hits))}: {_snip(ar_val)}")
+
     if en_val and ar_val.strip() == en_val.strip():
         visible = TAG_OR_PLACEHOLDER_RE.sub("", en_val)
         if len(re.findall(r"[A-Za-z]{3,}", visible)) >= 2:
@@ -162,6 +200,7 @@ def main() -> int:
         return 1
 
     banned = load_banned()
+    phonetic = load_phonetic_loanwords()
     protected_keys = load_protected_enums()
     errors: list[str] = []
     warnings: list[str] = []
@@ -193,7 +232,7 @@ def main() -> int:
 
         for sub_path, en_val, ar_val in iter_pairs(ar_data, en_data, protected_keys=protected_keys):
             checked += 1
-            lint_pair(f"{rel}#{sub_path}", en_val, ar_val, banned, is_regex_file, errors, warnings)
+            lint_pair(f"{rel}#{sub_path}", en_val, ar_val, banned, phonetic, is_regex_file, errors, warnings)
             match = LABEL_RE.match(ar_val)
             if match:
                 labels[match.group(1).lower()][match.group(2).strip()] += 1
