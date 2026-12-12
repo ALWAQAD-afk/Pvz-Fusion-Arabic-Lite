@@ -4,8 +4,8 @@
 
 | # | File | Entries | Status | Progress | Last Commit | Open Questions |
 |---|---|---|---|---|---|---|
-| 1 | `Strings/android/android_modifier_titles.json` | 16 (in `translations`) | Pending | 0/16 | - | - |
-| 2 | `Strings/android/android_metadata_strings.json` | 542 | Pending | 0/542 | - | - |
+| 1 | `Strings/android/android_modifier_titles.json` | 16 (in `translations`) | Done | 16/16 (0 ERR, 0 WARN) | `e3a26f8` | - |
+| 2 | `Strings/android/android_metadata_strings.json` | 542 | In Progress | 0/542 | - | - |
 | 3 | `Strings/core/translation_strings.json` | 9589 | Pending | 0/9589 | - | - |
 | 4 | `Strings/core/translation_regexs.json` | 820 | Pending | 0/820 | - | - |
 | 5 | `Almanac/LawnStringsTranslate.json` | 762 plants (3045 fields) | Pending | 0/762 | - | - |
