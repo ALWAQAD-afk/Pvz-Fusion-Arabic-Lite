@@ -5,7 +5,7 @@
 | # | File | Entries | Status | Progress | Last Commit | Open Questions |
 |---|---|---|---|---|---|---|
 | 1 | `Strings/android/android_modifier_titles.json` | 16 (in `translations`) | Done | 16/16 (0 ERR, 0 WARN) | `e3a26f8` | - |
-| 2 | `Strings/android/android_metadata_strings.json` | 542 | In Progress | 0/542 | - | - |
+| 2 | `Strings/android/android_metadata_strings.json` | 542 | In Progress | 360/542 (0 ERR/WARN in 0..360) | - | - |
 | 3 | `Strings/core/translation_strings.json` | 9589 | Pending | 0/9589 | - | - |
 | 4 | `Strings/core/translation_regexs.json` | 820 | Pending | 0/820 | - | - |
 | 5 | `Almanac/LawnStringsTranslate.json` | 762 plants (3045 fields) | Pending | 0/762 | - | - |
@@ -36,6 +36,9 @@ The following stems in `scripts/qa_config/banned_terms_ar.json` also have common
 
 - Initialized with 141 canonical entries frozen from `odyssey_evolution.json` (with `غاتلينغ` unified to `رشاش`/`الرشاش` and `海妖菇` unified to `فطر السيرين`).
 - New names added during Part B will be listed below.
+  - `"毁灭魅惑菇": "فطر الشؤم"` (Curse-shroom, disambiguates from `魅惑菇` = `فطر السحر`)
+  - `"阳光小喷菇": "فطر النفث الشمسي"` (for SP Evolution `究极阳光小喷菇`)
+  - `"毁灭菇射手": "رشاش فطر الدمار"` (for SP Evolution `究极毁灭菇射手`)
 
 ---
 
@@ -45,3 +48,12 @@ The following stems in `scripts/qa_config/banned_terms_ar.json` also have common
   - `plants`: `Curse-shroom`, `Infernal Squashwood`, `Infernal Sparkwood`, `Twin Inferno-nut`, `SP Twin Inferno-nut`, `Infernowood`
   - `zombies`: `Undying Wraith`, `Immortal Wraith`, `Devil-in-the-Box`
 - New or updated glossary entries during Part B will be listed below.
+  - Cleaned 9 banned-word entries in `glossary_ar.json`:
+    - `Curse-shroom`: `فطر اللعنة` -> `فطر الشؤم`
+    - `Infernal Squashwood`: `شعلة القرع الجحيمية` -> `شعلة القرع اللاهبة`
+    - `Infernal Sparkwood`: `خشب الشرر الجحيمي` -> `خشب الشرر اللاهب`
+    - `Twin Inferno-nut`: `توأم جوزة الجحيم` -> `توأم الجوزة اللاهبة`
+    - `SP Twin Inferno-nut`: `توأم جوزة الجحيم SP` -> `توأم الجوزة اللاهبة SP`
+    - `Infernowood`: `شعلة الجحيم` -> `الشعلة اللاهبة`
+    - `Undying Wraith` / `Immortal Wraith`: `الشبح الخالد` -> `الشبح الصامد`
+    - `Devil-in-the-Box`: `شيطان الصندوق` -> `مشاكس الصندوق`
